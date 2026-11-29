@@ -638,7 +638,11 @@
     "status": "not_blue",
     "remaining_drops": [],
     "confirmed_real_cuts": 0,
-    "confidence": "medium"
+    "confidence": "medium",
+    "actual_latest": {
+      "year": "2026",
+      "value": 180
+    }
   },
   "3003": {
     "code": "3003",
@@ -1412,7 +1416,11 @@
     "status": "not_blue",
     "remaining_drops": [],
     "confirmed_real_cuts": 1,
-    "confidence": "medium"
+    "confidence": "medium",
+    "actual_latest": {
+      "year": "2026",
+      "value": 98
+    }
   },
   "4481": {
     "code": "4481",
@@ -3571,7 +3579,10 @@
     "confidence": "high"
   },
   "9682": {
-    "code": "9682",
+    "actual_latest": {
+      "year": "2026",
+      "value": 37
+    },
     "history": {
       "2010": 4.38,
       "2011": 4.38,
@@ -3586,14 +3597,22 @@
       "2020": 13.75,
       "2021": 15,
       "2022": 17.5,
-      "2023": 30,
+      "2023": 17.5,
       "2024": 25.75,
-      "2025": 31.75
+      "2025": 31.75,
+      "2026": 37
     },
+    "confirmed_real_cuts": 1,
+    "code": "9682",
     "method": "verified_dividend_history_adjusted",
     "status": "not_blue",
-    "remaining_drops": [],
-    "confirmed_real_cuts": 2,
+    "remaining_drops": [
+      {
+        "year": "2012",
+        "from": 4.38,
+        "to": 3.75
+      }
+    ],
     "confidence": "medium"
   },
   "9687": {
@@ -3876,5 +3895,91 @@
         "to": 4.16666667
       }
     ]
+  },
+  "2502": {
+    "actual_latest": {
+      "year": "2025",
+      "value": 52
+    },
+    "history": {
+      "2007": 6.333333,
+      "2008": 6.666667,
+      "2009": 7,
+      "2010": 7.666667,
+      "2011": 8.333333,
+      "2012": 9.333333,
+      "2013": 14.333333,
+      "2014": 15,
+      "2015": 16.666667,
+      "2016": 18,
+      "2017": 25,
+      "2018": 33,
+      "2019": 33.333333,
+      "2020": 35.333333,
+      "2021": 36.333333,
+      "2022": 37.666667,
+      "2023": 40.333333,
+      "2024": 49,
+      "2025": 52
+    },
+    "confirmed_real_cuts": 0,
+    "code": "2502",
+    "method": "company_filings_ordinary_dividends",
+    "status": "blue_ok",
+    "remaining_drops": [],
+    "confidence": "high"
+  },
+  "9928": {
+    "actual_latest": {
+      "year": "2026",
+      "value": 60
+    },
+    "history": {
+      "2008": 12,
+      "2009": 12,
+      "2010": 12,
+      "2011": 12,
+      "2012": 12,
+      "2013": 12,
+      "2014": 15,
+      "2015": 15,
+      "2016": 17,
+      "2017": 25,
+      "2018": 27,
+      "2019": 34,
+      "2020": 38,
+      "2021": 38,
+      "2022": 40,
+      "2023": 45,
+      "2024": 50,
+      "2025": 55,
+      "2026": 60
+    },
+    "confirmed_real_cuts": 0,
+    "code": "9928",
+    "method": "company_filings_ordinary_dividends",
+    "status": "blue_ok",
+    "remaining_drops": [],
+    "confidence": "high"
+  },
+  "3371": {
+    "actual_latest": {
+      "year": "2026",
+      "value": 62
+    },
+    "history": {
+      "2020": 10,
+      "2021": 15,
+      "2022": 20,
+      "2023": 25,
+      "2024": 48,
+      "2025": 55,
+      "2026": 62
+    },
+    "code": "3371",
+    "method": "verified_dividend_history_adjusted",
+    "status": "source_history_pending",
+    "remaining_drops": [],
+    "confidence": "medium"
   }
 }
