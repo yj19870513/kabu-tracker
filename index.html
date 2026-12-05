@@ -1525,8 +1525,10 @@ function openModal(code){
         return `<button class="tagbtn ${LS.get(k+"_"+code)?"on":""}" onclick="toggleTag('${code}','${k}',this)">${l}</button>`;}).join("")}
     </div>
     <div class="tagbtns"><button type="button" class="today-action" onclick="openPurchaseEntry('','${code}')">買付を記録</button>
-      <label class="today-note">再検討する株価（円） <input type="number" min="0" step="any" value="${watchPrice||""}" placeholder="未設定" onchange="setReviewWatchPrice('${code}',this.value)"></label>
-      <label class="today-note">見送りメモ <input type="text" maxlength="100" value="${reviewEscape(holdNote)}" placeholder="任意" onchange="setReviewWaitNote('${code}',this.value)"></label>
+      <label class="today-note">再検討する株価（円） <input type="number" min="0" step="any" value="${watchPrice||""}" placeholder="未設定" id="reviewWatchPrice"></label>
+      <label class="today-note">見送りメモ <input type="text" maxlength="100" value="${reviewEscape(holdNote)}" placeholder="任意" id="reviewWaitNote"></label>
+      <button type="button" class="today-action" onclick="saveReviewSettings('${code}')">検討条件を保存</button>
+      <span id="reviewSaved" class="today-note" role="status"></span>
     </div>
     <div class="sim-quick-add" onclick="event.stopPropagation()"><b>購入シミュレーターに追加</b><button onclick="quickAddSim('${code}',10000)">¥10,000</button><button onclick="quickAddSim('${code}',20000)">¥20,000</button><button onclick="quickAddSim('${code}',30000)">¥30,000</button><button onclick="quickAddSimCustom('${code}')">金額入力</button></div>
     ${trapWarning(s)? `<div class="box danger"><b class="ttl">🚨 罠銘柄チェック</b>${trapWarning(s)}</div>` : ""}
@@ -2409,19 +2411,17 @@ function showMoreReview(){
   renderTodayReview();
   $("todayReview").querySelectorAll(".today-stock")[offset]?.focus();
 }
-function setReviewWaitNote(code,value){
-  const note=value.trim().slice(0,100);
+function saveReviewSettings(code){
+  const priceInput=$("reviewWatchPrice"), note=$("reviewWaitNote").value.trim().slice(0,100);
+  if(!priceInput.reportValidity()) return;
+  const price=positivePrice(priceInput.value);
+  if(price) LS.set("review_watch_price_"+code,price);
+  else LS.del("review_watch_price_"+code);
   if(note) LS.set("review_wait_note_"+code,note);
   else LS.del("review_wait_note_"+code);
   renderTodayReview();
+  $("reviewSaved").textContent="保存しました。";
 }
-function setReviewWatchPrice(code,value){
-  const price=positivePrice(value);
-  if(price) LS.set("review_watch_price_"+code,price);
-  else LS.del("review_watch_price_"+code);
-  renderTodayReview();
-}
-
 function purchaseStock(code){ return DATA.stocks.find(s=>s.code===code); }
 function reportSummary(r){
   if(r.execution) return `約定 ${r.execution.date} · ${r.execution.shares}株 · ${fmt(r.execution.price,2)}円／株 · ${yen(r.execution.total||r.execution.shares*r.execution.price)}`;
