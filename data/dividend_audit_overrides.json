@@ -2262,26 +2262,26 @@
     },
     "9368": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-05",
       "exclude_special_dividends": true,
-      "confidence": "medium",
+      "confidence": "high",
       "history": {
-        "2010": 20,
-        "2011": 20,
-        "2012": 20,
-        "2013": 22,
-        "2014": 25,
-        "2015": 27,
-        "2016": 27,
-        "2017": 27,
-        "2018": 27,
-        "2019": 32,
-        "2020": 38,
-        "2021": 40,
-        "2022": 52,
-        "2023": 42,
-        "2024": 55,
-        "2025": 63,
+        "2010": 5,
+        "2011": 5,
+        "2012": 5,
+        "2013": 5.5,
+        "2014": 6.25,
+        "2015": 6.75,
+        "2016": 6.75,
+        "2017": 6.75,
+        "2018": 6.75,
+        "2019": 6.75,
+        "2020": 8,
+        "2021": 9.5,
+        "2022": 13,
+        "2023": 21,
+        "2024": 27.5,
+        "2025": 31.5,
         "2026": 34
       },
       "actual_latest": {
@@ -2292,20 +2292,50 @@
         "year": "2027",
         "value": 38
       },
-      "confirmed_real_cuts": 1,
-      "note": "IR BANKの分割調整欄とキムラユニティー公式・決算短信を照合。2021年7月1日と2025年4月1日の各1:2株式分割を反映した通常配当ベース。2022→2023年、2025→2026年に減少があるため、減配なしとは扱わない。",
+      "confirmed_real_cuts": 0,
+      "note": "2022年7月1日と2025年4月1日の各1株→2株の分割を反映。2019年の特別5円、2020年の特別6円、2021年の創業140周年記念2円（いずれも当時の額）を除外。現在の株数基準の普通配当は2022年13円→2023年21円、2025年31.50円→2026年34円。2010〜2026年3月期の比較範囲で減配0回。2008〜2009年3月期は確認対象外。",
       "sources": [
         {
           "kind": "dividend",
-          "label": "IR BANK 配当推移",
-          "url": "https://irbank.net/9368/dividend",
-          "period": "2010〜2027年"
+          "label": "キムラユニティー 2014年3月期有価証券報告書（提出会社の経営指標等）",
+          "url": "https://donburi.accountant/report/?dn=0&es=3137&t=1",
+          "period": "2010〜2014年3月期"
+        },
+        {
+          "kind": "dividend",
+          "label": "キムラユニティー 主な財務データ（年間配当金の推移）",
+          "url": "https://www.kimura-unity.co.jp/csr/pdf/index_20230718.pdf#page=3",
+          "period": "2014〜2023年3月期"
         },
         {
           "kind": "ir",
-          "label": "キムラユニティー公式・決算短信",
-          "url": "https://www.daiwair.co.jp/td_download.cgi?c=9368&i=3193061",
-          "period": "株式分割・配当"
+          "label": "キムラユニティー 株主通信（特別・記念配当の内訳）",
+          "url": "https://ir-library.kitaishihon.com/IrLibrary/9368_newsletter_2022Q2_gtir.pdf#page=4",
+          "period": "2018〜2021年3月期"
+        },
+        {
+          "kind": "ir",
+          "label": "キムラユニティー 2023年3月期有価証券報告書（2022年7月の株式分割）",
+          "url": "https://kitaishihon.s3.isk01.sakurastorage.jp/IrLibrary/9368_securities_2022_zc92.pdf#page=3",
+          "period": "2022〜2023年3月期"
+        },
+        {
+          "kind": "ir",
+          "label": "キムラユニティー 2025年3月期決算短信",
+          "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250428/20250422520474.pdf#page=1",
+          "period": "2024〜2025年3月期"
+        },
+        {
+          "kind": "ir",
+          "label": "キムラユニティー 2026年3月期決算短信（2025年4月の株式分割）",
+          "url": "https://f.irbank.net/pdf/20260427/140120260424510355.pdf#page=1",
+          "period": "2025〜2026年3月期"
+        },
+        {
+          "kind": "ir",
+          "label": "キムラユニティー 2027年3月期中間決算短信（年間配当予想）",
+          "url": "https://www2.jpx.co.jp/disc/93680/140120261023555513.pdf#page=1",
+          "period": "2027年3月期"
         }
       ]
     },
@@ -2569,6 +2599,45 @@
       "remaining_drops": [],
       "confirmed_real_cuts": 0,
       "confidence": "medium"
+    },
+    "9368": {
+      "history": {
+        "2010": 5,
+        "2011": 5,
+        "2012": 5,
+        "2013": 5.5,
+        "2014": 6.25,
+        "2015": 6.75,
+        "2016": 6.75,
+        "2017": 6.75,
+        "2018": 6.75,
+        "2019": 6.75,
+        "2020": 8,
+        "2021": 9.5,
+        "2022": 13,
+        "2023": 21,
+        "2024": 27.5,
+        "2025": 31.5,
+        "2026": 34
+      },
+      "actual_latest": {
+        "year": "2026",
+        "value": 34
+      },
+      "forecast": {
+        "year": "2027",
+        "value": 38
+      },
+      "history_notes": {
+        "2019": "特別配当を除いた普通配当",
+        "2020": "特別配当を除いた普通配当",
+        "2021": "創業140周年記念配当を除いた普通配当"
+      },
+      "method": "company_disclosures_adjusted_ordinary_dividend",
+      "status": "reviewed",
+      "remaining_drops": [],
+      "confirmed_real_cuts": 0,
+      "confidence": "high"
     }
   },
   "stocks": {
