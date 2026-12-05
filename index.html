@@ -402,6 +402,41 @@
   .f8crit summary::before { content:"▶ "; font-size:9px; }
   .f8crit[open] summary::before { content:"▼ "; }
   .f8crit p { font-size:11.5px; color:var(--muted); margin-top:4px; padding-left:12px; border-left:2px solid var(--line); line-height:1.6; }
+  .today-review { margin:12px 0 22px; background:var(--card); border:1px solid #cddae7; border-radius:16px; overflow:hidden; }
+  .today-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:10px; padding:16px 18px 12px; border-top:4px solid #194572; }
+  .today-review h2 { color:#17385b; font-size:20px; margin:0 0 4px; }
+  .today-meta, .today-note { font-size:12px; color:#4a596b; line-height:1.6; }
+  .today-journal { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; padding:11px 18px; background:#edf4fb; }
+  .today-journal strong { color:#17385b; font-variant-numeric:tabular-nums; }
+  .today-journal .today-action { margin-left:auto; }
+  .today-content { padding:12px 18px 16px; }
+  .today-tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
+  .today-action, .today-tabs button, .today-stock { font:inherit; cursor:pointer; }
+  .today-action, .today-tabs button { padding:6px 10px; border:1px solid #bfcfe0; border-radius:7px; background:#fff; color:#17385b; font-size:12px; min-height:34px; }
+  .today-tabs button[aria-pressed="true"] { color:#fff; background:#194572; border-color:#194572; }
+  .today-table { width:100%; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums; }
+  .today-table th, .today-table td { padding:8px 7px; border-bottom:1px solid #e1e7ee; text-align:left; vertical-align:middle; }
+  .today-table th { font-size:11px; color:#4a596b; white-space:nowrap; }
+  .today-table td:nth-child(2), .today-table td:nth-child(3) { white-space:nowrap; }
+  .today-stock { border:0; background:transparent; color:#174f86; padding:3px 0; font-weight:700; text-align:left; }
+  .today-table small { display:block; font-size:11px; color:#4a596b; margin-top:2px; line-height:1.4; }
+  .today-trigger { display:inline-block; padding:2px 5px; margin-top:3px; border-radius:4px; color:#8a330e; background:#fbeee5; font-weight:700; font-size:11px; }
+  .today-review :focus-visible, .today-form :focus-visible { outline:2px solid #1769b0; outline-offset:2px; }
+  .today-more { margin-top:9px; }
+  .today-form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:10px 0; }
+  .today-form-grid label { display:grid; gap:4px; font-size:12px; }
+  .today-records { margin:10px 0; padding:0; list-style:none; }
+  .today-records li { display:flex; flex-wrap:wrap; gap:6px 12px; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); padding:8px 0; font-size:13px; }
+  .today-form details { margin:12px 0; }
+  @media(max-width:570px){
+    .today-head,.today-journal,.today-content { padding-left:12px; padding-right:12px; }
+    .today-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    .today-table tr { display:grid; grid-template-columns:1fr 1fr; padding:8px 0; border-bottom:1px solid #e1e7ee; }
+    .today-table td { border:0; padding:3px 4px; white-space:normal; }
+    .today-table td:first-child,.today-table td:last-child { grid-column:1/-1; }
+    .today-table td:nth-child(2)::before,.today-table td:nth-child(3)::before { content:attr(data-label); display:block; font-size:10px; color:#4a596b; }
+    .today-journal .today-action { margin-left:0; }
+  }
 </style>
 </head>
 <body>
@@ -409,6 +444,8 @@
   <div class="head"><h1>📈 日本株 高配当トラッカー</h1><a class="guidelink" href="guide.html">📖 使い方・見方ガイド</a><a class="guidelink" href="indicators.html">🔎 指標の意味</a><a class="guidelink" href="#" onclick="openSimulator();return false">🧮 購入シミュレーター</a><a class="guidelink" href="#" onclick="openBulkPriceModal();return false">💰 取得単価を一括入力</a><a class="guidelink" href="#" onclick="openLastPurchaseModal();return false">🧾 前回購入価格</a><a class="guidelink" href="#" onclick="openBackupModal();return false">💾 バックアップ</a></div>
   <div class="storage-notice">🔒 <b>個人データはこのブラウザ内だけに保存</b>されています。別の端末・別のブラウザには自動で共有されず、ブラウザのデータ削除で消える可能性があります。月1回を目安に「💾 バックアップ」で保存してください。</div>
   <div class="updated" id="updated">読み込み中…</div>
+
+  <section id="todayReview" class="today-review" aria-labelledby="todayTitle" hidden></section>
 
   <div class="stats" id="stats"></div>
 
@@ -1102,8 +1139,7 @@ const TABS = [["all","全銘柄"],["y4","予想4%以上"],["y37","予想3.7%以�
 function isGakuchoIntro(s){ return GAKUCHO_CODES.has(String(s.code)); }
 function buyChange(s){
   if(!LS.get("holding_"+s.code)) return null;
-  const last=+LS.get("lastbuyprice_"+s.code,0)||0, current=eff(s).price;
-  return last>0&&Number.isFinite(+current) ? (+current/last-1)*100 : null;
+  return changeFromPurchase(eff(s).price,lastPurchase(s.code).price);
 }
 function authoritativeSector(s){
   const imported=normalizePortfolioSector(importedPortfolioSector(s.code));
@@ -1258,19 +1294,21 @@ function cardPosition(s){
 function cardBuyGuide(s){
   const e=eff(s), ti=triggerInfo(s);
   if(!ti||ti.unknown||!ti.last||!e.price){
-    return `<div class="card-buy unknown"><span class="price-label">買い増しの価格目安</span><b>前回購入価格 未確認</b>${card52wMini(s)}</div>`;
+    return `<div class="card-buy unknown"><span class="price-label">買い増しの価格目安</span><b>${ti?.pending?"買付申告済み・約定確認待ち":"前回購入価格 未確認"}</b>${card52wMini(s)}</div>`;
   }
-  const fromLast=(e.price/ti.last-1)*100;
+  const fromLast=changeFromPurchase(e.price,ti.last);
   const marker=Math.max(0,Math.min(100,(fromLast+20)/40*100));
   const statusCls=fromLast<=-20?"c-red":ti.observing?"c-orange":"c-blue";
   const barCls=ti.sectorType==="defensive"?" defensive":"";
-  const date=LS.get("lastbuydate_"+s.code,"");
+  const date=lastPurchase(s.code).date;
   return `<div class="card-buy"><div class="card-buy-head"><span>買い増しの価格目安</span><b class="${statusCls}">前回購入比 ${fromLast>=0?"+":""}${fmt(fromLast,1)}%</b></div><div class="card-buybar${barCls}"><i style="left:calc(${marker}% - 1px)"></i></div><div class="card-buy-labels"><span>−20%</span><span>−10%</span><span>0%</span><span>＋10%</span><span>＋20%</span></div><div class="card-buy-meta"><span>前回 ${yen(ti.last)}${date?`（${date}）`:""}</span><span>20%基準 ${yen(ti.basis)}</span></div>${card52wMini(s)}</div>`;
 }
 function cardPriceGuide(s){
-  return LS.get("holding_"+s.code)?cardBuyGuide(s):cardPosition(s);
+  return LS.get("holding_"+s.code)||pendingPurchase(s.code)?cardBuyGuide(s):cardPosition(s);
 }
 function render(){
+  readPurchaseReports();
+  renderTodayReview();
   const list = filtered();
   refreshTabs();
   refreshDividendFilterCounts();
@@ -1311,7 +1349,7 @@ function card(s){
   return `<div class="card ${borderClass(s)}" onclick="openModal('${s.code}')">
     <div class="badges">${tagB}${lowB}${TAB==="top30"&&t30!==null?`<span class="badge">${t30}点</span>`:""}</div>
     <div class="card-primary"><div class="code">${s.code}</div><div class="name">${s.name||s.code}</div>
-    <div class="card-meta"><span class="badge badge-industry">${authoritativeSector(s)}</span><span class="badge ${t==="holding"?"badge-holding":"badge-unheld"}">${t==="holding"?"保有":LS.get("holdings_snapshot_date")?"未保有":"保有未登録"}</span></div>
+    <div class="card-meta"><span class="badge badge-industry">${authoritativeSector(s)}</span><span class="badge ${t==="holding"?"badge-holding":"badge-unheld"}">${t==="holding"?"保有":pendingPurchase(s.code)?"買付申告あり":LS.get("holdings_snapshot_date")?"未保有":"保有未登録"}</span></div>
     <div class="market-price"><span class="price-label">現在値</span><span class="price">${yen(e.price)}</span>${chgHtml}</div>
     <div class="yield">${ydisp}</div>${holdingShare}${buffettB}
     <div class="card-valuation" title="青=買い時候補、緑=中間、赤=割高注意。業種差があるため簡易目安です"><span>PER <b class="${valuationTone(e.per,"per")}">${e.per===null?"—":fmt(e.per)+"倍"}</b></span><span>PBR <b class="${valuationTone(e.pbr,"pbr")}">${e.pbr===null?"—":fmt(e.pbr)+"倍"}</b></span></div>
@@ -1425,10 +1463,9 @@ function holdTable(list){
 
   // ⑤ 買い増し基準（買うたびに前回購入価格を更新）
   const nanpinRows = rows.filter(({s})=>{
-    const bp=+LS.get("lastbuyprice_"+s.code,0); return bp>0;
+    return lastPurchase(s.code).price>0;
   }).map(({s})=>{
-    const bp=+LS.get("lastbuyprice_"+s.code,0), cur=eff(s).price;
-    const chg = cur? (cur/bp-1)*100 : null;
+    const chg=changeFromPurchase(eff(s).price,lastPurchase(s.code).price);
     let msg=null;
     if (chg!==null){
       if (chg<=-20) msg="前回購入価格から-20%：業績・配当を再確認";
@@ -1476,6 +1513,7 @@ function openModal(code){
   const devC = d => d===null?"":d>5?"c-red":d<-5?"c-green":"";
   const buyY = LS.get("buy_yield_"+code,"");
   const m = manual(code);
+  const watchPrice=positivePrice(LS.get("review_watch_price_"+code));
   $("modal").innerHTML = `
     <span class="close" onclick="closeModal()">✕</span>
     <h2>${s.name} <span style="color:var(--muted);font-size:13px">${code}｜${authoritativeSector(s)}</span> <a class="badge buffett-badge" href="https://www.buffett-code.com/company/${code}/stockprice" target="_blank" rel="noopener" title="バフェット・コードの株価・指標ページを開く">BC株価 ↗</a></h2>
@@ -1484,6 +1522,9 @@ function openModal(code){
     <div class="tagbtns">
       ${["holding|保有中","watch|ウォッチ","candidate|候補","crashbuy|暴落時買い"].map(x=>{const[k,l]=x.split("|");
         return `<button class="tagbtn ${LS.get(k+"_"+code)?"on":""}" onclick="toggleTag('${code}','${k}',this)">${l}</button>`;}).join("")}
+    </div>
+    <div class="tagbtns"><button type="button" class="today-action" onclick="openPurchaseEntry('','${code}')">買付を記録</button>
+      <label class="today-note">再検討する株価（円） <input type="number" min="0" step="any" value="${watchPrice||""}" placeholder="未設定" onchange="setReviewWatchPrice('${code}',this.value)"></label>
     </div>
     <div class="sim-quick-add" onclick="event.stopPropagation()"><b>購入シミュレーターに追加</b><button onclick="quickAddSim('${code}',10000)">¥10,000</button><button onclick="quickAddSim('${code}',20000)">¥20,000</button><button onclick="quickAddSim('${code}',30000)">¥30,000</button><button onclick="quickAddSimCustom('${code}')">金額入力</button></div>
     ${trapWarning(s)? `<div class="box danger"><b class="ttl">🚨 罠銘柄チェック</b>${trapWarning(s)}</div>` : ""}
@@ -2003,8 +2044,8 @@ function applyLastPurchasePrices(){
 
 /* ---------- データのバックアップ・復元 ---------- */
 // 個人データに加え、管理シート由来の業種・ディフェンシブ区分もバックアップ対象にする。
-const BACKUP_PREFIXES = ["holdings_snapshot_date","holding_","watch_","candidate_","crashbuy_","invest_","buyprice_","lastbuyprice_","lastbuydate_","buy_yield_","manual_","memo_","shares_","sim_","portfolio_sector_","portfolio_sector_type_"];
-const BACKUP_EXACT_KEYS = ["tdr_value","portfolio_imported_at","portfolio_market_imported_at","operation_mode","signal_panic","signal_circuit"];
+const BACKUP_PREFIXES = ["review_watch_price_","holdings_snapshot_date","holding_","watch_","candidate_","crashbuy_","invest_","buyprice_","lastbuyprice_","lastbuydate_","buy_yield_","manual_","memo_","shares_","sim_","portfolio_sector_","portfolio_sector_type_"];
+const BACKUP_EXACT_KEYS = ["purchase_reports","tdr_value","portfolio_imported_at","portfolio_market_imported_at","operation_mode","signal_panic","signal_circuit"];
 function isBackupKey(k){ return BACKUP_PREFIXES.some(p=>k.startsWith(p)) || BACKUP_EXACT_KEYS.includes(k); }
 function collectBackupData(){
   const data = {};
@@ -2136,7 +2177,393 @@ function updateSignalSummary(){
 }
 
 /* ---------- 初期化 ---------- */
+/* ---------- 今日の候補・買付記録 ---------- */
+const PURCHASE_REPORT_KEY = "purchase_reports";
+const NEW_CANDIDATE_MIN_YIELD = 3.7;
+const REVIEW_PAGE_SIZE = 12;
+let reviewTab = "add";
+let reviewLimit = REVIEW_PAGE_SIZE;
+let purchaseReports = new Map();
+
+function reviewEscape(value){
+  return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+}
+function reviewDate(value){
+  const m=/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?=$|[ T])/.exec(String(value||""));
+  if(!m) return "";
+  const date=[m[1],m[2].padStart(2,"0"),m[3].padStart(2,"0")].join("-");
+  const utc=new Date(date+"T00:00:00Z");
+  return Number.isFinite(utc.valueOf())&&utc.toISOString().slice(0,10)===date?date:"";
+}
+function todayInJapan(){
+  return new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+}
+function reportKey(date,code){ return date+"/"+code; }
+function positivePrice(value){ const n=Number(value); return Number.isFinite(n)&&n>0?n:0; }
+
+function readPurchaseReports(){
+  purchaseReports=new Map();
+  try{
+    const rows=JSON.parse(LS.get(PURCHASE_REPORT_KEY,"[]"));
+    if(!Array.isArray(rows)) return;
+    for(const r of rows){
+      if(!r||!/^\d[0-9A-Z]{3}$/.test(r.code)||reviewDate(r.date)!==r.date||!r.date) continue;
+      const date=reviewDate(r.execution?.date), shares=positivePrice(r.execution?.shares), price=positivePrice(r.execution?.price);
+      const execution=date&&shares&&price?{date,shares,price,total:positivePrice(r.execution.total)}:null;
+      purchaseReports.set(reportKey(r.date,r.code),{date:r.date,code:r.code,
+        amount:positivePrice(r.amount),shares:positivePrice(r.shares),
+        referenceDate:reviewDate(r.referenceDate),referencePrice:positivePrice(r.referencePrice),execution});
+    }
+  }catch(e){ /* A damaged backup does not prevent the tracker from opening. */ }
+}
+function savePurchaseReports(next){
+  LS.set(PURCHASE_REPORT_KEY,JSON.stringify([...next.values()]));
+  purchaseReports=next;
+}
+function pendingPurchase(code){
+  return [...purchaseReports.values()].some(r=>r.code===code&&!r.execution);
+}
+function lastPurchase(code, records=[...purchaseReports.values()].filter(r=>r.code===code)){
+  if(records.some(r=>!r.execution)) return {pending:true,price:0,date:""};
+  let last={price:positivePrice(LS.get("lastbuyprice_"+code)),date:reviewDate(LS.get("lastbuydate_"+code))};
+  for(const r of records){
+    if(r.execution&&r.execution.date>=last.date) last={price:r.execution.price,date:r.execution.date};
+  }
+  return last;
+}
+function changeFromPurchase(current,last){
+  return positivePrice(current)&&positivePrice(last) ? (Number(current)-last)/last*100 : null;
+}
+
+// 比率にはトラッカーの株価と保有取込で確認できる数量だけを使う。
+function reviewPortfolio(){
+  const sectors=new Map();
+  let total=0, complete=Boolean(reviewDate(LS.get("holdings_snapshot_date")));
+  for(const s of DATA.stocks){
+    if(!LS.get("holding_"+s.code)) continue;
+    const sector=authoritativeSector(s);
+    const value=positivePrice(LS.get("shares_"+s.code))*positivePrice(s.price);
+    total+=value;
+    sectors.set(sector,(sectors.get(sector)||0)+value);
+    if(!value||sector===UNKNOWN_TSE_SECTOR) complete=false;
+  }
+  return {sectors,total,complete:complete&&total>0};
+}
+function reviewIndustry(s,portfolio){
+  const sector=authoritativeSector(s);
+  if(sector===UNKNOWN_TSE_SECTOR) return "業種未確認";
+  const value=portfolio.sectors.get(sector);
+  if(portfolio.complete){
+    const ratio=(value||0)/portfolio.total*100;
+    return value? `業種の時価比率 ${fmt(ratio,1)}%${ratio>10?"（10%目安超）":""}` : "取込保有にない業種";
+  }
+  return portfolio.sectors.has(sector)?"取込保有と同じ業種":"";
+}
+function reviewDividend(s){
+  const st=dividendStability(s), first=st.history[0]?.year, end=st.history.at(-1)?.year;
+  if(st.key==="pause") return {stop:"無配期間あり",label:st.label};
+  if(["green","amber","red","red-partial"].includes(st.key)){
+    return {stop:"普通配当の減配歴あり",label:`減配${st.cuts}回${first?`（${first}〜${end}年）`:""}`};
+  }
+  if(st.key==="blue"||st.key==="aqua"){
+    if(!dividendGaps(st.history).length) return {label:`減配なし（${first}〜${end}年）`};
+    return {stop:"普通配当の履歴に欠落年あり",label:"配当要確認"};
+  }
+  return {stop:st.coverage==="not_applicable"?"ETF分配金・別途確認":"普通配当の履歴を確認",label:st.label};
+}
+function reviewRows(){
+  const groups={add:[],new:[],wait:[]};
+  const portfolio=reviewPortfolio(), snapshot=reviewDate(LS.get("holdings_snapshot_date"));
+  const today=todayInJapan(), byCode=new Map();
+  for(const r of purchaseReports.values()){
+    if(!byCode.has(r.code)) byCode.set(r.code,[]);
+    byCode.get(r.code).push(r);
+  }
+  for(const s of DATA.stocks){
+    const code=s.code, held=Boolean(LS.get("holding_"+code));
+    const records=byCode.get(code)||[];
+    const last=lastPurchase(code,records);
+    const report=records.find(r=>r.date===today);
+    const owned=held||records.some(r=>r.execution&&r.execution.date>=snapshot);
+    const tagged=Boolean(LS.get("candidate_"+code)||LS.get("watch_"+code)||crashBuyTagged(code));
+    const target=positivePrice(LS.get("review_watch_price_"+code));
+    const price=positivePrice(s.price), forecast=dividendBasis(s,false);
+    const y=s.error?null:dividendYield(forecast.forecast,price);
+    if(!owned&&!last.pending&&!report&&!tagged&&!target&&(!(y>=NEW_CANDIDATE_MIN_YIELD)||!snapshot)) continue;
+    const change=owned?changeFromPurchase(price,last.price):null;
+    const audit=reviewDividend(s), industry=reviewIndustry(s,portfolio);
+    const reasons=[];
+    if(last.pending) reasons.push("買付申告済み・約定確認待ち");
+    else if(report) reasons.push("今回の買付を記録済み");
+    if(audit.stop) reasons.push(audit.stop);
+    if(s.error||!price) reasons.push("株価を確認");
+    if(typeof y!=="number") reasons.push("年間の会社予想利回りを確認");
+    const source=(window.DIV_SOURCES||{})[code], adjusted=(window.DIV_ADJUSTED||{})[code];
+    const registeredForecast=source?.forecast||adjusted?.forecast;
+    const ordinary=dividendNumber(registeredForecast?.ordinary);
+    if(!owned&&typeof y==="number"&&ordinary!==null&&dividendYield(ordinary,price)<NEW_CANDIDATE_MIN_YIELD){
+      reasons.push("普通配当だけでは利回り条件未満");
+    }
+    if(target&&price>target) reasons.push(`${fmt(target,2)}円以下で再検討`);
+    if(owned){
+      if(change===null&&!last.pending&&price) reasons.push("直近買付単価を確認");
+      if(change!==null&&change>=0) reasons.push(change>0?"直近買付より高い":"直近買付と同値");
+    }else if(!snapshot&&!last.pending&&!report) reasons.push("保有一覧の照合待ち");
+    else if(typeof y==="number"&&y<NEW_CANDIDATE_MIN_YIELD) reasons.push(`予想利回り${NEW_CANDIDATE_MIN_YIELD}%未満`);
+    const group=reasons.length?"wait":owned?"add":"new";
+    const low=pos52(s);
+    if(!reasons.length) reasons.push(owned
+      ?change<=-20?"−20％基準に到達":"直近買付より下落"
+      :low!==null&&low<=33?"予想利回り条件を通過・52週の安値圏":"予想利回り条件を通過");
+    if(industry) reasons.push(industry);
+    groups[group].push({s,y,price,change,owned,last,audit,forecast,reasons,priority:last.pending||report?0:owned?1:2});
+  }
+  const yieldOrder=(a,b)=>(typeof b.y==="number"?b.y:-1)-(typeof a.y==="number"?a.y:-1);
+  groups.add.sort((a,b)=>a.change-b.change||yieldOrder(a,b));
+  groups.new.sort((a,b)=>yieldOrder(a,b));
+  groups.wait.sort((a,b)=>a.priority-b.priority||yieldOrder(a,b));
+  return groups;
+}
+function reviewRowHtml(row){
+  const {s,y,price,change,owned,last,audit,forecast,reasons}=row;
+  const signed=change===null?"":`${change>0?"+":""}${fmt(change,1)}%`;
+  return `<tr>
+    <td><button type="button" class="today-stock" onclick="openModal('${s.code}')">${reviewEscape(s.name||s.code)}</button><small>${s.code} · ${reviewEscape(authoritativeSector(s))}${owned?" · 保有":""}</small></td>
+    <td data-label="会社予想利回り"><b>${yieldText(y)}</b><small>${forecast.forecast===null?"":reviewEscape(dividendPeriod(forecast.forecastYear))}</small></td>
+    <td data-label="株価・直近買付比">${price?fmt(price,2)+"円":"株価未確認"}<small>${last.pending?"単価確認待ち":signed?"直近買付比 "+signed:"—"}</small>${change!==null&&change<=-20?'<span class="today-trigger">−20％到達</span>':""}</td>
+    <td>${reviewEscape(reasons.join(" ／ "))}<small>${reviewEscape(audit.label)}</small></td>
+  </tr>`;
+}
+function selectReviewTab(key){
+  reviewTab=key;
+  reviewLimit=REVIEW_PAGE_SIZE;
+  renderTodayReview();
+  $("todayTab_"+key).focus();
+}
+function journalSummary(){
+  const dates=[...new Set([...purchaseReports.values()].map(r=>r.date))].sort().reverse();
+  const date=dates[0]||todayInJapan();
+  const rows=[...purchaseReports.values()].filter(r=>r.date===date);
+  const pending=[...purchaseReports.values()].filter(r=>!r.execution).length;
+  if(!rows.length) return `<strong>${date}の買付記録</strong><span class="today-note">登録なし</span>`;
+  let settled=0, declared=0, estimated=0, missing=0, confirmed=0;
+  const priceDates=new Set();
+  for(const r of rows){
+    if(r.execution){ settled+=r.execution.total||r.execution.shares*r.execution.price; confirmed++; }
+    else if(r.amount) declared+=r.amount;
+    else if(r.shares&&r.referencePrice){
+      estimated+=r.shares*r.referencePrice;
+      if(r.referenceDate) priceDates.add(r.referenceDate);
+    }else missing++;
+  }
+  const parts=[
+    confirmed?`約定 ${yen(settled)}`:"",
+    declared?`申告額 ${yen(declared)}`:"",
+    estimated?`株数から概算 ${yen(estimated)}${priceDates.size?`（${[...priceDates].sort().join("・")}株価）`:""}`:"",
+    missing?`金額未確認 ${missing}件`:"",
+  ].filter(Boolean);
+  const total=settled+declared+estimated;
+  return `<strong>${date}の買付 ${rows.length}銘柄${total?` · ${settled===total&&!missing?"":"概算 "}${yen(total)}${missing?" 集計分":""}`:""}</strong>
+    <span class="today-note">${parts.join(" ／ ")}${pending?` · 約定確認待ち 全${pending}件`:""}</span>`;
+}
+function renderTodayReview(){
+  const groups=reviewRows(), rows=groups[reviewTab];
+  const labels={add:"買い増し",new:"新規候補",wait:"見送り・確認待ち"};
+  const snapshot=reviewDate(LS.get("holdings_snapshot_date"));
+  const help={
+    add:"直近買付より下がった保有株を下落率順で表示。−20％到達には印を付けます。",
+    new:`会社予想${NEW_CANDIDATE_MIN_YIELD}%以上で、普通配当の履歴を確認できる未保有株を表示。`,
+    wait:"買付済み、直近買付以上、減配歴、データ不足などの理由を表示。",
+  };
+  const empty={
+    add:"該当する保有株はありません。「見送り・確認待ち」で理由を確認できます。",
+    new:snapshot?"条件に合う未保有株はありません。":"保有一覧を照合すると、新規候補を確認できます。",
+    wait:"見送り・確認待ちの銘柄はありません。",
+  };
+  $("todayReview").hidden=false;
+  $("todayReview").innerHTML=`
+    <div class="today-head"><div><h2 id="todayTitle">今日の候補</h2>
+      <div class="today-meta">株価更新 ${reviewEscape(DATA.updated||"未確認")} ／ 保有一覧 ${snapshot?reviewEscape(snapshot):"未照合"} ／ 利回りは会社予想の年額ベース</div></div>
+      <button class="today-action" type="button" onclick="openLastPurchaseModal()">直近買付単価を取り込む</button>
+    </div>
+    <div class="today-journal">${journalSummary()}<button class="today-action" type="button" onclick="openPurchaseJournal()">買付を記録・確認</button></div>
+    <div class="today-content">
+      <div class="today-tabs" role="group" aria-label="候補の表示">${Object.keys(labels).map(key=>`<button type="button" id="todayTab_${key}" aria-pressed="${key===reviewTab}" onclick="selectReviewTab('${key}')">${labels[key]} ${groups[key].length}</button>`).join("")}</div>
+      <p class="today-note">${help[reviewTab]}</p>
+      ${rows.length?`<table class="today-table" aria-label="${labels[reviewTab]}"><thead><tr><th scope="col">銘柄・業種</th><th scope="col">会社予想利回り</th><th scope="col">株価・直近買付比</th><th scope="col">検討理由・配当履歴</th></tr></thead><tbody>${rows.slice(0,reviewLimit).map(reviewRowHtml).join("")}</tbody></table>`:`<p class="today-note">${empty[reviewTab]}</p>`}
+      ${rows.length>reviewLimit?`<button class="today-action today-more" type="button" onclick="showMoreReview()">次の${Math.min(REVIEW_PAGE_SIZE,rows.length-reviewLimit)}件を表示</button>`:""}
+      ${reviewTab==="new"&&!snapshot?'<button class="today-action today-more" type="button" onclick="openPortfolioImport()">保有一覧を取り込む</button>':""}
+    </div>`;
+}
+function showMoreReview(){
+  const offset=reviewLimit;
+  reviewLimit+=REVIEW_PAGE_SIZE;
+  renderTodayReview();
+  $("todayReview").querySelectorAll(".today-stock")[offset]?.focus();
+}
+function setReviewWatchPrice(code,value){
+  const price=positivePrice(value);
+  if(price) LS.set("review_watch_price_"+code,price);
+  else LS.del("review_watch_price_"+code);
+  renderTodayReview();
+}
+
+function purchaseStock(code){ return DATA.stocks.find(s=>s.code===code); }
+function reportSummary(r){
+  if(r.execution) return `約定 ${r.execution.date} · ${r.execution.shares}株 · ${fmt(r.execution.price,2)}円／株 · ${yen(r.execution.total||r.execution.shares*r.execution.price)}`;
+  const details=[r.amount?`申告額 ${yen(r.amount)}`:"",r.shares?`${r.shares}株`:""].filter(Boolean);
+  return details.join(" · ")+" ／ 約定確認待ち";
+}
+function openPurchaseJournal(){
+  const rows=[...purchaseReports.values()].sort((a,b)=>b.date.localeCompare(a.date));
+  $("modal").innerHTML=`
+    <div class="today-form">
+      <button type="button" class="today-action close" aria-label="閉じる" onclick="closeModal()">×</button>
+      <h2>買付記録</h2>
+      <p class="today-note">株数か金額が分かる段階で記録できます。証券会社で約定を確認したら、日付・株数・最終約定単価を入力してください。</p>
+      <button type="button" class="today-action" onclick="openPurchaseEntry()">新しい買付を記録</button>
+      ${rows.length?`<ul class="today-records">${rows.map(r=>`<li><span><b>${reviewEscape(purchaseStock(r.code)?.name||r.code)}</b> <small>${r.date}申告</small><br>${reportSummary(r)}</span><button type="button" class="today-action" onclick="openPurchaseEntry('${r.date}','${r.code}')">${r.execution?"約定を編集":"約定を確認・編集"}</button></li>`).join("")}</ul>`:""}
+      <details><summary>買付申告CSVを取り込む</summary>
+        <p class="today-note">列名は reported_on, code, reported_purchase_yen, reported_shares。同じ申告日・銘柄の未確認記録は置き換わります。</p>
+        <label for="purchaseReportFile">CSVファイル</label>
+        <input type="file" id="purchaseReportFile" accept=".csv,text/csv" onchange="loadPurchaseReportFile(this)">
+        <label for="purchaseReportText">またはCSVを貼り付け</label>
+        <textarea id="purchaseReportText" rows="4"></textarea>
+        <button type="button" class="today-action" onclick="importPurchaseReports()">CSVを取り込む</button>
+      </details>
+      <p id="purchaseMessage" class="today-note" role="status"></p>
+    </div>`;
+  $("overlay").style.display="block";
+}
+function openPurchaseEntry(date="",code=""){
+  const r=purchaseReports.get(reportKey(date,code));
+  const execution=r?.execution;
+  $("modal").innerHTML=`
+    <div class="today-form">
+      <button type="button" class="today-action close" aria-label="閉じる" onclick="closeModal()">×</button>
+      <h2>${r?reviewEscape(purchaseStock(code)?.name||code)+"の買付記録":"買付を記録"}</h2>
+      <form id="purchaseEntry">
+        <div class="today-form-grid">
+          <label>申告日<input name="date" type="date" required max="${todayInJapan()}" value="${date||todayInJapan()}" ${r?"readonly":""}></label>
+          <label>証券コード<input name="code" required maxlength="4" value="${reviewEscape(code)}" ${r?"readonly":""}></label>
+          <label>申告した株数<input name="shares" type="number" min="1" step="1" value="${r?.shares||""}"></label>
+          <label>申告した金額（円）<input name="amount" type="number" min="1" step="1" value="${r?.amount||""}"></label>
+        </div>
+        <h3>約定を確認したら入力</h3>
+        <div class="today-form-grid">
+          <label>約定日<input name="executionDate" type="date" max="${todayInJapan()}" value="${execution?.date||""}"></label>
+          <label>約定の株数<input name="executionShares" type="number" min="1" step="1" value="${execution?.shares||""}"></label>
+          <label>最終約定単価（円）<input name="executionPrice" type="number" min="0.01" step="any" value="${execution?.price||""}"></label>
+          <label>合計約定額（円・任意）<input name="executionTotal" type="number" min="0.01" step="any" value="${execution?.total||""}"></label>
+        </div>
+        <p class="today-note">同じ申告に複数の約定がある場合は合計株数、最後の約定単価、合計約定額を入力してください。</p>
+        <p id="purchaseMessage" class="today-note" role="status"></p>
+        <button type="submit" class="today-action">保存する</button>
+        <button type="button" class="today-action" onclick="openPurchaseJournal()">買付記録に戻る</button>
+        ${r?`<button type="button" class="today-action" onclick="removePurchaseReport('${date}','${code}')">この記録を削除</button>`:""}
+      </form>
+    </div>`;
+  $("purchaseEntry").addEventListener("submit",savePurchaseEntry);
+  $("overlay").style.display="block";
+  $("purchaseEntry").querySelector(date?'input[name="executionDate"]':'input[name="code"]').focus();
+}
+function savePurchaseEntry(event){
+  event.preventDefault();
+  readPurchaseReports();
+  const fields=new FormData(event.currentTarget), message=$("purchaseMessage");
+  const date=reviewDate(fields.get("date")), code=String(fields.get("code")).trim().toUpperCase();
+  const shares=positivePrice(fields.get("shares")), amount=positivePrice(fields.get("amount"));
+  const executionDate=reviewDate(fields.get("executionDate")), executionShares=positivePrice(fields.get("executionShares"));
+  const executionPrice=positivePrice(fields.get("executionPrice")), executionTotal=positivePrice(fields.get("executionTotal"));
+  const s=purchaseStock(code), key=reportKey(date,code), existing=purchaseReports.get(key);
+  const hasExecution=executionDate||executionShares||executionPrice||executionTotal;
+  if(!s||!date||date>todayInJapan()){
+    message.textContent="申告日とトラッカーに登録済みの証券コードを入力してください。";
+    return;
+  }
+  if(hasExecution&&(!executionDate||executionDate>todayInJapan()||!executionShares||!executionPrice)){
+    message.textContent="約定日・約定の株数・最終約定単価をそろえて入力してください。";
+    return;
+  }
+  if(!hasExecution&&!shares&&!amount){
+    message.textContent="申告した株数か金額を入力してください。";
+    return;
+  }
+  if(existing&&!event.currentTarget.elements.code.readOnly){
+    message.textContent="同じ申告日と銘柄の記録があります。「買付記録に戻る」から既存の記録を編集してください。";
+    return;
+  }
+  if(existing?.execution&&!hasExecution){
+    message.textContent="確認済みの記録には約定情報が必要です。取引の記録を取り消す場合は削除できます。";
+    return;
+  }
+  const referenceDate=existing?.referenceDate||reviewDate(DATA.updated);
+  const referencePrice=existing?.referencePrice||(referenceDate&&referenceDate<=date?positivePrice(s.price):0);
+  const execution=hasExecution?{date:executionDate,shares:executionShares,price:executionPrice,total:executionTotal}:null;
+  const next=new Map(purchaseReports);
+  next.set(key,{date,code,shares,amount,referenceDate:referencePrice?referenceDate:"",referencePrice,execution});
+  if(!commitPurchaseReports(next,"買付記録を保存しました。")) return;
+}
+function removePurchaseReport(date,code){
+  if(!confirm("この買付記録を削除しますか？")) return;
+  readPurchaseReports();
+  const next=new Map(purchaseReports);
+  next.delete(reportKey(date,code));
+  commitPurchaseReports(next,"買付記録を削除しました。");
+}
+function commitPurchaseReports(next,notice){
+  try{ savePurchaseReports(next); }
+  catch(e){ $("purchaseMessage").textContent="保存できませんでした。このブラウザの保存領域を確認してください。"; return false; }
+  render();
+  openPurchaseJournal();
+  $("purchaseMessage").textContent=notice;
+  return true;
+}
+async function loadPurchaseReportFile(input){
+  if(!input.files[0]) return;
+  const field=$("purchaseReportText");
+  try{ field.value=await input.files[0].text(); }
+  catch(e){ if(field.isConnected) $("purchaseMessage").textContent="ファイルを読み取れませんでした。"; }
+}
+function importPurchaseReports(){
+  readPurchaseReports();
+  const lines=$("purchaseReportText").value.trim().split(/\r?\n/).filter(line=>line.trim());
+  const headers=splitImportLine(lines.shift()||"",",").map(v=>v.replace(/^\uFEFF/,"").trim());
+  const message=$("purchaseMessage");
+  if(!headers.includes("reported_on")||!headers.includes("code")||!lines.length){
+    message.textContent="申告日と証券コードを含むCSVを選んでください。";
+    return;
+  }
+  const next=new Map(purchaseReports);
+  let applied=0, confirmed=0;
+  for(const [index,line] of lines.entries()){
+    const values=splitImportLine(line,",");
+    const field=name=>values[headers.indexOf(name)]||"";
+    const date=reviewDate(field("reported_on")), code=field("code").trim().toUpperCase(), stock=purchaseStock(code);
+    const shares=importNumber(field("reported_shares")), amount=importNumber(field("reported_purchase_yen"));
+    const marketDate=reviewDate(DATA.updated), inputDate=reviewDate(field("reference_date"));
+    const fromFile=inputDate&&inputDate<=date?positivePrice(field("reference_price")):0;
+    const referenceDate=fromFile?inputDate:marketDate;
+    const referencePrice=fromFile||(referenceDate&&referenceDate<=date?positivePrice(stock?.price):0);
+    if(!stock||!date||date>todayInJapan()||shares<0||amount<0||!Number.isInteger(shares)||!Number.isInteger(amount)||(!shares&&!amount)){
+      message.textContent=`${index+2}行目の申告日、証券コード、株数または金額を確認してください。`;
+      return;
+    }
+    const key=reportKey(date,code);
+    if(next.get(key)?.execution){ confirmed++; continue; }
+    const previous=purchaseReports.get(key);
+    next.set(key,{date,code,shares,amount,referenceDate:fromFile?referenceDate:previous?.referenceDate||(referencePrice?referenceDate:""),referencePrice:fromFile?referencePrice:previous?.referencePrice||referencePrice,execution:null});
+    applied++;
+  }
+  if(!applied){
+    message.textContent="取り込める未確認の買付申告はありません。約定確認済みの記録は保持しました。";
+    return;
+  }
+  commitPurchaseReports(next,`${applied}件を取り込みました。${confirmed?`約定確認済みの${confirmed}件は保持しました。`:""}`);
+}
+
 async function init(){
+  window.addEventListener("storage",event=>{ if(DATA&&(event.key===PURCHASE_REPORT_KEY||event.key===null)) render(); });
   try{
     const r = await fetch("data/stocks.json?t="+Date.now());
     DATA = await r.json();
@@ -2207,7 +2634,9 @@ init();
 /* ---------- 追加機能：買い増し発動ライン・配当調査メモ（2026-08-14追加） ---------- */
 function triggerInfo(s){
   const e=eff(s);
-  const last=+LS.get("lastbuyprice_"+s.code,0)||0;
+  const purchase=lastPurchase(s.code);
+  if(purchase.pending) return {unknown:true,pending:true};
+  const last=purchase.price;
   let basis,label,kind="candidate",watchBasis=null;
   if (last>0){
     basis=last*0.8; label="20%基準"; kind="holding";
@@ -2216,7 +2645,7 @@ function triggerInfo(s){
   else if (LS.get("holding_"+s.code)){ return {unknown:true,label:"前回購入価格未確認"}; }
   else { basis=e.low52; label="52週安値（補助目安）"; }
   if (!basis||!e.price) return {unknown:true,label:"前回購入価格未確認"};
-  const gap=(e.price/basis-1)*100;
+  const gap=changeFromPurchase(e.price,basis);
   const triggered=e.price<=basis, observing=watchBasis!==null&&e.price<=watchBasis&&!triggered;
   return {basis,label,gap,triggered,observing,watchBasis,kind,last,unknown:false,sectorType:sectorType(s)};
 }
@@ -2233,11 +2662,12 @@ function enhanceModal(code){
   let html="";
   if (ti){
     if(ti.unknown){
-      html+="<h3>買い増し基準</h3><p class=\"kome c-orange\">前回購入価格が未確認のため、20%基準は表示していません。平均取得単価では代用していません。</p>";
+      if(ti.pending) html+='<h3>買い増し基準</h3><p class="kome c-orange">買付申告済み・約定確認待ち</p>';
+      else html+="<h3>買い増し基準</h3><p class=\"kome c-orange\">前回購入価格が未確認のため、20%基準は表示していません。平均取得単価では代用していません。</p>";
     }else if(ti.kind==="candidate"){
       html+="<h3>新規購入の価格目安</h3><div class=\"kv\"><div><span>現在値（自動取得）</span><b>"+yen(eff(s).price)+"</b></div><div><span>52週安値（補助目安）</span><b>"+yen(ti.basis)+"</b></div><div><span>52週安値から</span><b>"+(ti.gap>=0?"+":"")+fmt(ti.gap,1)+"%</b></div></div><p class=\"kome\">52週安値はリベ大流の中心ルールではありません。配当・財務・過去の利回りやPER/PBRと一緒に確認します。</p>";
     }else{
-      const current=eff(s).price, fromLast=(current/ti.last-1)*100;
+      const current=eff(s).price, fromLast=changeFromPurchase(current,ti.last);
       const status=ti.triggered?"20%基準到達・要確認":ti.observing?"観察圏（-10〜0%）":"基準未到達";
       html+="<h3>暴落時の買い増し基準</h3><div class=\"kv\"><div><span>現在値（自動取得）</span><b>"+yen(current)+"</b></div><div><span>前回購入価格</span><b>"+yen(ti.last)+"</b></div><div><span>前回購入比</span><b class=\""+(fromLast<=-20?"c-red":ti.observing?"c-orange":"c-blue")+"\">"+(fromLast>=0?"+":"")+fmt(fromLast,1)+"%</b></div><div><span>20%基準</span><b>"+yen(ti.basis)+"</b></div>"+(ti.watchBasis?"<div><span>ディフェンシブ観察線（-10%）</span><b>"+yen(ti.watchBasis)+"</b></div>":"")+"<div><span>現在の状態</span><b class=\""+(ti.triggered?"c-red":ti.observing?"c-orange":"")+"\">"+status+"</b></div></div><p class=\"kome\">基準到達は自動的な買いサインではありません。業績・配当の安全性を確認し、今回分を2〜3回に分けます。購入後は、その約定価格を次の「前回購入価格」に更新してください。</p>";
     }
