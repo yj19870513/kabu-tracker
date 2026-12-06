@@ -75,12 +75,16 @@
       "2026": 45.75
     },
     "actual_latest": {
-      "year": "2025",
-      "value": 43.88
+      "year": "2026",
+      "month": 6,
+      "value": 45.75
     },
     "forecast": {
-      "year": "2026",
-      "value": 45.75
+      "year": "2027",
+      "month": 6,
+      "value": 46.5,
+      "announced_on": "2026-11-10",
+      "source_url": "https://www2.jpx.co.jp/disc/14140/140120261110571364.pdf#page=1"
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
@@ -1614,7 +1618,19 @@
         "url": "https://irbank.net/E31023/results",
         "period": "2009〜2025年実績"
       }
-    ]
+    ],
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 58,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/39010/140120261111572739.pdf#page=1"
+    },
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 52
+    }
   },
   "3912": {
     "status": "reviewed",
@@ -1949,7 +1965,10 @@
     },
     "forecast": {
       "year": "2027",
-      "value": 79
+      "month": 3,
+      "value": 79,
+      "announced_on": "2026-10-29",
+      "source_url": "https://www2.jpx.co.jp/disc/42050/140120261028558516.pdf#page=1"
     },
     "confidence": "low",
     "note": "IR BANKの配当履歴を取得済み。記念配当・特別配当の除外、年度途中の株式分割、一次資料との照合が未完了のため、減配判定は保留。",
@@ -3597,7 +3616,21 @@
         "url": "https://www.insource.co.jp/ir/",
         "period": "株式分割・配当の確認"
       }
-    ]
+    ],
+    "forecast": {
+      "year": "2027",
+      "month": 9,
+      "value": 36,
+      "announced_on": "2026-11-02",
+      "source_url": "https://www.insource.co.jp/resource/pdf/ir/26110204.pdf#page=1"
+    },
+    "actual_latest": {
+      "year": "2026",
+      "month": 9,
+      "value": 35,
+      "ordinary": 29.5,
+      "commemorative": 5.5
+    }
   },
   "6240": {
     "status": "reviewed",
@@ -3922,7 +3955,10 @@
     },
     "forecast": {
       "year": "2027",
-      "value": 50
+      "month": 3,
+      "value": 50,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www.sinko.co.jp/news_ir/assets/20261112_ir_2Q.pdf#page=1"
     },
     "confidence": "low",
     "note": "IR BANKの配当履歴を取得済み。記念配当・特別配当の除外、年度途中の株式分割、一次資料との照合が未完了のため、減配判定は保留。",
@@ -4509,7 +4545,10 @@
     },
     "forecast": {
       "year": "2027",
-      "value": 240
+      "month": 3,
+      "value": 240,
+      "announced_on": "2026-11-11",
+      "source_url": "https://www2.jpx.co.jp/disc/72920/140120261111572584.pdf#page=1"
     },
     "confidence": "low",
     "note": "IR BANKの配当履歴を取得済み。記念配当・特別配当の除外、年度途中の株式分割、一次資料との照合が未完了のため、減配判定は保留。",
@@ -4608,11 +4647,12 @@
       "2022": 60,
       "2023": 60,
       "2024": 60,
-      "2025": 100
+      "2025": 60,
+      "2026": 70
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
-    "note": "2011年9月1日の1株2分割を反映。2015年は創業100周年記念配当を含むため通常配当50円として表示。2026年予想は創業110周年記念配当の影響があるため判定対象外。2008年以降の通常配当ベースで実質減配なし。",
+    "note": "2011年9月1日の1株2分割を反映。2015年は創業100周年記念配当を含むため通常配当50円として表示。2025年8月期の総額100円は普通60円と創業110周年記念40円。履歴は普通配当60円。2008年以降の通常配当ベースで実質減配なし。",
     "sources": [
       {
         "kind": "dividend",
@@ -4626,7 +4666,19 @@
         "url": "https://www.nagaileben.co.jp/ir/",
         "period": "株式分割・記念配当の確認"
       }
-    ]
+    ],
+    "forecast": {
+      "year": "2027",
+      "month": 8,
+      "value": 70,
+      "announced_on": "2026-10-01",
+      "source_url": "https://www.nagaileben.co.jp/wp-content/uploads/2026/06/86eedded98f1e3454885194cea08501e.pdf#page=1"
+    },
+    "actual_latest": {
+      "year": "2026",
+      "month": 8,
+      "value": 70
+    }
   },
   "7483": {
     "status": "source_history_pending",
@@ -6324,7 +6376,19 @@
         "url": "https://www.stepnet.co.jp/ir/",
         "period": "記念配当・配当方針の確認"
       }
-    ]
+    ],
+    "forecast": {
+      "year": "2027",
+      "month": 9,
+      "value": 94,
+      "announced_on": "2026-10-29",
+      "source_url": "https://www.stepnet.co.jp/company/data/202609FR.pdf#page=1"
+    },
+    "actual_latest": {
+      "year": "2026",
+      "month": 9,
+      "value": 91
+    }
   },
   "9882": {
     "status": "source_history_pending",

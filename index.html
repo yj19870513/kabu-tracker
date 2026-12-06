@@ -589,7 +589,9 @@ function dividendBasis(s,includeManual=true){
   }
   // 確定済み年度と同年以前の古い予想を、将来の予想として使わない。
   if(actualYear&&forecastYear&&Number(forecastYear)<=Number(actualYear)){ next=null; forecastYear=""; }
-  return {actual,forecast:next,value:next??actual,actualYear,forecastYear,source:"登録済み配当資料",warning:actual===null&&next===null?"配当未確認":null};
+  const review=next!==null&&forecast.review_note?String(forecast.review_note):"";
+  return {actual,forecast:review?null:next,value:review?null:(next??actual),actualYear,forecastYear,
+    forecastRecord:forecastYear?forecast:null,review,source:"登録済み配当資料",warning:actual===null&&next===null?"配当未確認":null};
 }
 function dividendYield(value,price){
   const v=dividendNumber(value), p=Number(price);
@@ -598,6 +600,19 @@ function dividendYield(value,price){
 }
 function yieldText(y){ return y===null?"未確認":y==="anomaly"?"要確認（異常値）":fmt(y)+"%"; }
 function dividendPeriod(year){ return /^\d{4}$/.test(year)?year+"年決算":year||"対象年未確認"; }
+function forecastPeriod(d){
+  const m=d.forecastRecord?.month;
+  return Number.isInteger(m)&&m>=1&&m<=12?`${d.forecastYear}年${m}月期`:dividendPeriod(d.forecastYear);
+}
+function forecastCitation(d){
+  if(d.review) return "再確認中 · "+reviewEscape(d.review);
+  if(!d.forecastRecord) return "会社予想未確認";
+  const {announced_on,source_url}=d.forecastRecord;
+  const date=/^\d{4}-\d{2}-\d{2}$/.test(announced_on)?`会社発表 ${announced_on}`:"発表日未確認";
+  const link=/^https:\/\//i.test(source_url)?
+    `<a href="${reviewEscape(source_url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">会社資料</a>`:"出典未確認";
+  return date+" · "+link;
+}
 function dividendBreakdownRows(s){
   const source=(window.DIV_SOURCES||{})[s.code], adjusted=(window.DIV_ADJUSTED||{})[s.code];
   const basis=dividendBasis(s,false);
@@ -629,12 +644,19 @@ function dividendBreakdownHtml(s){
 }
 function dividendYieldPanel(s,detail=false){
   const d=dividendBasis(s,false), e=rawEff(s), m=manual(s.code);
-  const row=(label,value,year,kind)=>`<div class="yield-row ${kind}"><span>${label}</span><b>${s.error?"取得エラー":yieldText(dividendYield(value,e.price))}</b><small>${value===null?"配当額未確認":`${dividendPeriod(year)} · 年${divFmt(value)}円／株`}</small></div>`;
+  const row=(label,value,period,kind)=>`<div class="yield-row ${kind}"><span>${label}</span><b>${s.error?"取得エラー":yieldText(dividendYield(value,e.price))}</b><small>${value===null?(d.review&&kind==="forecast"?reviewEscape(period):"配当額未確認"):`${reviewEscape(period)} · 年${divFmt(value)}円／株`}${kind==="forecast"?"<br>"+forecastCitation(d):""}</small></div>`;
   const entered=dividendNumber(m.dividend);
   const extra=entered===null?"":`<div class="yield-input">${m.portfolio_market_snapshot?"管理シート":"手動"}入力値：${yieldText(dividendYield(entered,e.price))}（年${divFmt(entered)}円／株・予想／実績の区分未確認）</div>`;
-  return `<div class="yield-pair">${row("会社予想",d.forecast,d.forecastYear,"forecast")}${row("直近実績",d.actual,d.actualYear,"actual")}${extra}</div>${detail?'<p class="kome">年間1株配当 ÷ 表示株価 × 100（税引前）。<br>会社予想＝表示年の予定額 ／ 実績＝過去の確定額。<br>今から買って受け取れる残りの配当とは異なります。</p><details class="kome"><summary>配当の基準について</summary>会社予想は表示した対象年の登録値で、翌年の予想とは限りません。実績は登録済みの最新の確定額です。過去の普通配当履歴を使う銘柄は記念・特別配当を除きます。内訳・確認日は下の出典を参照。</details><p class="kome"></p>':""}`;
+  return `<div class="yield-pair">${row("会社予想",d.forecast,forecastPeriod(d),"forecast")}${row("直近実績",d.actual,dividendPeriod(d.actualYear),"actual")}${extra}</div>${detail?'<p class="kome">年間1株配当 ÷ 表示株価 × 100（税引前）。<br>会社予想＝表示年の予定額 ／ 実績＝過去の確定額。<br>今から買って受け取れる残りの配当とは異なります。</p><details class="kome"><summary>配当の基準について</summary>会社予想は表示した対象年の登録値で、翌年の予想とは限りません。実績は登録済みの最新の確定額です。過去の普通配当履歴を使う銘柄は記念・特別配当を除きます。内訳・確認日は下の出典を参照。</details><p class="kome"></p>':""}`;
 }
-function adoptedDividendLabel(s){ const d=dividendBasis(s); return d.value===null?"配当未確認":d.source.includes("入力値")?d.source:d.forecast!==null?"会社予想":"実績で仮置き"; }
+function adoptedDividendHtml(s){
+  const d=dividendBasis(s);
+  if(d.source.includes("入力値")) return `${d.source} · 対象期未確認 · 年${divFmt(d.value)}円／株`;
+  if(d.review) return forecastCitation(d);
+  if(d.forecast!==null) return `会社予想 · ${reviewEscape(forecastPeriod(d))} · 年${divFmt(d.value)}円／株<br>${forecastCitation(d)}`;
+  if(d.actual!==null) return `実績で仮置き · ${reviewEscape(dividendPeriod(d.actualYear))} · 年${divFmt(d.actual)}円／株`;
+  return "配当未確認";
+}
 function eff(s){
   const e=rawEff(s), d=dividendBasis(s);
   if(d.value!==null&&d.value!==undefined){
@@ -1880,7 +1902,7 @@ function openSimulator(){
     const e=eff(s), shares=simSharesForBudget(+x.amount||0,e.price), cost=shares*(e.price||0), div=shares*(e.dividend||0), diff=cost-(+x.amount||0), diffLabel=diff>0?` <span class="kome c-orange">（予算+${yen(diff)}）</span>`:"";
     const owned=Boolean(LS.get("holding_"+s.code)), ownerLabel=owned?`<span class="sim-owner held">保有</span>`:`<span class="sim-owner unheld">未保有</span>`;
     const individualYield=yieldText(adoptedYieldOf(s));
-    return `<tr><td><a href="#" class="sim-stock-link" onclick="openModal('${s.code}');return false">${s.name}</a>${ownerLabel}<br><span class="kome">${s.code}</span></td><td>${simSectorLabel(s)}<br><span class="kome">${simSectorTypeLabel(s)}</span></td><td><input type="number" min="0" step="1000" value="${+x.amount||0}" onchange="updateSimAmount(${i},this.value)" style="width:110px"> 円</td><td>${shares}株</td><td>${yen(cost)}${diffLabel}</td><td>${individualYield}<br><span class="kome">${adoptedDividendLabel(s)}<br>年間配当 ${yen(e.dividend)}</span></td><td>+${yen(div)}</td><td><button class="tagbtn" onclick="removeSimItem(${i})">削除</button></td></tr>`;
+    return `<tr><td><a href="#" class="sim-stock-link" onclick="openModal('${s.code}');return false">${s.name}</a>${ownerLabel}<br><span class="kome">${s.code}</span></td><td>${simSectorLabel(s)}<br><span class="kome">${simSectorTypeLabel(s)}</span></td><td><input type="number" min="0" step="1000" value="${+x.amount||0}" onchange="updateSimAmount(${i},this.value)" style="width:110px"> 円</td><td>${shares}株</td><td>${yen(cost)}${diffLabel}</td><td>${individualYield}<br><span class="kome">${adoptedDividendHtml(s)}</span></td><td>${e.dividend===null?"未確認":"+"+yen(div)}</td><td><button class="tagbtn" onclick="removeSimItem(${i})">削除</button></td></tr>`;
   }).join("");
   const inputBudgetTotal=basket.reduce((n,x)=>n+(+x.amount||0),0);
   const estimatedCostTotal=basket.reduce((n,x)=>{const s=DATA.stocks.find(v=>v.code===x.code);if(!s)return n;const e=eff(s);return n+simSharesForBudget(+x.amount||0,e.price)*(e.price||0);},0);
@@ -2347,7 +2369,7 @@ function reviewRows(){
     if(holdNote) reasons.push(holdNote);
     if(audit.stop) reasons.push(audit.stop);
     if(s.error||!price) reasons.push("株価を確認");
-    if(typeof y!=="number") reasons.push("年間の会社予想利回りを確認");
+    if(typeof y!=="number") reasons.push(forecast.review?"会社予想配当を再確認中":"年間の会社予想利回りを確認");
     const source=(window.DIV_SOURCES||{})[code], adjusted=(window.DIV_ADJUSTED||{})[code];
     const registeredForecast=source?.forecast||adjusted?.forecast;
     const ordinary=dividendNumber(registeredForecast?.ordinary);
@@ -2419,6 +2441,7 @@ function updateReviewProjection(panel){
   const percent=v=>v===null?"—":fmt(v,2)+"%";
   const metric=(name,pair)=>`<dt>${reviewEscape(name)}</dt><dd>${pair?pair.map(percent).join(" → "):"未確認"}</dd>`;
   output.innerHTML=`<b>購入額 ${fmt(p.value,2)}円</b><small>年間配当 ${p.dividend===null?"未確認":"＋"+fmt(p.dividend,2)+"円"}（税引前）</small>
+    <small>試算に採用：${adoptedDividendHtml(s)}</small>
     <small>購入前 → 購入後</small><dl>
     ${metric("銘柄（時価）",p.stock)}${metric(portfolioSectorName(s)+"（時価）",p.sector)}
     ${metric("ディフェンシブ（年間配当）",p.defensive)}</dl>
@@ -2430,7 +2453,7 @@ function reviewRowHtml(row){
   const signed=change===null?"":`${change>0?"+":""}${fmt(change,1)}%`;
   return `<tr>
     <td><button type="button" class="today-stock" onclick="openModal('${s.code}')">${reviewEscape(s.name||s.code)}</button><small>${s.code} · ${reviewEscape(authoritativeSector(s))}${owned?" · 保有":""}</small></td>
-    <td data-label="会社予想利回り"><b>${yieldText(y)}</b><small>${forecast.forecast===null?"":reviewEscape(dividendPeriod(forecast.forecastYear))}</small></td>
+    <td data-label="会社予想利回り"><b>${yieldText(y)}</b><small>${forecast.forecast===null?(forecast.review?reviewEscape(forecastPeriod(forecast))+"<br>":""):`${reviewEscape(forecastPeriod(forecast))} · 年${divFmt(forecast.forecast)}円／株<br>`}${forecastCitation(forecast)}</small></td>
     <td data-label="株価・直近買付比">${price?fmt(price,2)+"円":"株価未確認"}<small>${last.pending?"単価確認待ち":signed?"直近買付比 "+signed:"—"}</small>${change!==null&&change<=-20?'<span class="today-trigger">−20％到達</span>':""}</td>
     <td>${reviewEscape(reasons.join(" ／ "))}<small>${reviewEscape(audit.label)}</small>
       ${canProject?`<details class="today-projection" data-code="${s.code}" ontoggle="if(this.open)updateReviewProjection(this)">
