@@ -513,6 +513,7 @@
 let DATA = null, TAB = "all", FIL_HOLD = null, FIL_LOW = false, FIL_UNHELD_SECTOR = false, SUPPORT_OPEN = true;
 let GAKUCHO_INTRO = {stocks:[]};
 let GAKUCHO_CODES = new Set();
+let GAKUCHO_LOADED = false;
 const FIL_BORDERS = new Set();
 const FIL_BUY_ZONES = new Set();
 const $ = id => document.getElementById(id);
@@ -814,7 +815,10 @@ const DIVIDEND_FILTER_LABELS={
 function refreshDividendFilterCounts(){
   if(!DATA) return;
   const counts={};
-  DATA.stocks.filter(s=>!s.error).forEach(s=>{ const key=dividendStability(s).key; counts[key]=(counts[key]||0)+1; });
+  const stocks=DATA.stocks.filter(s=>!s.error);
+  const scope=TAB==="gakucho" ? stocks.filter(isGakuchoIntro)
+    : TAB==="notGakucho" ? stocks.filter(s=>GAKUCHO_LOADED&&!isGakuchoIntro(s)) : stocks;
+  scope.forEach(s=>{ const key=dividendStability(s).key; counts[key]=(counts[key]||0)+1; });
   document.querySelectorAll("#borderFilter button[data-border]").forEach(btn=>{
     const key=btn.dataset.border;
     btn.innerHTML=`${DIVIDEND_FILTER_LABELS[key]} <small>${counts[key]||0}</small>`;
@@ -1173,7 +1177,7 @@ function tagOf(code){
 function crashBuyTagged(code){ return !!LS.get("crashbuy_"+code); }
 
 /* ---------- フィルター＆描画 ---------- */
-const TABS = [["all","全銘柄"],["y4","予想4%以上"],["y37","予想3.7%以上"],["holding","保有中"],["watch","ウォッチ"],["candidate","候補"],["gakucho","学長紹介"],["top30","トップ30"],["error","エラー"]];
+const TABS = [["all","全銘柄"],["y4","予想4%以上"],["y37","予想3.7%以上"],["holding","保有中"],["watch","ウォッチ"],["candidate","候補"],["gakucho","学長紹介"],["notGakucho","学長紹介以外"],["top30","トップ30"],["error","エラー"]];
 function isGakuchoIntro(s){ return GAKUCHO_CODES.has(String(s.code)); }
 function buyChange(s){
   if(!LS.get("holding_"+s.code)) return null;
@@ -1252,6 +1256,7 @@ function filtered(){
     if (TAB==="y37") list = list.filter(s=>{const y=yieldOf(s); return y!=="anomaly"&&y>=3.7;});
     if (["holding","watch","candidate"].includes(TAB)) list = list.filter(s=>LS.get(TAB+"_"+s.code));
     if (TAB==="gakucho") list = list.filter(isGakuchoIntro);
+    if (TAB==="notGakucho") list = GAKUCHO_LOADED ? list.filter(s=>!isGakuchoIntro(s)) : [];
     if (TAB==="top30") list = list.filter(s=>top30Score(s)!==null).sort((a,b)=>top30Score(b)-top30Score(a)).slice(0,30);
   }
   if (sec) list = list.filter(s=>cardSectorName(s)===sec);
@@ -1295,10 +1300,12 @@ function triggerCounts(){
 function tabLabel(k,label,counts){ return `${label}${counts[k]===undefined?"":` <small>${counts[k]}</small>`}`; }
 function refreshTabs(){
   const ok=DATA.stocks.filter(s=>!s.error), ys=ok.map(s=>yieldOf(s)).filter(y=>y!==null&&y!=="anomaly");
+  const gakuchoCount=countGakucho();
   const counts={all:ok.length,y4:ys.filter(y=>y>=4).length,y37:ys.filter(y=>y>=3.7).length,
-    holding:countTagged("holding"),watch:countTagged("watch"),candidate:countTagged("candidate"),gakucho:`${countGakucho()}/${countGakuchoTotal()}`,
+    holding:countTagged("holding"),watch:countTagged("watch"),candidate:countTagged("candidate"),gakucho:`${gakuchoCount}/${countGakuchoTotal()}`,
+    notGakucho:GAKUCHO_LOADED?ok.length-gakuchoCount:undefined,
     error:DATA.stocks.filter(s=>s.error||yieldOf(s)==="anomaly").length};
-  $("tabs").innerHTML=TABS.map(([k,l])=>`<div class="tab ${k===TAB?"on":""}" data-k="${k}">${tabLabel(k,l,counts)}</div>`).join("");
+  $("tabs").innerHTML=TABS.map(([k,l])=>`<button type="button" class="tab ${k===TAB?"on":""}" data-k="${k}" aria-pressed="${k===TAB}">${tabLabel(k,l,counts)}</button>`).join("");
 }
 function card52wMini(s){
   const p=pos52(s), e=eff(s);
@@ -1358,7 +1365,9 @@ function render(){
   // 保有状況の正本は管理シート。ここでは配当ベースの偏り確認と購入前シミュレーションに絞る
   $("holdArea").innerHTML = TAB==="holding" ? `<div class="hold-note"><span><b>保有管理は管理シートが正本です。</b><br>${/^\d{4}-\d{2}-\d{2}$/.test(LS.get("holdings_snapshot_date"))?`保有一覧の基準日：${LS.get("holdings_snapshot_date")}。`:"保有一覧は未照合です。"} この画面では保有銘柄のカード確認と、購入前後のバランス試算ができます。</span><button class="btn" onclick="openSimulator()">🧮 購入後を試算する</button></div>${holdingDividendRotation()}` : "";
   // カード
-  $("grid").innerHTML = list.map(card).join("") || `<div style="color:var(--muted)">該当なし</div>`;
+  const emptyMessage=TAB==="notGakucho"&&!GAKUCHO_LOADED
+    ?"学長紹介リストを読み込めませんでした。画面を再読み込みしてください。":"該当なし";
+  $("grid").innerHTML = list.map(card).join("") || `<div style="color:var(--muted)">${emptyMessage}</div>`;
 }
 function card(s){
   const e=eff(s), y=yieldOf(s), sc=qualityScore(s), t=tagOf(s.code), p=pos52(s);
@@ -2596,7 +2605,8 @@ async function init(){
   try{
     const r = await fetch("data/gakucho_intro_stocks.json?t="+Date.now());
     GAKUCHO_INTRO = await r.json();
-    GAKUCHO_CODES = new Set((GAKUCHO_INTRO.stocks||[]).map(x=>String(x.code).padStart(4,"0")));
+    GAKUCHO_CODES = new Set(GAKUCHO_INTRO.stocks.map(x=>String(x.code).padStart(4,"0")));
+    GAKUCHO_LOADED = true;
   }catch(e){
     GAKUCHO_INTRO = {stocks:[]};
     GAKUCHO_CODES = new Set();
@@ -2606,12 +2616,12 @@ async function init(){
   liveVix();
   tdrView();
   $("tdr").addEventListener("change",e=>{ LS.set("tdr_value",e.target.value); tdrView(); });
-  $("tabs").innerHTML = TABS.map(([k,l])=>`<div class="tab ${k===TAB?"on":""}" data-k="${k}">${l}</div>`).join("");
+  refreshTabs();
   $("tabs").addEventListener("click",e=>{
-    const k=e.target.dataset.k; if(!k) return;
+    const k=e.target.closest("[data-k]")?.dataset.k; if(!k) return;
     TAB=k;
-    document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.dataset.k===k));
     render();
+    $("tabs").querySelector(".tab.on")?.focus();
   });
   const secs=[...new Set(PORTFOLIO_SECTORS.concat(DATA.stocks.map(authoritativeSector)))];
   if(DATA.stocks.some(s=>cardSectorName(s)===UNKNOWN_TSE_SECTOR)) secs.push(UNKNOWN_TSE_SECTOR);
