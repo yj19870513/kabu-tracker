@@ -472,6 +472,8 @@
     <div class="qf" id="qf">
       <button data-f="hold">保有のみ</button>
       <button data-f="unhold">未保有のみ</button>
+      <button type="button" data-exclude-tag="candidate" aria-pressed="false">候補タグなし</button>
+      <button type="button" data-exclude-tag="watch" aria-pressed="false">ウォッチなし</button>
       <button data-f="unheldSector" class="sector-filter">未保有セクターのみ</button>
       <button data-f="low">📉安値圏のみ</button>
       <button class="bulk-danger" type="button" onclick="bulkClearCandidate()">候補タグを全解除</button>
@@ -514,6 +516,7 @@ let DATA = null, TAB = "all", FIL_HOLD = null, FIL_LOW = false, FIL_UNHELD_SECTO
 let GAKUCHO_INTRO = {stocks:[]};
 let GAKUCHO_CODES = new Set();
 let GAKUCHO_LOADED = false;
+const FIL_EXCLUDED_TAGS = new Set();
 const FIL_BORDERS = new Set();
 const FIL_BUY_ZONES = new Set();
 const $ = id => document.getElementById(id);
@@ -1264,6 +1267,7 @@ function filtered(){
   if (q) list = list.filter(s=>(s.name||"").toLowerCase().includes(q)||s.code.includes(q));
   if (FIL_HOLD===true) list = list.filter(s=>LS.get("holding_"+s.code));
   if (FIL_HOLD===false) list = list.filter(s=>!LS.get("holding_"+s.code));
+  for (const tag of FIL_EXCLUDED_TAGS) list = list.filter(s=>!LS.get(tag+"_"+s.code));
   if (FIL_UNHELD_SECTOR) { const held=heldSectorSet(); list = list.filter(s=>!held.has(cardSectorName(s))); }
   if (FIL_LOW) list = list.filter(s=>{ const p=pos52(s); return p!==null&&p<=33; });
   if (FIL_BUY_ZONES.size) list = list.filter(s=>{
@@ -1343,7 +1347,7 @@ function render(){
   renderTodayReview();
   const list = filtered();
   const filtersActive=TAB!=="all"||FIL_HOLD!==null||FIL_LOW||FIL_UNHELD_SECTOR||
-    FIL_BORDERS.size||FIL_BUY_ZONES.size||$("secSel").value||Number($("scoreSel").value);
+    FIL_EXCLUDED_TAGS.size||FIL_BORDERS.size||FIL_BUY_ZONES.size||$("secSel").value||Number($("scoreSel").value);
   $("activeStockFilters").textContent=filtersActive?"（絞り込み中）":"";
   refreshTabs();
   refreshDividendFilterCounts();
@@ -2634,6 +2638,16 @@ async function init(){
   $("q").addEventListener("input",render);
   $("supportToggle").addEventListener("click",()=>setSupportOpen(!SUPPORT_OPEN));
   $("qf").addEventListener("click",e=>{
+    const excludeButton=e.target.closest("button[data-exclude-tag]");
+    if(excludeButton){
+      const tag=excludeButton.dataset.excludeTag;
+      const active=!FIL_EXCLUDED_TAGS.has(tag);
+      if(active) FIL_EXCLUDED_TAGS.add(tag); else FIL_EXCLUDED_TAGS.delete(tag);
+      excludeButton.classList.toggle("on",active);
+      excludeButton.setAttribute("aria-pressed",String(active));
+      render();
+      return;
+    }
     const f=e.target.dataset.f; if(!f) return;
     if (f==="hold") FIL_HOLD = FIL_HOLD===true ? null : true;
     if (f==="unhold") FIL_HOLD = FIL_HOLD===false ? null : false;
