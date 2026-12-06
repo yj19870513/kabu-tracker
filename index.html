@@ -90,7 +90,11 @@
   .filter-collapse > summary::before { content:"▶"; font-size:9px; color:var(--blue); }
   .filter-collapse[open] > summary::before { content:"▼"; }
   .filter-collapse > summary:hover { color:var(--text); }
-  .filter-collapse .buy-filter { margin-top:8px; margin-bottom:0; }
+  .stock-list-title { margin:22px 0 8px; font-size:18px; }
+  .stock-search input { width:min(100%, 320px); }
+  .stock-options[open] > summary { margin-bottom:12px; }
+  .stock-options > summary { color:var(--blue); padding:8px 0; }
+  .stock-options .buy-filter { margin-top:8px; }
   /* カード */
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(268px,1fr)); gap:20px; }
   .card { background:var(--card); border:none; border-radius:var(--radius); padding:20px; cursor:pointer; position:relative; box-shadow:none; transition:box-shadow .2s ease, transform .2s ease; }
@@ -437,53 +441,54 @@
     <div class="market-item"><div class="lbl">騰落レシオ（手動入力）</div><input id="tdr" type="number" step="0.1" placeholder="入力する"> <b id="tdrView"></b></div>
   </div>
 
-  <div class="tabs" id="tabs"></div>
-  <div class="ctrl">
-    <div class="sort-panel" id="sortPanel">
-      <label>運用ビュー<select id="sortPreset">
-        <option value="yield">会社予想利回り重視</option>
-        <option value="new">新規購入候補（推奨）</option>
-        <option value="holding">保有の買い増し</option>
-        <option value="value">割安確認（PER・PBR）</option>
-        <option value="stability">配当安定性</option>
-        <option value="custom">自由設定</option>
-      </select></label>
-      <label>① 第1条件<select class="sort-step" id="sort1"></select></label>
-      <label>② 第2条件<select class="sort-step" id="sort2"></select></label>
-      <label>③ 第3条件<select class="sort-step" id="sort3"></select></label>
-      <span class="sort-note">左から順に優先。データなしは自動的に後ろへ。</span>
+  <h2 class="stock-list-title">銘柄一覧</h2>
+  <div class="ctrl stock-search"><input id="q" type="search" aria-label="銘柄名・コード検索" placeholder="銘柄名・コード検索"></div>
+  <details class="filter-collapse stock-options">
+    <summary>並べ替え・絞り込み<span id="activeStockFilters"></span></summary>
+    <div class="tabs" id="tabs"></div>
+    <div class="ctrl">
+      <div class="sort-panel" id="sortPanel">
+        <label>並べ替え<select id="sortPreset">
+          <option value="yield">会社予想利回り重視</option>
+          <option value="new">配当安定性・財務・安値圏</option>
+          <option value="holding">直近買付からの下落順</option>
+          <option value="value">割安確認（PER・PBR）</option>
+          <option value="stability">配当安定性</option>
+          <option value="custom">自由設定</option>
+        </select></label>
+        <label>① 第1条件<select class="sort-step" id="sort1"></select></label>
+        <label>② 第2条件<select class="sort-step" id="sort2"></select></label>
+        <label>③ 第3条件<select class="sort-step" id="sort3"></select></label>
+        <span class="sort-note">左から順に優先。データなしは自動的に後ろへ。</span>
+      </div>
+      <select id="secSel"><option value="">全セクター</option></select>
+      <select id="scoreSel">
+        <option value="0">スコア指定なし</option>
+        <option value="4">スコア4以上</option>
+        <option value="6">スコア6以上</option>
+        <option value="8">スコア8</option>
+      </select>
     </div>
-    <select id="secSel"><option value="">全セクター</option></select>
-    <select id="scoreSel">
-      <option value="0">スコア指定なし</option>
-      <option value="4">スコア4以上</option>
-      <option value="6">スコア6以上</option>
-      <option value="8">スコア8</option>
-    </select>
-    <input id="q" type="search" placeholder="銘柄名・コード検索">
-  </div>
-  <div class="qf" id="qf">
-    <button data-f="hold">保有のみ</button>
-    <button data-f="unhold">未保有のみ</button>
-    <button data-f="unheldSector" class="sector-filter">未保有セクターのみ</button>
-    <button data-f="low">📉安値圏のみ</button>
-    <button class="bulk-danger" type="button" onclick="bulkClearCandidate()">候補タグを全解除</button>
-    <button id="supportToggle" class="support-toggle" type="button" aria-pressed="true">補助情報を閉じる</button>
-  </div>
-  <div class="border-filter" id="borderFilter">
-    <span>配当安定性</span>
-    <button data-border="blue">青｜長期・減配なし</button>
-    <button data-border="aqua">水色｜減配なし・2010年以降</button>
-    <button data-border="green">緑｜減配1回・長期</button>
-    <button data-border="amber">黄｜減配1回・期間不足</button>
-    <button data-border="red">赤｜複数減配・長期</button>
-    <button data-border="red-partial">赤点線｜複数減配・期間不足</button>
-    <button data-border="pause">赤破線｜無配期間あり・要注意</button>
-    <button data-border="pending">枠なし｜確認中</button>
-    <button data-border="short">枠なし｜短期</button>
-  </div>
-  <details class="filter-collapse" id="buyFilterDetails">
-    <summary>買い増し価格帯で絞り込む</summary>
+    <div class="qf" id="qf">
+      <button data-f="hold">保有のみ</button>
+      <button data-f="unhold">未保有のみ</button>
+      <button data-f="unheldSector" class="sector-filter">未保有セクターのみ</button>
+      <button data-f="low">📉安値圏のみ</button>
+      <button class="bulk-danger" type="button" onclick="bulkClearCandidate()">候補タグを全解除</button>
+      <button id="supportToggle" class="support-toggle" type="button" aria-pressed="true">補助情報を閉じる</button>
+    </div>
+    <div class="border-filter" id="borderFilter">
+      <span>配当安定性</span>
+      <button data-border="blue">青｜長期・減配なし</button>
+      <button data-border="aqua">水色｜減配なし・2010年以降</button>
+      <button data-border="green">緑｜減配1回・長期</button>
+      <button data-border="amber">黄｜減配1回・期間不足</button>
+      <button data-border="red">赤｜複数減配・長期</button>
+      <button data-border="red-partial">赤点線｜複数減配・期間不足</button>
+      <button data-border="pause">赤破線｜無配期間あり・要注意</button>
+      <button data-border="pending">枠なし｜確認中</button>
+      <button data-border="short">枠なし｜短期</button>
+    </div>
     <div class="buy-filter" id="buyFilter">
       <span>買い増し価格帯</span>
       <button data-buy-zone="down20">−20%以下</button>
@@ -1330,6 +1335,9 @@ function render(){
   readPurchaseReports();
   renderTodayReview();
   const list = filtered();
+  const filtersActive=TAB!=="all"||FIL_HOLD!==null||FIL_LOW||FIL_UNHELD_SECTOR||
+    FIL_BORDERS.size||FIL_BUY_ZONES.size||$("secSel").value||Number($("scoreSel").value);
+  $("activeStockFilters").textContent=filtersActive?"（絞り込み中）":"";
   refreshTabs();
   refreshDividendFilterCounts();
   refreshBuyFilterCounts();
