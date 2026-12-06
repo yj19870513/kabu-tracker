@@ -2448,17 +2448,40 @@ function updateReviewProjection(panel){
     <small>${snapshot}の取込保有を基準。時価はトラッカーの株価、年間配当は購入シミュレーターと同じ採用値で試算。</small>
     ${incomplete?"<small>株数・株価・業種・配当などに未確認があり、確認済みの範囲での概算です。</small>":""}`;
 }
+function ordinaryYieldHtml(forecast,price){
+  const ordinary=dividendNumber(forecast.forecastRecord?.ordinary);
+  if(forecast.forecast==null||ordinary===null||ordinary>forecast.forecast) return "";
+  const y=dividendYield(ordinary,price);
+  return y===null?"":`<small>普通配当のみ <b>${yieldText(y)}</b>（年${divFmt(ordinary)}円／株）</small>`;
+}
+function projectionSnapshotNote(){
+  const snapshot=reviewDate(LS.get("holdings_snapshot_date"));
+  if(!snapshot) return "試算の基準となる保有一覧が未照合です。";
+  let pending=0, settled=0, sameDay=0;
+  for(const r of purchaseReports.values()){
+    const date=r.execution?.date||r.date;
+    if(date===snapshot){ sameDay++; continue; }
+    if(date<snapshot) continue;
+    if(r.execution) settled++; else pending++;
+  }
+  const notes=[snapshot+"の残高で試算"];
+  if(pending) notes.push(`残高日より後の買付申告${pending}件は約定確認・残高反映待ち`);
+  if(settled) notes.push(`約定確認済み${settled}件は次の残高取込で反映`);
+  if(sameDay) notes.push(`残高と同日の買付記録${sameDay}件は反映状況未確認`);
+  return notes.join(" · ");
+}
 function reviewRowHtml(row){
   const {s,y,price,change,owned,last,audit,forecast,reasons,canProject}=row;
   const signed=change===null?"":`${change>0?"+":""}${fmt(change,1)}%`;
   return `<tr>
     <td><button type="button" class="today-stock" onclick="openModal('${s.code}')">${reviewEscape(s.name||s.code)}</button><small>${s.code} · ${reviewEscape(authoritativeSector(s))}${owned?" · 保有":""}</small></td>
-    <td data-label="会社予想利回り"><b>${yieldText(y)}</b><small>${forecast.forecast===null?(forecast.review?reviewEscape(forecastPeriod(forecast))+"<br>":""):`${reviewEscape(forecastPeriod(forecast))} · 年${divFmt(forecast.forecast)}円／株<br>`}${forecastCitation(forecast)}</small></td>
+    <td data-label="会社予想利回り"><b>${yieldText(y)}</b><small>${forecast.forecast===null?(forecast.review?reviewEscape(forecastPeriod(forecast))+"<br>":""):`${reviewEscape(forecastPeriod(forecast))} · 年${divFmt(forecast.forecast)}円／株<br>`}${forecastCitation(forecast)}</small>${ordinaryYieldHtml(forecast,s.error?null:price)}</td>
     <td data-label="株価・直近買付比">${price?fmt(price,2)+"円":"株価未確認"}<small>${last.pending?"単価確認待ち":signed?"直近買付比 "+signed:"—"}</small>${change!==null&&change<=-20?'<span class="today-trigger">−20％到達</span>':""}</td>
     <td>${reviewEscape(reasons.join(" ／ "))}<small>${reviewEscape(audit.label)}</small>
       ${canProject?`<details class="today-projection" data-code="${s.code}" ontoggle="if(this.open)updateReviewProjection(this)">
         <summary>購入後の分散を試算</summary>
         <label>購入株数<input type="number" min="1" max="1000000" step="1" value="1" oninput="updateReviewProjection(this.closest('details'))"></label>
+        <small>${reviewEscape(projectionSnapshotNote())}</small>
         <div role="status"></div></details>`:""}</td>
   </tr>`;
 }
