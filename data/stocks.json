@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08 05:13",
- "vix": 23.99,
- "vix_updated": "2026-12-08 05:13",
+ "updated": "2026-12-08 07:34",
+ "vix": 23.26,
+ "vix_updated": "2026-12-08 07:34",
  "stocks": [
   {
    "code": "1343",
@@ -271,24 +271,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 83924000000.0
-    },
-    {
-     "year": "2024",
-     "value": 85419000000.0
-    },
-    {
-     "year": "2025",
-     "value": 90712000000.0
-    },
-    {
-     "year": "2026",
-     "value": 89204000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 19330000000.0,
    "op_cf_hist": [
@@ -313,8 +296,8 @@
    "div_capacity_years": 0.73,
    "high52": 1537.0,
    "low52": 1193.0,
-   "ma25": 1235.16,
-   "ma75": 1247.0,
+   "ma25": 1233.48,
+   "ma75": 1246.2,
    "div_warning": "Yahoo参考値45.75円は2025年の実績175.5円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 12.93,
    "avg_per_10y": null,
@@ -427,7 +410,7 @@
    "sector": "建設業",
    "sector_yahoo_reference": "Consumer Cyclical",
    "market_cap": 2186416226304.0,
-   "per": 8.56,
+   "per": 8.57,
    "pbr": 0.97,
    "op_margin": 8.83,
    "payout": 36.54,
@@ -487,24 +470,7 @@
      "value": 1893674000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 2928835000000.0
-    },
-    {
-     "year": "2024",
-     "value": 3107242000000.0
-    },
-    {
-     "year": "2025",
-     "value": 4058583000000.0
-    },
-    {
-     "year": "2026",
-     "value": 4197922000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 216325000000.0,
    "op_cf_hist": [
@@ -529,8 +495,8 @@
    "div_capacity_years": -16.66,
    "high52": 3832.0,
    "low52": 3181.0,
-   "ma25": 3499.12,
-   "ma75": 3429.24,
+   "ma25": 3498.08,
+   "ma75": 3428.28,
    "div_warning": null,
    "avg_yield_10y": 4.72,
    "avg_per_10y": null,
@@ -703,24 +669,7 @@
      "value": 400000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 69540000000.0
-    },
-    {
-     "year": "2024",
-     "value": 72598000000.0
-    },
-    {
-     "year": "2025",
-     "value": 72341000000.0
-    },
-    {
-     "year": "2026",
-     "value": 72777000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4667000000.0,
    "op_cf_hist": [
@@ -745,8 +694,8 @@
    "div_capacity_years": 0.3,
    "high52": 2190.0,
    "low52": 1648.0,
-   "ma25": 2020.16,
-   "ma75": 1902.51,
+   "ma25": 2024.88,
+   "ma75": 1905.95,
    "div_warning": "Yahoo参考値70.0円は2025年の実績280.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 24.13,
    "avg_per_10y": null,
@@ -858,7 +807,7 @@
    "sector": "サービス業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 11634200576.0,
-   "per": 31.58,
+   "per": 31.69,
    "pbr": 1.32,
    "op_margin": 6.67,
    "payout": 136.96,
@@ -918,24 +867,7 @@
      "value": 270000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 9658439000.0
-    },
-    {
-     "year": "2023",
-     "value": 9722408000.0
-    },
-    {
-     "year": "2024",
-     "value": 10492254000.0
-    },
-    {
-     "year": "2025",
-     "value": 8827238000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1578104000.0,
    "op_cf_hist": [
@@ -960,8 +892,8 @@
    "div_capacity_years": 8.62,
    "high52": 1850.0,
    "low52": 1700.0,
-   "ma25": 1715.6,
-   "ma75": 1728.96,
+   "ma25": 1714.44,
+   "ma75": 1728.91,
    "div_warning": null,
    "avg_yield_10y": 4.71,
    "avg_per_10y": null,
@@ -1134,24 +1066,7 @@
      "value": 264000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 213521000000.0
-    },
-    {
-     "year": "2024",
-     "value": 227580000000.0
-    },
-    {
-     "year": "2025",
-     "value": 237155000000.0
-    },
-    {
-     "year": "2026",
-     "value": 245546000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 31617000000.0,
    "op_cf_hist": [
@@ -1176,8 +1091,8 @@
    "div_capacity_years": 17.05,
    "high52": 3485.0,
    "low52": 2850.0,
-   "ma25": 3301.0,
-   "ma75": 3286.27,
+   "ma25": 3307.4,
+   "ma75": 3286.33,
    "div_warning": null,
    "avg_yield_10y": 2.9,
    "avg_per_10y": null,
@@ -1349,24 +1264,7 @@
      "value": 2211252000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 523424000000.0
-    },
-    {
-     "year": "2023",
-     "value": 446383000000.0
-    },
-    {
-     "year": "2024",
-     "value": 591615000000.0
-    },
-    {
-     "year": "2025",
-     "value": 727447000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 269239000000.0,
    "op_cf_hist": [
@@ -1391,8 +1289,8 @@
    "div_capacity_years": -44.18,
    "high52": 2094.0,
    "low52": 1621.0,
-   "ma25": 1940.64,
-   "ma75": 1806.68,
+   "ma25": 1947.46,
+   "ma75": 1809.09,
    "div_warning": null,
    "avg_yield_10y": 3.73,
    "avg_per_10y": null,
@@ -1564,24 +1462,7 @@
      "value": 793000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 46396000000.0
-    },
-    {
-     "year": "2024",
-     "value": 49812000000.0
-    },
-    {
-     "year": "2025",
-     "value": 66197000000.0
-    },
-    {
-     "year": "2026",
-     "value": 85024000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 10807000000.0,
    "op_cf_hist": [
@@ -1606,8 +1487,8 @@
    "div_capacity_years": 10.13,
    "high52": 3450.0,
    "low52": 2615.0,
-   "ma25": 3155.76,
-   "ma75": 3053.49,
+   "ma25": 3169.56,
+   "ma75": 3059.43,
    "div_warning": null,
    "avg_yield_10y": 3.06,
    "avg_per_10y": null,
@@ -1780,24 +1661,7 @@
      "value": 1599364000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 654735000000.0
-    },
-    {
-     "year": "2024",
-     "value": 734715000000.0
-    },
-    {
-     "year": "2025",
-     "value": 757638000000.0
-    },
-    {
-     "year": "2026",
-     "value": 942505000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 44906000000.0,
    "op_cf_hist": [
@@ -1822,8 +1686,8 @@
    "div_capacity_years": -10.7,
    "high52": 1166.0,
    "low52": 835.6,
-   "ma25": 901.09,
-   "ma75": 889.29,
+   "ma25": 901.67,
+   "ma75": 889.05,
    "div_warning": "Yahoo参考値44.0円は2025年の実績170.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 20.55,
    "avg_per_10y": null,
@@ -1979,24 +1843,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 74712107000.0
-    },
-    {
-     "year": "2024",
-     "value": 78076416000.0
-    },
-    {
-     "year": "2025",
-     "value": 81593454000.0
-    },
-    {
-     "year": "2026",
-     "value": 81374883000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6299895000.0,
    "op_cf_hist": [
@@ -2021,8 +1868,8 @@
    "div_capacity_years": 9.45,
    "high52": 1457.0,
    "low52": 1218.0,
-   "ma25": 1263.28,
-   "ma75": 1285.43,
+   "ma25": 1262.72,
+   "ma75": 1283.78,
    "div_warning": null,
    "avg_yield_10y": 2.13,
    "avg_per_10y": null,
@@ -2195,24 +2042,7 @@
      "value": 70000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 42864000000.0
-    },
-    {
-     "year": "2024",
-     "value": 47125000000.0
-    },
-    {
-     "year": "2025",
-     "value": 51617000000.0
-    },
-    {
-     "year": "2026",
-     "value": 53279000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4699000000.0,
    "op_cf_hist": [
@@ -2237,8 +2067,8 @@
    "div_capacity_years": 9.4,
    "high52": 5870.0,
    "low52": 4270.0,
-   "ma25": 4774.6,
-   "ma75": 4750.32,
+   "ma25": 4786.6,
+   "ma75": 4754.05,
    "div_warning": null,
    "avg_yield_10y": 5.03,
    "avg_per_10y": null,
@@ -2411,24 +2241,7 @@
      "value": 200000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 29056000000.0
-    },
-    {
-     "year": "2024",
-     "value": 34185000000.0
-    },
-    {
-     "year": "2025",
-     "value": 36341000000.0
-    },
-    {
-     "year": "2026",
-     "value": 38109000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3414000000.0,
    "op_cf_hist": [
@@ -2453,8 +2266,8 @@
    "div_capacity_years": 6.94,
    "high52": 1749.0,
    "low52": 1195.0,
-   "ma25": 1239.48,
-   "ma75": 1287.08,
+   "ma25": 1241.48,
+   "ma75": 1284.92,
    "div_warning": null,
    "avg_yield_10y": 4.51,
    "avg_per_10y": null,
@@ -2564,7 +2377,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Communication Services",
    "market_cap": 17176583168.0,
-   "per": 11.13,
+   "per": 11.2,
    "pbr": 2.65,
    "op_margin": 40.09,
    "payout": 43.11,
@@ -2607,24 +2420,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 4125325000.0
-    },
-    {
-     "year": "2023",
-     "value": 4845212000.0
-    },
-    {
-     "year": "2024",
-     "value": 5562104000.0
-    },
-    {
-     "year": "2025",
-     "value": 5570370000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1809198000.0,
    "op_cf_hist": [
@@ -2649,8 +2445,8 @@
    "div_capacity_years": 6.02,
    "high52": 1710.0,
    "low52": 1212.0,
-   "ma25": 1453.64,
-   "ma75": 1507.45,
+   "ma25": 1452.96,
+   "ma75": 1504.77,
    "div_warning": null,
    "avg_yield_10y": 1.95,
    "avg_per_10y": null,
@@ -2823,24 +2619,7 @@
      "value": 17933000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 143041000000.0
-    },
-    {
-     "year": "2024",
-     "value": 142986000000.0
-    },
-    {
-     "year": "2025",
-     "value": 147571000000.0
-    },
-    {
-     "year": "2026",
-     "value": 148354000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 17480000000.0,
    "op_cf_hist": [
@@ -2865,8 +2644,8 @@
    "div_capacity_years": 0.1,
    "high52": 1588.0,
    "low52": 1032.0,
-   "ma25": 1358.6,
-   "ma75": 1438.48,
+   "ma25": 1354.32,
+   "ma75": 1436.36,
    "div_warning": "Yahoo参考値59.0円は2025年の実績200.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 16.84,
    "avg_per_10y": null,
@@ -3039,24 +2818,7 @@
      "value": 228910000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 1064376000000.0
-    },
-    {
-     "year": "2024",
-     "value": 1005640000000.0
-    },
-    {
-     "year": "2025",
-     "value": 1063382000000.0
-    },
-    {
-     "year": "2026",
-     "value": 1019917000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 114556000000.0,
    "op_cf_hist": [
@@ -3081,8 +2843,8 @@
    "div_capacity_years": -1.6,
    "high52": 3086.0,
    "low52": 2216.5,
-   "ma25": 2475.54,
-   "ma75": 2555.09,
+   "ma25": 2471.78,
+   "ma75": 2552.19,
    "div_warning": null,
    "avg_yield_10y": 4.02,
    "avg_per_10y": null,
@@ -3255,24 +3017,7 @@
      "value": 6915000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 91469000000.0
-    },
-    {
-     "year": "2024",
-     "value": 93275000000.0
-    },
-    {
-     "year": "2025",
-     "value": 98983000000.0
-    },
-    {
-     "year": "2026",
-     "value": 98677000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 8002000000.0,
    "op_cf_hist": [
@@ -3297,8 +3042,8 @@
    "div_capacity_years": 18.68,
    "high52": 1329.0,
    "low52": 1020.0,
-   "ma25": 1240.56,
-   "ma75": 1207.38,
+   "ma25": 1243.48,
+   "ma75": 1208.84,
    "div_warning": null,
    "avg_yield_10y": 2.4,
    "avg_per_10y": null,
@@ -3471,24 +3216,7 @@
      "value": 47581000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 242055000000.0
-    },
-    {
-     "year": "2024",
-     "value": 236625000000.0
-    },
-    {
-     "year": "2025",
-     "value": 248696000000.0
-    },
-    {
-     "year": "2026",
-     "value": 251764000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 8776000000.0,
    "op_cf_hist": [
@@ -3513,8 +3241,8 @@
    "div_capacity_years": 1.4,
    "high52": 4460.0,
    "low52": 3340.0,
-   "ma25": 4186.16,
-   "ma75": 4186.02,
+   "ma25": 4173.44,
+   "ma75": 4185.97,
    "div_warning": null,
    "avg_yield_10y": 3.47,
    "avg_per_10y": null,
@@ -3627,7 +3355,7 @@
    "sector": "サービス業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 77036781568.0,
-   "per": 13.93,
+   "per": 13.71,
    "pbr": 1.59,
    "op_margin": 12.55,
    "payout": 60.28,
@@ -3687,24 +3415,7 @@
      "value": 6166132000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 54562956000.0
-    },
-    {
-     "year": "2024",
-     "value": 58738723000.0
-    },
-    {
-     "year": "2025",
-     "value": 63719802000.0
-    },
-    {
-     "year": "2026",
-     "value": 70911322000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 10466987000.0,
    "op_cf_hist": [
@@ -3729,8 +3440,8 @@
    "div_capacity_years": 7.39,
    "high52": 762.0,
    "low52": 607.0,
-   "ma25": 644.2,
-   "ma75": 677.27,
+   "ma25": 642.04,
+   "ma75": 676.2,
    "div_warning": null,
    "avg_yield_10y": 1.52,
    "avg_per_10y": null,
@@ -3903,24 +3614,7 @@
      "value": 135160000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 140043000000.0
-    },
-    {
-     "year": "2024",
-     "value": 150845000000.0
-    },
-    {
-     "year": "2025",
-     "value": 181093000000.0
-    },
-    {
-     "year": "2026",
-     "value": 192615000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 24718000000.0,
    "op_cf_hist": [
@@ -3945,8 +3639,8 @@
    "div_capacity_years": -5.04,
    "high52": 4403.0,
    "low52": 3513.0,
-   "ma25": 3917.04,
-   "ma75": 3788.44,
+   "ma25": 3922.36,
+   "ma75": 3791.53,
    "div_warning": null,
    "avg_yield_10y": 2.5,
    "avg_per_10y": null,
@@ -4118,24 +3812,7 @@
      "value": 210734000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 43647698000.0
-    },
-    {
-     "year": "2023",
-     "value": 46216036000.0
-    },
-    {
-     "year": "2024",
-     "value": 49858533000.0
-    },
-    {
-     "year": "2025",
-     "value": 52649756000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3373943000.0,
    "op_cf_hist": [
@@ -4160,8 +3837,8 @@
    "div_capacity_years": 6.56,
    "high52": 926.0,
    "low52": 747.67,
-   "ma25": 880.76,
-   "ma75": 874.03,
+   "ma25": 880.68,
+   "ma75": 874.64,
    "div_warning": null,
    "avg_yield_10y": 17.2,
    "avg_per_10y": null,
@@ -4334,24 +4011,7 @@
      "value": 1406013000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 48368324000.0
-    },
-    {
-     "year": "2024",
-     "value": 52755890000.0
-    },
-    {
-     "year": "2025",
-     "value": 58760592000.0
-    },
-    {
-     "year": "2026",
-     "value": 64676944000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5331233000.0,
    "op_cf_hist": [
@@ -4376,8 +4036,8 @@
    "div_capacity_years": 8.5,
    "high52": 2188.0,
    "low52": 1347.0,
-   "ma25": 1910.36,
-   "ma75": 1926.0,
+   "ma25": 1905.64,
+   "ma75": 1926.34,
    "div_warning": null,
    "avg_yield_10y": 2.66,
    "avg_per_10y": null,
@@ -4490,7 +4150,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 43589640192.0,
-   "per": 11.35,
+   "per": 11.33,
    "pbr": 0.95,
    "op_margin": 12.19,
    "payout": 53.0,
@@ -4533,24 +4193,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 35548872000.0
-    },
-    {
-     "year": "2024",
-     "value": 36383278000.0
-    },
-    {
-     "year": "2025",
-     "value": 38484142000.0
-    },
-    {
-     "year": "2026",
-     "value": 40722469000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3026546000.0,
    "op_cf_hist": [
@@ -4575,8 +4218,8 @@
    "div_capacity_years": 16.22,
    "high52": 4240.0,
    "low52": 2950.0,
-   "ma25": 3070.4,
-   "ma75": 3193.7,
+   "ma25": 3070.6,
+   "ma75": 3189.54,
    "div_warning": null,
    "avg_yield_10y": 2.34,
    "avg_per_10y": null,
@@ -4749,24 +4392,7 @@
      "value": 2882154000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 56472106000.0
-    },
-    {
-     "year": "2024",
-     "value": 62033011000.0
-    },
-    {
-     "year": "2025",
-     "value": 63971753000.0
-    },
-    {
-     "year": "2026",
-     "value": 57410583000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 8448284000.0,
    "op_cf_hist": [
@@ -4791,8 +4417,8 @@
    "div_capacity_years": 12.9,
    "high52": 2469.0,
    "low52": 1725.0,
-   "ma25": 1814.84,
-   "ma75": 1875.03,
+   "ma25": 1809.76,
+   "ma75": 1872.8,
    "div_warning": null,
    "avg_yield_10y": 3.6,
    "avg_per_10y": null,
@@ -4904,7 +4530,7 @@
    "sector": "ゴム製品",
    "sector_yahoo_reference": "Consumer Cyclical",
    "market_cap": 5430127886336.0,
-   "per": 19.82,
+   "per": 19.68,
    "pbr": 1.48,
    "op_margin": 13.27,
    "payout": 52.97,
@@ -4964,24 +4590,7 @@
      "value": 827015000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 4110070000000.0
-    },
-    {
-     "year": "2023",
-     "value": 4313800000000.0
-    },
-    {
-     "year": "2024",
-     "value": 4430096000000.0
-    },
-    {
-     "year": "2025",
-     "value": 4429452000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 660442000000.0,
    "op_cf_hist": [
@@ -5006,8 +4615,8 @@
    "div_capacity_years": -0.8,
    "high52": 4465.0,
    "low52": 3180.0,
-   "ma25": 4263.04,
-   "ma75": 4052.79,
+   "ma25": 4281.44,
+   "ma75": 4056.35,
    "div_warning": null,
    "avg_yield_10y": 4.23,
    "avg_per_10y": null,
@@ -5180,24 +4789,7 @@
      "value": 34715000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 15325729000.0
-    },
-    {
-     "year": "2024",
-     "value": 15675248000.0
-    },
-    {
-     "year": "2025",
-     "value": 15707623000.0
-    },
-    {
-     "year": "2026",
-     "value": 17075489000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4325203000.0,
    "op_cf_hist": [
@@ -5222,8 +4814,8 @@
    "div_capacity_years": 19.58,
    "high52": 1449.0,
    "low52": 1135.0,
-   "ma25": 1254.8,
-   "ma75": 1310.15,
+   "ma25": 1251.2,
+   "ma75": 1309.78,
    "div_warning": null,
    "avg_yield_10y": 3.71,
    "avg_per_10y": null,
@@ -5338,7 +4930,7 @@
    "sector": "金属製品",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 59915436032.0,
-   "per": 10.91,
+   "per": 11.01,
    "pbr": 1.11,
    "op_margin": 10.14,
    "payout": 37.66,
@@ -5398,24 +4990,7 @@
      "value": 25331000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 57532273000.0
-    },
-    {
-     "year": "2024",
-     "value": 60596747000.0
-    },
-    {
-     "year": "2025",
-     "value": 64253258000.0
-    },
-    {
-     "year": "2026",
-     "value": 66782423000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4805270000.0,
    "op_cf_hist": [
@@ -5440,8 +5015,8 @@
    "div_capacity_years": 18.92,
    "high52": 4315.0,
    "low52": 3410.0,
-   "ma25": 3822.0,
-   "ma75": 3982.64,
+   "ma25": 3819.0,
+   "ma75": 3979.15,
    "div_warning": null,
    "avg_yield_10y": 2.46,
    "avg_per_10y": null,
@@ -5612,24 +5187,7 @@
      "value": 2360500000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 14141393000.0
-    },
-    {
-     "year": "2024",
-     "value": 13693166000.0
-    },
-    {
-     "year": "2025",
-     "value": 14024081000.0
-    },
-    {
-     "year": "2026",
-     "value": 14355750000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 376705000.0,
    "op_cf_hist": [
@@ -5654,8 +5212,8 @@
    "div_capacity_years": 7.25,
    "high52": 1628.0,
    "low52": 1090.0,
-   "ma25": 1190.8,
-   "ma75": 1329.45,
+   "ma25": 1191.64,
+   "ma75": 1325.45,
    "div_warning": null,
    "avg_yield_10y": 3.95,
    "avg_per_10y": null,
@@ -5770,7 +5328,7 @@
    "sector": "機械",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 83151732736.0,
-   "per": 13.66,
+   "per": 13.6,
    "pbr": 1.11,
    "op_margin": 10.53,
    "payout": 66.81,
@@ -5830,24 +5388,7 @@
      "value": 197425000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 60678851000.0
-    },
-    {
-     "year": "2024",
-     "value": 53129278000.0
-    },
-    {
-     "year": "2025",
-     "value": 59306955000.0
-    },
-    {
-     "year": "2026",
-     "value": 59613734000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 803353000.0,
    "op_cf_hist": [
@@ -5872,8 +5413,8 @@
    "div_capacity_years": 6.32,
    "high52": 1494.0,
    "low52": 1225.0,
-   "ma25": 1277.84,
-   "ma75": 1373.23,
+   "ma25": 1274.28,
+   "ma75": 1371.91,
    "div_warning": null,
    "avg_yield_10y": 4.11,
    "avg_per_10y": null,
@@ -5988,7 +5529,7 @@
    "sector": "機械",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 318149132288.0,
-   "per": 11.01,
+   "per": 11.16,
    "pbr": 1.63,
    "op_margin": 15.8,
    "payout": 50.39,
@@ -6031,24 +5572,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 178966000000.0
-    },
-    {
-     "year": "2024",
-     "value": 212627000000.0
-    },
-    {
-     "year": "2025",
-     "value": 213230000000.0
-    },
-    {
-     "year": "2026",
-     "value": 225284000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 22889000000.0,
    "op_cf_hist": [
@@ -6073,8 +5597,8 @@
    "div_capacity_years": 5.71,
    "high52": 8230.0,
    "low52": 6010.0,
-   "ma25": 7273.6,
-   "ma75": 7403.4,
+   "ma25": 7248.4,
+   "ma75": 7396.05,
    "div_warning": null,
    "avg_yield_10y": 2.6,
    "avg_per_10y": null,
@@ -6245,24 +5769,7 @@
      "value": 1511952000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 26374322000.0
-    },
-    {
-     "year": "2024",
-     "value": 27726161000.0
-    },
-    {
-     "year": "2025",
-     "value": 33322765000.0
-    },
-    {
-     "year": "2026",
-     "value": 40445777000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6909904000.0,
    "op_cf_hist": [
@@ -6287,8 +5794,8 @@
    "div_capacity_years": 4.22,
    "high52": 3625.0,
    "low52": 2299.0,
-   "ma25": 2942.96,
-   "ma75": 3103.55,
+   "ma25": 2936.56,
+   "ma75": 3103.21,
    "div_warning": null,
    "avg_yield_10y": 2.65,
    "avg_per_10y": null,
@@ -6463,24 +5970,7 @@
      "value": 876000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 50160000000.0
-    },
-    {
-     "year": "2024",
-     "value": 51225000000.0
-    },
-    {
-     "year": "2025",
-     "value": 54286000000.0
-    },
-    {
-     "year": "2026",
-     "value": 59116000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2819000000.0,
    "op_cf_hist": [
@@ -6505,8 +5995,8 @@
    "div_capacity_years": 4.5,
    "high52": 3340.0,
    "low52": 2520.0,
-   "ma25": 2680.76,
-   "ma75": 2777.68,
+   "ma25": 2679.28,
+   "ma75": 2776.07,
    "div_warning": null,
    "avg_yield_10y": 6.85,
    "avg_per_10y": null,
@@ -6621,7 +6111,7 @@
    "sector": "その他製品",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 13403715584.0,
-   "per": 19.85,
+   "per": 19.92,
    "pbr": 0.41,
    "op_margin": 4.71,
    "payout": 121.3,
@@ -6681,24 +6171,7 @@
      "value": 2339963000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 27327702000.0
-    },
-    {
-     "year": "2024",
-     "value": 25899038000.0
-    },
-    {
-     "year": "2025",
-     "value": 23976557000.0
-    },
-    {
-     "year": "2026",
-     "value": 23456344000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1745940000.0,
    "op_cf_hist": [
@@ -6723,8 +6196,8 @@
    "div_capacity_years": 11.34,
    "high52": 870.0,
    "low52": 581.0,
-   "ma25": 619.08,
-   "ma75": 661.33,
+   "ma25": 616.68,
+   "ma75": 659.99,
    "div_warning": null,
    "avg_yield_10y": 5.17,
    "avg_per_10y": null,
@@ -6837,7 +6310,7 @@
    "sector": "金属製品",
    "sector_yahoo_reference": "Consumer Cyclical",
    "market_cap": 51418206208.0,
-   "per": 15.73,
+   "per": 15.7,
    "pbr": 0.89,
    "op_margin": 10.57,
    "payout": 61.49,
@@ -6897,24 +6370,7 @@
      "value": 178713000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 41296102000.0
-    },
-    {
-     "year": "2023",
-     "value": 41305422000.0
-    },
-    {
-     "year": "2024",
-     "value": 41407715000.0
-    },
-    {
-     "year": "2025",
-     "value": 42623365000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4522933000.0,
    "op_cf_hist": [
@@ -6939,8 +6395,8 @@
    "div_capacity_years": 12.43,
    "high52": 2743.0,
    "low52": 1902.0,
-   "ma25": 2533.32,
-   "ma75": 2615.21,
+   "ma25": 2533.84,
+   "ma75": 2613.73,
    "div_warning": null,
    "avg_yield_10y": 2.88,
    "avg_per_10y": null,
@@ -7053,7 +6509,7 @@
    "sector": "その他製品",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 205396541440.0,
-   "per": 9.87,
+   "per": 9.81,
    "pbr": 1.05,
    "op_margin": 7.22,
    "payout": 44.06,
@@ -7113,24 +6569,7 @@
      "value": 30025000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 277015000000.0
-    },
-    {
-     "year": "2024",
-     "value": 298295000000.0
-    },
-    {
-     "year": "2025",
-     "value": 314527000000.0
-    },
-    {
-     "year": "2026",
-     "value": 329031000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 27218000000.0,
    "op_cf_hist": [
@@ -7155,8 +6594,8 @@
    "div_capacity_years": 0.32,
    "high52": 2761.0,
    "low52": 2051.0,
-   "ma25": 2181.64,
-   "ma75": 2240.61,
+   "ma25": 2185.36,
+   "ma75": 2240.02,
    "div_warning": null,
    "avg_yield_10y": 3.59,
    "avg_per_10y": null,
@@ -7269,7 +6708,7 @@
    "sector": "卸売業",
    "sector_yahoo_reference": "Consumer Cyclical",
    "market_cap": 194305867776.0,
-   "per": 11.67,
+   "per": 11.62,
    "pbr": 1.55,
    "op_margin": 10.11,
    "payout": 54.74,
@@ -7329,24 +6768,7 @@
      "value": 14531000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 176022000000.0
-    },
-    {
-     "year": "2024",
-     "value": 189859000000.0
-    },
-    {
-     "year": "2025",
-     "value": 200378000000.0
-    },
-    {
-     "year": "2026",
-     "value": 206441000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 14320000000.0,
    "op_cf_hist": [
@@ -7371,8 +6793,8 @@
    "div_capacity_years": 2.37,
    "high52": 3370.0,
    "low52": 2818.0,
-   "ma25": 3197.4,
-   "ma75": 3156.04,
+   "ma25": 3203.6,
+   "ma75": 3159.12,
    "div_warning": null,
    "avg_yield_10y": 4.51,
    "avg_per_10y": null,
@@ -7545,24 +6967,7 @@
      "value": 18121507000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 1138454000000.0
-    },
-    {
-     "year": "2024",
-     "value": 1213661000000.0
-    },
-    {
-     "year": "2025",
-     "value": 1514183000000.0
-    },
-    {
-     "year": "2026",
-     "value": 1552023000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1220375000000.0,
    "op_cf_hist": [
@@ -7587,8 +6992,8 @@
    "div_capacity_years": 46.52,
    "high52": 1827.0,
    "low52": 1129.5,
-   "ma25": 1679.1,
-   "ma75": 1705.59,
+   "ma25": 1679.14,
+   "ma75": 1704.88,
    "div_warning": null,
    "avg_yield_10y": 29.41,
    "avg_per_10y": null,
@@ -7761,24 +7166,7 @@
      "value": 2872080000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 173505000000.0
-    },
-    {
-     "year": "2024",
-     "value": 184780000000.0
-    },
-    {
-     "year": "2025",
-     "value": 190976000000.0
-    },
-    {
-     "year": "2026",
-     "value": 192313000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 23136000000.0,
    "op_cf_hist": [
@@ -7803,8 +7191,8 @@
    "div_capacity_years": -320.48,
    "high52": 4465.0,
    "low52": 3230.0,
-   "ma25": 3389.4,
-   "ma75": 3510.74,
+   "ma25": 3387.8,
+   "ma75": 3505.37,
    "div_warning": null,
    "avg_yield_10y": 4.3,
    "avg_per_10y": null,
@@ -7977,24 +7365,7 @@
      "value": 9225237000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 1896231000000.0
-    },
-    {
-     "year": "2024",
-     "value": 1950583000000.0
-    },
-    {
-     "year": "2025",
-     "value": 2090808000000.0
-    },
-    {
-     "year": "2026",
-     "value": 2215384000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": -367537000000.0,
    "op_cf_hist": [
@@ -8019,8 +7390,8 @@
    "div_capacity_years": -154.39,
    "high52": 1541.5,
    "low52": 1239.5,
-   "ma25": 1304.92,
-   "ma75": 1330.61,
+   "ma25": 1303.54,
+   "ma75": 1329.13,
    "div_warning": null,
    "avg_yield_10y": 4.45,
    "avg_per_10y": null,
@@ -8191,24 +7562,7 @@
      "value": 998406000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 5055123000000.0
-    },
-    {
-     "year": "2024",
-     "value": 6338600000000.0
-    },
-    {
-     "year": "2025",
-     "value": 13064487000000.0
-    },
-    {
-     "year": "2026",
-     "value": 14935359000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 762608000000.0,
    "op_cf_hist": [
@@ -8233,8 +7587,8 @@
    "div_capacity_years": 4.5,
    "high52": 5565.0,
    "low52": 3511.0,
-   "ma25": 5262.32,
-   "ma75": 5084.88,
+   "ma25": 5269.96,
+   "ma75": 5093.4,
    "div_warning": null,
    "avg_yield_10y": 13.98,
    "avg_per_10y": null,
@@ -8407,24 +7761,7 @@
      "value": 70591000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 274139000000.0
-    },
-    {
-     "year": "2024",
-     "value": 266785000000.0
-    },
-    {
-     "year": "2025",
-     "value": 279182000000.0
-    },
-    {
-     "year": "2026",
-     "value": 294758000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 35717000000.0,
    "op_cf_hist": [
@@ -8449,8 +7786,8 @@
    "div_capacity_years": 0.45,
    "high52": 5818.0,
    "low52": 4535.0,
-   "ma25": 4833.16,
-   "ma75": 4795.1,
+   "ma25": 4839.76,
+   "ma75": 4796.53,
    "div_warning": null,
    "avg_yield_10y": 2.44,
    "avg_per_10y": null,
@@ -8625,24 +7962,7 @@
      "value": 145000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 69463000000.0
-    },
-    {
-     "year": "2024",
-     "value": 51400000000.0
-    },
-    {
-     "year": "2025",
-     "value": 55638000000.0
-    },
-    {
-     "year": "2026",
-     "value": 58399000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3530000000.0,
    "op_cf_hist": [
@@ -8667,8 +7987,8 @@
    "div_capacity_years": 5.43,
    "high52": 2445.0,
    "low52": 2041.0,
-   "ma25": 2222.12,
-   "ma75": 2266.24,
+   "ma25": 2222.04,
+   "ma75": 2265.28,
    "div_warning": null,
    "avg_yield_10y": 4.76,
    "avg_per_10y": null,
@@ -8843,24 +8163,7 @@
      "value": 1883842000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 1841921000000.0
-    },
-    {
-     "year": "2024",
-     "value": 1257996000000.0
-    },
-    {
-     "year": "2025",
-     "value": 1316673000000.0
-    },
-    {
-     "year": "2026",
-     "value": 1182259000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 224265000000.0,
    "op_cf_hist": [
@@ -8885,8 +8188,8 @@
    "div_capacity_years": -80.44,
    "high52": 4514.0,
    "low52": 2966.5,
-   "ma25": 4027.36,
-   "ma75": 4022.37,
+   "ma25": 4026.8,
+   "ma75": 4025.31,
    "div_warning": null,
    "avg_yield_10y": 4.23,
    "avg_per_10y": null,
@@ -9059,24 +8362,7 @@
      "value": 285006000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 25635207000.0
-    },
-    {
-     "year": "2023",
-     "value": 28238771000.0
-    },
-    {
-     "year": "2024",
-     "value": 30645058000.0
-    },
-    {
-     "year": "2025",
-     "value": 33330043000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 7903588000.0,
    "op_cf_hist": [
@@ -9101,8 +8387,8 @@
    "div_capacity_years": 3.07,
    "high52": 1267.0,
    "low52": 1041.0,
-   "ma25": 1186.84,
-   "ma75": 1184.15,
+   "ma25": 1185.6,
+   "ma75": 1184.48,
    "div_warning": null,
    "avg_yield_10y": 2.53,
    "avg_per_10y": null,
@@ -9277,24 +8563,7 @@
      "value": 1436448000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 12986444000.0
-    },
-    {
-     "year": "2024",
-     "value": 13198208000.0
-    },
-    {
-     "year": "2025",
-     "value": 13289916000.0
-    },
-    {
-     "year": "2026",
-     "value": 13069103000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2448834000.0,
    "op_cf_hist": [
@@ -9319,8 +8588,8 @@
    "div_capacity_years": 1.44,
    "high52": 2778.0,
    "low52": 2262.0,
-   "ma25": 2385.32,
-   "ma75": 2477.31,
+   "ma25": 2380.68,
+   "ma75": 2474.5,
    "div_warning": null,
    "avg_yield_10y": 5.69,
    "avg_per_10y": null,
@@ -9493,24 +8762,7 @@
      "value": 43803000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 9647454000.0
-    },
-    {
-     "year": "2024",
-     "value": 9425024000.0
-    },
-    {
-     "year": "2025",
-     "value": 8449787000.0
-    },
-    {
-     "year": "2026",
-     "value": 8757531000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1127396000.0,
    "op_cf_hist": [
@@ -9535,8 +8787,8 @@
    "div_capacity_years": 3.94,
    "high52": 2850.0,
    "low52": 2295.0,
-   "ma25": 2406.08,
-   "ma75": 2443.65,
+   "ma25": 2399.64,
+   "ma75": 2441.59,
    "div_warning": null,
    "avg_yield_10y": 5.17,
    "avg_per_10y": null,
@@ -9651,7 +8903,7 @@
    "sector": "小売業",
    "sector_yahoo_reference": "Healthcare",
    "market_cap": 489403482112.0,
-   "per": 15.55,
+   "per": 15.36,
    "pbr": 1.67,
    "op_margin": 5.57,
    "payout": 49.08,
@@ -9711,24 +8963,7 @@
      "value": 48215000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 690462000000.0
-    },
-    {
-     "year": "2024",
-     "value": 751777000000.0
-    },
-    {
-     "year": "2025",
-     "value": 801811000000.0
-    },
-    {
-     "year": "2026",
-     "value": 842512000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 43297000000.0,
    "op_cf_hist": [
@@ -9753,8 +8988,8 @@
    "div_capacity_years": 1.44,
    "high52": 4423.0,
    "low52": 3506.0,
-   "ma25": 3976.2,
-   "ma75": 3736.22,
+   "ma25": 4001.04,
+   "ma75": 3742.96,
    "div_warning": null,
    "avg_yield_10y": 2.25,
    "avg_per_10y": null,
@@ -9912,24 +9147,7 @@
      "value": 1187000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 17823000000.0
-    },
-    {
-     "year": "2024",
-     "value": 18901000000.0
-    },
-    {
-     "year": "2025",
-     "value": 19397000000.0
-    },
-    {
-     "year": "2026",
-     "value": 23107000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6087000000.0,
    "op_cf_hist": [
@@ -9954,8 +9172,8 @@
    "div_capacity_years": 10.33,
    "high52": 3385.0,
    "low52": 1803.0,
-   "ma25": 2248.32,
-   "ma75": 2184.73,
+   "ma25": 2261.96,
+   "ma75": 2188.27,
    "div_warning": null,
    "avg_yield_10y": 2.49,
    "avg_per_10y": null,
@@ -10106,24 +9324,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 4761955000.0
-    },
-    {
-     "year": "2024",
-     "value": 5266180000.0
-    },
-    {
-     "year": "2025",
-     "value": 5716853000.0
-    },
-    {
-     "year": "2026",
-     "value": 6114681000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1457635000.0,
    "op_cf_hist": [
@@ -10148,8 +9349,8 @@
    "div_capacity_years": 3.03,
    "high52": 1129.0,
    "low52": 880.0,
-   "ma25": 907.2,
-   "ma75": 926.12,
+   "ma25": 906.68,
+   "ma75": 925.28,
    "div_warning": null,
    "avg_yield_10y": 4.23,
    "avg_per_10y": null,
@@ -10315,24 +9516,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 30435000000.0
-    },
-    {
-     "year": "2023",
-     "value": 34475000000.0
-    },
-    {
-     "year": "2024",
-     "value": 39156000000.0
-    },
-    {
-     "year": "2025",
-     "value": 46089000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9566000000.0,
    "op_cf_hist": [
@@ -10357,8 +9541,8 @@
    "div_capacity_years": 4.13,
    "high52": 1224.0,
    "low52": 820.0,
-   "ma25": 1139.96,
-   "ma75": 1070.05,
+   "ma25": 1142.6,
+   "ma75": 1071.47,
    "div_warning": null,
    "avg_yield_10y": 4.45,
    "avg_per_10y": null,
@@ -10527,24 +9711,7 @@
      "value": 4000000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 41315716000.0
-    },
-    {
-     "year": "2024",
-     "value": 44136889000.0
-    },
-    {
-     "year": "2025",
-     "value": 44077000000.0
-    },
-    {
-     "year": "2026",
-     "value": 50257000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 15551000000.0,
    "op_cf_hist": [
@@ -10569,8 +9736,8 @@
    "div_capacity_years": 3.96,
    "high52": 763.7,
    "low52": 590.5,
-   "ma25": 627.82,
-   "ma75": 632.15,
+   "ma25": 627.83,
+   "ma75": 631.64,
    "div_warning": null,
    "avg_yield_10y": 1.65,
    "avg_per_10y": null,
@@ -10672,7 +9839,7 @@
    "sector": "サービス業",
    "sector_yahoo_reference": "Communication Services",
    "market_cap": 24479289344.0,
-   "per": 18.61,
+   "per": 18.78,
    "pbr": 3.31,
    "op_margin": 21.96,
    "payout": 148.65,
@@ -10732,24 +9899,7 @@
      "value": 187595000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 8752503000.0
-    },
-    {
-     "year": "2024",
-     "value": 8001497000.0
-    },
-    {
-     "year": "2025",
-     "value": 8100911000.0
-    },
-    {
-     "year": "2026",
-     "value": 8311834000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1840534000.0,
    "op_cf_hist": [
@@ -10774,8 +9924,8 @@
    "div_capacity_years": 2.94,
    "high52": 1920.0,
    "low52": 991.0,
-   "ma25": 1153.84,
-   "ma75": 1163.51,
+   "ma25": 1161.36,
+   "ma75": 1163.48,
    "div_warning": null,
    "avg_yield_10y": 2.88,
    "avg_per_10y": null,
@@ -10926,24 +10076,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 6773423000.0
-    },
-    {
-     "year": "2023",
-     "value": 8784768000.0
-    },
-    {
-     "year": "2024",
-     "value": 10730691000.0
-    },
-    {
-     "year": "2025",
-     "value": 11019177000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1898587000.0,
    "op_cf_hist": [
@@ -10968,8 +10101,8 @@
    "div_capacity_years": 6.51,
    "high52": 1905.0,
    "low52": 1506.0,
-   "ma25": 1597.72,
-   "ma75": 1648.58,
+   "ma25": 1597.2,
+   "ma75": 1648.22,
    "div_warning": null,
    "avg_yield_10y": 3.5,
    "avg_per_10y": null,
@@ -11081,7 +10214,7 @@
    "sector": "金属製品",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 150419881984.0,
-   "per": 13.5,
+   "per": 13.64,
    "pbr": 2.15,
    "op_margin": 24.38,
    "payout": 50.71,
@@ -11141,24 +10274,7 @@
      "value": 7568000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 48144000000.0
-    },
-    {
-     "year": "2024",
-     "value": 46735000000.0
-    },
-    {
-     "year": "2025",
-     "value": 54231000000.0
-    },
-    {
-     "year": "2026",
-     "value": 58490000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 7749000000.0,
    "op_cf_hist": [
@@ -11183,8 +10299,8 @@
    "div_capacity_years": 1.61,
    "high52": 3460.0,
    "low52": 2123.0,
-   "ma25": 2508.24,
-   "ma75": 2720.77,
+   "ma25": 2500.28,
+   "ma75": 2715.79,
    "div_warning": null,
    "avg_yield_10y": 3.68,
    "avg_per_10y": null,
@@ -11352,24 +10468,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 78417000000.0
-    },
-    {
-     "year": "2024",
-     "value": 84584000000.0
-    },
-    {
-     "year": "2025",
-     "value": 83150000000.0
-    },
-    {
-     "year": "2026",
-     "value": 88393000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 33010000000.0,
    "op_cf_hist": [
@@ -11394,8 +10493,8 @@
    "div_capacity_years": 3.06,
    "high52": 2037.0,
    "low52": 1417.5,
-   "ma25": 1885.44,
-   "ma75": 1743.59,
+   "ma25": 1898.24,
+   "ma75": 1747.67,
    "div_warning": null,
    "avg_yield_10y": 2.9,
    "avg_per_10y": null,
@@ -11557,24 +10656,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 4541242000.0
-    },
-    {
-     "year": "2023",
-     "value": 5191735000.0
-    },
-    {
-     "year": "2024",
-     "value": 5841379000.0
-    },
-    {
-     "year": "2025",
-     "value": 6109941000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1652441000.0,
    "op_cf_hist": [
@@ -11599,8 +10681,8 @@
    "div_capacity_years": 3.12,
    "high52": 983.0,
    "low52": 717.0,
-   "ma25": 818.0,
-   "ma75": 848.71,
+   "ma25": 814.88,
+   "ma75": 847.6,
    "div_warning": null,
    "avg_yield_10y": 1.35,
    "avg_per_10y": null,
@@ -11725,24 +10807,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 3144574000.0
-    },
-    {
-     "year": "2023",
-     "value": 3370015000.0
-    },
-    {
-     "year": "2024",
-     "value": 3317532000.0
-    },
-    {
-     "year": "2025",
-     "value": 3427344000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 864496000.0,
    "op_cf_hist": [
@@ -11768,7 +10833,7 @@
    "high52": 1298.0,
    "low52": 1017.0,
    "ma25": 1063.88,
-   "ma75": 1090.56,
+   "ma75": 1089.83,
    "div_warning": null,
    "avg_yield_10y": 2.73,
    "avg_per_10y": null,
@@ -11920,24 +10985,7 @@
      "value": 11654000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 24336000000.0
-    },
-    {
-     "year": "2024",
-     "value": 23972000000.0
-    },
-    {
-     "year": "2025",
-     "value": 23652000000.0
-    },
-    {
-     "year": "2026",
-     "value": 25856000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2693000000.0,
    "op_cf_hist": [
@@ -11962,8 +11010,8 @@
    "div_capacity_years": 5.51,
    "high52": 1580.0,
    "low52": 826.67,
-   "ma25": 1394.24,
-   "ma75": 1291.86,
+   "ma25": 1405.32,
+   "ma75": 1296.85,
    "div_warning": "Yahoo参考値40.0円は2025年の実績95.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 7.3,
    "avg_per_10y": null,
@@ -12097,24 +11145,7 @@
      "value": 281393000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 5246671000.0
-    },
-    {
-     "year": "2024",
-     "value": 5942642000.0
-    },
-    {
-     "year": "2025",
-     "value": 6340989000.0
-    },
-    {
-     "year": "2026",
-     "value": 5992564000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 984068000.0,
    "op_cf_hist": [
@@ -12139,8 +11170,8 @@
    "div_capacity_years": 10.07,
    "high52": 1314.0,
    "low52": 911.0,
-   "ma25": 1027.36,
-   "ma75": 1121.93,
+   "ma25": 1023.56,
+   "ma75": 1119.08,
    "div_warning": null,
    "avg_yield_10y": 0.97,
    "avg_per_10y": null,
@@ -12278,24 +11309,7 @@
      "value": 2070970000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 21102765000.0
-    },
-    {
-     "year": "2023",
-     "value": 17570052000.0
-    },
-    {
-     "year": "2024",
-     "value": 21130440000.0
-    },
-    {
-     "year": "2025",
-     "value": 20473325000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3549179000.0,
    "op_cf_hist": [
@@ -12320,8 +11334,8 @@
    "div_capacity_years": 8.02,
    "high52": 1408.0,
    "low52": 1045.0,
-   "ma25": 1101.52,
-   "ma75": 1156.37,
+   "ma25": 1097.2,
+   "ma75": 1153.07,
    "div_warning": null,
    "avg_yield_10y": 2.01,
    "avg_per_10y": null,
@@ -12491,24 +11505,7 @@
      "value": 1832000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 10797000000.0
-    },
-    {
-     "year": "2024",
-     "value": 11090000000.0
-    },
-    {
-     "year": "2025",
-     "value": 11821000000.0
-    },
-    {
-     "year": "2026",
-     "value": 12747000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3339000000.0,
    "op_cf_hist": [
@@ -12533,8 +11530,8 @@
    "div_capacity_years": 2.16,
    "high52": 1112.0,
    "low52": 748.0,
-   "ma25": 787.84,
-   "ma75": 809.71,
+   "ma25": 788.16,
+   "ma75": 809.1,
    "div_warning": null,
    "avg_yield_10y": 2.39,
    "avg_per_10y": null,
@@ -12634,7 +11631,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 63976611840.0,
-   "per": 15.43,
+   "per": 15.3,
    "pbr": 4.38,
    "op_margin": 25.5,
    "payout": 53.83,
@@ -12694,24 +11691,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 17045851000.0
-    },
-    {
-     "year": "2023",
-     "value": 18708863000.0
-    },
-    {
-     "year": "2024",
-     "value": 20230185000.0
-    },
-    {
-     "year": "2025",
-     "value": 21787441000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4462890000.0,
    "op_cf_hist": [
@@ -12736,8 +11716,8 @@
    "div_capacity_years": 6.09,
    "high52": 3545.0,
    "low52": 2817.0,
-   "ma25": 3228.28,
-   "ma75": 3237.36,
+   "ma25": 3245.48,
+   "ma75": 3240.56,
    "div_warning": null,
    "avg_yield_10y": 2.53,
    "avg_per_10y": null,
@@ -12905,24 +11885,7 @@
      "value": 2567000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 144175000000.0
-    },
-    {
-     "year": "2024",
-     "value": 148255000000.0
-    },
-    {
-     "year": "2025",
-     "value": 160232000000.0
-    },
-    {
-     "year": "2026",
-     "value": 170771000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 27221000000.0,
    "op_cf_hist": [
@@ -12947,8 +11910,8 @@
    "div_capacity_years": 8.85,
    "high52": 6529.0,
    "low52": 3098.0,
-   "ma25": 3316.36,
-   "ma75": 3394.52,
+   "ma25": 3306.08,
+   "ma75": 3388.99,
    "div_warning": null,
    "avg_yield_10y": 1.64,
    "avg_per_10y": null,
@@ -13094,24 +12057,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 17581830000.0
-    },
-    {
-     "year": "2023",
-     "value": 10989000000.0
-    },
-    {
-     "year": "2024",
-     "value": 11429000000.0
-    },
-    {
-     "year": "2025",
-     "value": 11260000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1956000000.0,
    "op_cf_hist": [
@@ -13136,8 +12082,8 @@
    "div_capacity_years": 5.68,
    "high52": 1930.0,
    "low52": 1607.0,
-   "ma25": 1703.4,
-   "ma75": 1715.04,
+   "ma25": 1704.04,
+   "ma75": 1715.25,
    "div_warning": null,
    "avg_yield_10y": 5.36,
    "avg_per_10y": null,
@@ -13305,24 +12251,7 @@
      "value": 100000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 18506410000.0
-    },
-    {
-     "year": "2024",
-     "value": 19493075000.0
-    },
-    {
-     "year": "2025",
-     "value": 20776900000.0
-    },
-    {
-     "year": "2026",
-     "value": 24442721000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5906985000.0,
    "op_cf_hist": [
@@ -13347,8 +12276,8 @@
    "div_capacity_years": 4.85,
    "high52": 1758.0,
    "low52": 950.0,
-   "ma25": 1219.6,
-   "ma75": 1317.3,
+   "ma25": 1218.24,
+   "ma75": 1316.1,
    "div_warning": "Yahoo参考値42.0円は2025年の実績20.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 1.9,
    "avg_per_10y": null,
@@ -13518,24 +12447,7 @@
      "value": 351000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 27137641000.0
-    },
-    {
-     "year": "2024",
-     "value": 24859731000.0
-    },
-    {
-     "year": "2025",
-     "value": 28356000000.0
-    },
-    {
-     "year": "2026",
-     "value": 29672000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9038000000.0,
    "op_cf_hist": [
@@ -13560,8 +12472,8 @@
    "div_capacity_years": 10.21,
    "high52": 8090.0,
    "low52": 4335.0,
-   "ma25": 5120.0,
-   "ma75": 5468.57,
+   "ma25": 5103.2,
+   "ma75": 5464.78,
    "div_warning": "Yahoo参考値180.0円は2025年の実績80.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 2.22,
    "avg_per_10y": null,
@@ -13719,24 +12631,7 @@
      "value": 1297443000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 17042922000.0
-    },
-    {
-     "year": "2024",
-     "value": 20574582000.0
-    },
-    {
-     "year": "2025",
-     "value": 23093316000.0
-    },
-    {
-     "year": "2026",
-     "value": 25959981000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4392531000.0,
    "op_cf_hist": [
@@ -13761,8 +12656,8 @@
    "div_capacity_years": 3.96,
    "high52": 2005.0,
    "low52": 1239.0,
-   "ma25": 1770.8,
-   "ma75": 1763.15,
+   "ma25": 1770.08,
+   "ma75": 1767.93,
    "div_warning": null,
    "avg_yield_10y": 1.96,
    "avg_per_10y": null,
@@ -13920,24 +12815,7 @@
      "value": 10503000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 17334289000.0
-    },
-    {
-     "year": "2024",
-     "value": 22410611000.0
-    },
-    {
-     "year": "2025",
-     "value": 26293590000.0
-    },
-    {
-     "year": "2026",
-     "value": 23831005000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3304026000.0,
    "op_cf_hist": [
@@ -13962,8 +12840,8 @@
    "div_capacity_years": 3.01,
    "high52": 902.0,
    "low52": 501.0,
-   "ma25": 642.72,
-   "ma75": 601.13,
+   "ma25": 644.56,
+   "ma75": 602.53,
    "div_warning": null,
    "avg_yield_10y": 1.59,
    "avg_per_10y": null,
@@ -14098,24 +12976,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 10727244000.0
-    },
-    {
-     "year": "2023",
-     "value": 13826298000.0
-    },
-    {
-     "year": "2024",
-     "value": 18138469000.0
-    },
-    {
-     "year": "2025",
-     "value": 20314153000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3847407000.0,
    "op_cf_hist": [
@@ -14140,8 +13001,8 @@
    "div_capacity_years": 5.84,
    "high52": 1876.0,
    "low52": 1166.0,
-   "ma25": 1737.56,
-   "ma75": 1483.28,
+   "ma25": 1753.72,
+   "ma75": 1490.29,
    "div_warning": null,
    "avg_yield_10y": 1.3,
    "avg_per_10y": null,
@@ -14276,24 +13137,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 9418481000.0
-    },
-    {
-     "year": "2023",
-     "value": 10783695000.0
-    },
-    {
-     "year": "2024",
-     "value": 12474662000.0
-    },
-    {
-     "year": "2025",
-     "value": 14510945000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4395202000.0,
    "op_cf_hist": [
@@ -14318,8 +13162,8 @@
    "div_capacity_years": 4.03,
    "high52": 887.0,
    "low52": 564.0,
-   "ma25": 661.2,
-   "ma75": 677.52,
+   "ma25": 659.08,
+   "ma75": 676.66,
    "div_warning": "Yahoo参考値72.0円は2025年の実績25.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 1.23,
    "avg_per_10y": null,
@@ -14474,24 +13318,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 157296000000.0
-    },
-    {
-     "year": "2024",
-     "value": 199099000000.0
-    },
-    {
-     "year": "2025",
-     "value": 191821000000.0
-    },
-    {
-     "year": "2026",
-     "value": 179211000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 51828000000.0,
    "op_cf_hist": [
@@ -14516,8 +13343,8 @@
    "div_capacity_years": 6.39,
    "high52": 2619.5,
    "low52": 1526.0,
-   "ma25": 2186.58,
-   "ma75": 2084.83,
+   "ma25": 2188.16,
+   "ma75": 2088.8,
    "div_warning": null,
    "avg_yield_10y": 5.22,
    "avg_per_10y": null,
@@ -14689,24 +13516,7 @@
      "value": 12000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 23258000000.0
-    },
-    {
-     "year": "2023",
-     "value": 24449000000.0
-    },
-    {
-     "year": "2024",
-     "value": 25037000000.0
-    },
-    {
-     "year": "2025",
-     "value": 27325000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4888000000.0,
    "op_cf_hist": [
@@ -14731,8 +13541,8 @@
    "div_capacity_years": 9.05,
    "high52": 4280.0,
    "low52": 3045.0,
-   "ma25": 3268.2,
-   "ma75": 3553.67,
+   "ma25": 3257.6,
+   "ma75": 3548.27,
    "div_warning": null,
    "avg_yield_10y": 4.07,
    "avg_per_10y": null,
@@ -14841,7 +13651,7 @@
    "sector": "化学",
    "sector_yahoo_reference": "Basic Materials",
    "market_cap": 2449116233728.0,
-   "per": 17.63,
+   "per": 17.61,
    "pbr": 2.13,
    "op_margin": 17.51,
    "payout": 31.26,
@@ -14901,24 +13711,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 929036000000.0
-    },
-    {
-     "year": "2024",
-     "value": 915139000000.0
-    },
-    {
-     "year": "2025",
-     "value": 1013878000000.0
-    },
-    {
-     "year": "2026",
-     "value": 1028171000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 217908000000.0,
    "op_cf_hist": [
@@ -14943,8 +13736,8 @@
    "div_capacity_years": 9.76,
    "high52": 3935.0,
    "low52": 2882.5,
-   "ma25": 3538.04,
-   "ma75": 3482.07,
+   "ma25": 3550.0,
+   "ma75": 3484.48,
    "div_warning": null,
    "avg_yield_10y": 2.61,
    "avg_per_10y": null,
@@ -15099,24 +13892,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 17181958000.0
-    },
-    {
-     "year": "2024",
-     "value": 16412661000.0
-    },
-    {
-     "year": "2025",
-     "value": 16983838000.0
-    },
-    {
-     "year": "2026",
-     "value": 17205502000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3528651000.0,
    "op_cf_hist": [
@@ -15141,8 +13917,8 @@
    "div_capacity_years": 7.74,
    "high52": 1958.0,
    "low52": 1598.0,
-   "ma25": 1686.64,
-   "ma75": 1684.22,
+   "ma25": 1687.64,
+   "ma75": 1683.48,
    "div_warning": null,
    "avg_yield_10y": 3.2,
    "avg_per_10y": null,
@@ -15254,7 +14030,7 @@
    "sector": "卸売業",
    "sector_yahoo_reference": "Healthcare",
    "market_cap": 119282106368.0,
-   "per": 13.25,
+   "per": 13.18,
    "pbr": 1.8,
    "op_margin": 19.0,
    "payout": 42.08,
@@ -15314,24 +14090,7 @@
      "value": 3066000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 51750000000.0
-    },
-    {
-     "year": "2024",
-     "value": 51384000000.0
-    },
-    {
-     "year": "2025",
-     "value": 56610000000.0
-    },
-    {
-     "year": "2026",
-     "value": 59187000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 8172000000.0,
    "op_cf_hist": [
@@ -15356,8 +14115,8 @@
    "div_capacity_years": 2.54,
    "high52": 1734.0,
    "low52": 1239.0,
-   "ma25": 1661.84,
-   "ma75": 1573.12,
+   "ma25": 1666.28,
+   "ma75": 1575.72,
    "div_warning": null,
    "avg_yield_10y": 2.88,
    "avg_per_10y": null,
@@ -15525,24 +14284,7 @@
      "value": 467193000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 28953513000.0
-    },
-    {
-     "year": "2023",
-     "value": 33616724000.0
-    },
-    {
-     "year": "2024",
-     "value": 35790722000.0
-    },
-    {
-     "year": "2025",
-     "value": 32363623000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9757207000.0,
    "op_cf_hist": [
@@ -15567,8 +14309,8 @@
    "div_capacity_years": 6.34,
    "high52": 2519.0,
    "low52": 1551.0,
-   "ma25": 2364.32,
-   "ma75": 2194.81,
+   "ma25": 2377.12,
+   "ma75": 2201.53,
    "div_warning": null,
    "avg_yield_10y": 3.03,
    "avg_per_10y": null,
@@ -15719,24 +14461,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 7023072000.0
-    },
-    {
-     "year": "2023",
-     "value": 8341989000.0
-    },
-    {
-     "year": "2024",
-     "value": 8581520000.0
-    },
-    {
-     "year": "2025",
-     "value": 8143367000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 798750000.0,
    "op_cf_hist": [
@@ -15761,8 +14486,8 @@
    "div_capacity_years": 12.2,
    "high52": 4150.0,
    "low52": 2851.0,
-   "ma25": 2910.12,
-   "ma75": 2974.45,
+   "ma25": 2908.2,
+   "ma75": 2973.48,
    "div_warning": null,
    "avg_yield_10y": 2.27,
    "avg_per_10y": null,
@@ -15930,24 +14655,7 @@
      "value": 15149000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 14071000000.0
-    },
-    {
-     "year": "2024",
-     "value": 24442000000.0
-    },
-    {
-     "year": "2025",
-     "value": 28191000000.0
-    },
-    {
-     "year": "2026",
-     "value": 21619000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5587000000.0,
    "op_cf_hist": [
@@ -15972,8 +14680,8 @@
    "div_capacity_years": 7.14,
    "high52": 2540.0,
    "low52": 2047.0,
-   "ma25": 2136.32,
-   "ma75": 2192.67,
+   "ma25": 2132.84,
+   "ma75": 2190.46,
    "div_warning": null,
    "avg_yield_10y": 4.53,
    "avg_per_10y": null,
@@ -16072,24 +14780,7 @@
      "value": 1335047000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 4761074000.0
-    },
-    {
-     "year": "2024",
-     "value": 6155972000.0
-    },
-    {
-     "year": "2025",
-     "value": 7679866000.0
-    },
-    {
-     "year": "2026",
-     "value": 8421187000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1357937000.0,
    "op_cf_hist": [
@@ -16114,8 +14805,8 @@
    "div_capacity_years": 6.37,
    "high52": 870.0,
    "low52": 331.0,
-   "ma25": 350.84,
-   "ma75": 390.55,
+   "ma25": 350.48,
+   "ma75": 389.84,
    "div_warning": "Yahoo参考値21.0円は2025年の実績9.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 1.02,
    "avg_per_10y": null,
@@ -16283,24 +14974,7 @@
      "value": 142247000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 13653445000.0
-    },
-    {
-     "year": "2023",
-     "value": 14442008000.0
-    },
-    {
-     "year": "2024",
-     "value": 15098935000.0
-    },
-    {
-     "year": "2025",
-     "value": 15846886000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3382978000.0,
    "op_cf_hist": [
@@ -16325,8 +14999,8 @@
    "div_capacity_years": 5.85,
    "high52": 2620.0,
    "low52": 2135.0,
-   "ma25": 2264.68,
-   "ma75": 2239.74,
+   "ma25": 2268.68,
+   "ma75": 2239.99,
    "div_warning": null,
    "avg_yield_10y": 3.39,
    "avg_per_10y": null,
@@ -16498,24 +15172,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 336492000000.0
-    },
-    {
-     "year": "2024",
-     "value": 325863000000.0
-    },
-    {
-     "year": "2025",
-     "value": 389082000000.0
-    },
-    {
-     "year": "2026",
-     "value": 340336000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 102976000000.0,
    "op_cf_hist": [
@@ -16540,8 +15197,8 @@
    "div_capacity_years": 4.24,
    "high52": 2819.0,
    "low52": 1336.0,
-   "ma25": 1562.72,
-   "ma75": 1724.94,
+   "ma25": 1554.36,
+   "ma75": 1721.53,
    "div_warning": null,
    "avg_yield_10y": 3.79,
    "avg_per_10y": null,
@@ -16710,24 +15367,7 @@
      "value": 1827000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 114974000000.0
-    },
-    {
-     "year": "2024",
-     "value": 117324000000.0
-    },
-    {
-     "year": "2025",
-     "value": 121456000000.0
-    },
-    {
-     "year": "2026",
-     "value": 139216000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 13662000000.0,
    "op_cf_hist": [
@@ -16752,8 +15392,8 @@
    "div_capacity_years": 4.73,
    "high52": 1095.0,
    "low52": 835.0,
-   "ma25": 977.88,
-   "ma75": 959.08,
+   "ma25": 981.12,
+   "ma75": 960.49,
    "div_warning": null,
    "avg_yield_10y": 3.29,
    "avg_per_10y": null,
@@ -16922,24 +15562,7 @@
      "value": 15002000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 609132000000.0
-    },
-    {
-     "year": "2024",
-     "value": 654516000000.0
-    },
-    {
-     "year": "2025",
-     "value": 705058000000.0
-    },
-    {
-     "year": "2026",
-     "value": 750742000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 87684000000.0,
    "op_cf_hist": [
@@ -16964,8 +15587,8 @@
    "div_capacity_years": 3.4,
    "high52": 8580.0,
    "low52": 5128.0,
-   "ma25": 5874.32,
-   "ma75": 6428.33,
+   "ma25": 5864.96,
+   "ma75": 6420.84,
    "div_warning": null,
    "avg_yield_10y": 2.15,
    "avg_per_10y": null,
@@ -17135,24 +15758,7 @@
      "value": 15244000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 125774000000.0
-    },
-    {
-     "year": "2024",
-     "value": 129363000000.0
-    },
-    {
-     "year": "2025",
-     "value": 125670000000.0
-    },
-    {
-     "year": "2026",
-     "value": 141657000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": -5817000000.0,
    "op_cf_hist": [
@@ -17177,8 +15783,8 @@
    "div_capacity_years": 5.48,
    "high52": 3200.0,
    "low52": 2118.0,
-   "ma25": 2293.2,
-   "ma75": 2408.91,
+   "ma25": 2286.8,
+   "ma75": 2407.93,
    "div_warning": null,
    "avg_yield_10y": 3.47,
    "avg_per_10y": null,
@@ -17350,24 +15956,7 @@
      "value": 14000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 83978000000.0
-    },
-    {
-     "year": "2024",
-     "value": 83762000000.0
-    },
-    {
-     "year": "2025",
-     "value": 89786000000.0
-    },
-    {
-     "year": "2026",
-     "value": 94080000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 11645000000.0,
    "op_cf_hist": [
@@ -17392,8 +15981,8 @@
    "div_capacity_years": 8.85,
    "high52": 3485.0,
    "low52": 2180.0,
-   "ma25": 3105.56,
-   "ma75": 3109.17,
+   "ma25": 3101.16,
+   "ma75": 3113.9,
    "div_warning": "Yahoo参考値100.0円は2025年の実績47.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 4.18,
    "avg_per_10y": null,
@@ -17545,24 +16134,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 49355691000.0
-    },
-    {
-     "year": "2024",
-     "value": 53782301000.0
-    },
-    {
-     "year": "2025",
-     "value": 56386193000.0
-    },
-    {
-     "year": "2026",
-     "value": 54852760000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9965763000.0,
    "op_cf_hist": [
@@ -17587,8 +16159,8 @@
    "div_capacity_years": 3.57,
    "high52": 2267.0,
    "low52": 1431.0,
-   "ma25": 1510.24,
-   "ma75": 1670.54,
+   "ma25": 1509.56,
+   "ma75": 1666.24,
    "div_warning": null,
    "avg_yield_10y": 2.52,
    "avg_per_10y": null,
@@ -17757,24 +16329,7 @@
      "value": 9766000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 55698315000.0
-    },
-    {
-     "year": "2024",
-     "value": 59981459000.0
-    },
-    {
-     "year": "2025",
-     "value": 65400887000.0
-    },
-    {
-     "year": "2026",
-     "value": 66957024000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9055102000.0,
    "op_cf_hist": [
@@ -17799,8 +16354,8 @@
    "div_capacity_years": 9.54,
    "high52": 6160.0,
    "low52": 4940.0,
-   "ma25": 5254.4,
-   "ma75": 5241.96,
+   "ma25": 5261.2,
+   "ma75": 5241.19,
    "div_warning": null,
    "avg_yield_10y": 1.56,
    "avg_per_10y": null,
@@ -17951,24 +16506,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 12170000000.0
-    },
-    {
-     "year": "2024",
-     "value": 12217000000.0
-    },
-    {
-     "year": "2025",
-     "value": 13078000000.0
-    },
-    {
-     "year": "2026",
-     "value": 13517000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1914000000.0,
    "op_cf_hist": [
@@ -17993,8 +16531,8 @@
    "div_capacity_years": 3.89,
    "high52": 718.0,
    "low52": 527.0,
-   "ma25": 543.68,
-   "ma75": 576.18,
+   "ma25": 542.96,
+   "ma75": 575.17,
    "div_warning": null,
    "avg_yield_10y": 4.01,
    "avg_per_10y": null,
@@ -18158,24 +16696,7 @@
      "value": 8500000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 18149560000.0
-    },
-    {
-     "year": "2024",
-     "value": 19888244000.0
-    },
-    {
-     "year": "2025",
-     "value": 24159035000.0
-    },
-    {
-     "year": "2026",
-     "value": 25546464000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2531392000.0,
    "op_cf_hist": [
@@ -18200,8 +16721,8 @@
    "div_capacity_years": 5.81,
    "high52": 1415.0,
    "low52": 791.0,
-   "ma25": 1057.24,
-   "ma75": 1006.53,
+   "ma25": 1060.0,
+   "ma75": 1008.57,
    "div_warning": null,
    "avg_yield_10y": 1.83,
    "avg_per_10y": null,
@@ -18370,24 +16891,7 @@
      "value": 5555000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 35382000000.0
-    },
-    {
-     "year": "2024",
-     "value": 30446000000.0
-    },
-    {
-     "year": "2025",
-     "value": 36288000000.0
-    },
-    {
-     "year": "2026",
-     "value": 36799000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6009000000.0,
    "op_cf_hist": [
@@ -18412,8 +16916,8 @@
    "div_capacity_years": 4.58,
    "high52": 8100.0,
    "low52": 4010.0,
-   "ma25": 4410.2,
-   "ma75": 4953.68,
+   "ma25": 4396.2,
+   "ma75": 4938.69,
    "div_warning": null,
    "avg_yield_10y": 2.42,
    "avg_per_10y": null,
@@ -18578,24 +17082,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 36838413000.0
-    },
-    {
-     "year": "2024",
-     "value": 33531848000.0
-    },
-    {
-     "year": "2025",
-     "value": 35663736000.0
-    },
-    {
-     "year": "2026",
-     "value": 33796367000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6814164000.0,
    "op_cf_hist": [
@@ -18620,8 +17107,8 @@
    "div_capacity_years": 6.21,
    "high52": 3115.0,
    "low52": 2326.0,
-   "ma25": 2460.52,
-   "ma75": 2606.06,
+   "ma25": 2451.52,
+   "ma75": 2603.87,
    "div_warning": null,
    "avg_yield_10y": 2.91,
    "avg_per_10y": null,
@@ -18790,24 +17277,7 @@
      "value": 120935000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 447187000000.0
-    },
-    {
-     "year": "2024",
-     "value": 502672000000.0
-    },
-    {
-     "year": "2025",
-     "value": 486871000000.0
-    },
-    {
-     "year": "2026",
-     "value": 515785000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 136821000000.0,
    "op_cf_hist": [
@@ -18832,8 +17302,8 @@
    "div_capacity_years": 3.09,
    "high52": 2778.5,
    "low52": 2100.0,
-   "ma25": 2491.06,
-   "ma75": 2415.63,
+   "ma25": 2505.76,
+   "ma75": 2418.32,
    "div_warning": null,
    "avg_yield_10y": 2.65,
    "avg_per_10y": null,
@@ -18944,7 +17414,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 52204322816.0,
-   "per": 13.58,
+   "per": 13.8,
    "pbr": 2.2,
    "op_margin": 10.84,
    "payout": 40.06,
@@ -19004,24 +17474,7 @@
      "value": 298000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 35242866000.0
-    },
-    {
-     "year": "2024",
-     "value": 39698050000.0
-    },
-    {
-     "year": "2025",
-     "value": 44417991000.0
-    },
-    {
-     "year": "2026",
-     "value": 48359422000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2662825000.0,
    "op_cf_hist": [
@@ -19046,8 +17499,8 @@
    "div_capacity_years": 8.39,
    "high52": 1398.0,
    "low52": 846.0,
-   "ma25": 1156.68,
-   "ma75": 1107.16,
+   "ma25": 1154.52,
+   "ma75": 1108.27,
    "div_warning": null,
    "avg_yield_10y": 2.6,
    "avg_per_10y": null,
@@ -19204,24 +17657,7 @@
      "value": 238789000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 18322382000.0
-    },
-    {
-     "year": "2024",
-     "value": 20652793000.0
-    },
-    {
-     "year": "2025",
-     "value": 20552254000.0
-    },
-    {
-     "year": "2026",
-     "value": 23101002000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3091147000.0,
    "op_cf_hist": [
@@ -19246,8 +17682,8 @@
    "div_capacity_years": 5.71,
    "high52": 1778.0,
    "low52": 1521.0,
-   "ma25": 1572.4,
-   "ma75": 1605.37,
+   "ma25": 1571.8,
+   "ma75": 1603.97,
    "div_warning": null,
    "avg_yield_10y": 3.53,
    "avg_per_10y": null,
@@ -19415,24 +17851,7 @@
      "value": 584000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 16919000000.0
-    },
-    {
-     "year": "2023",
-     "value": 20355000000.0
-    },
-    {
-     "year": "2024",
-     "value": 24837000000.0
-    },
-    {
-     "year": "2025",
-     "value": 23658000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2008000000.0,
    "op_cf_hist": [
@@ -19457,8 +17876,8 @@
    "div_capacity_years": 2.69,
    "high52": 820.0,
    "low52": 482.0,
-   "ma25": 548.0,
-   "ma75": 570.07,
+   "ma25": 547.0,
+   "ma75": 569.52,
    "div_warning": null,
    "avg_yield_10y": 2.48,
    "avg_per_10y": null,
@@ -19624,24 +18043,7 @@
      "value": 742000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 61143000000.0
-    },
-    {
-     "year": "2023",
-     "value": 62552000000.0
-    },
-    {
-     "year": "2024",
-     "value": 63823000000.0
-    },
-    {
-     "year": "2025",
-     "value": 64724000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 7928000000.0,
    "op_cf_hist": [
@@ -19666,8 +18068,8 @@
    "div_capacity_years": 3.33,
    "high52": 5070.0,
    "low52": 4190.0,
-   "ma25": 4553.2,
-   "ma75": 4576.76,
+   "ma25": 4554.2,
+   "ma75": 4576.22,
    "div_warning": null,
    "avg_yield_10y": 4.81,
    "avg_per_10y": null,
@@ -19838,24 +18240,7 @@
      "value": 15998000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 38457000000.0
-    },
-    {
-     "year": "2023",
-     "value": 21704000000.0
-    },
-    {
-     "year": "2024",
-     "value": 22045000000.0
-    },
-    {
-     "year": "2025",
-     "value": 19776000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3686000000.0,
    "op_cf_hist": [
@@ -19880,8 +18265,8 @@
    "div_capacity_years": null,
    "high52": 370.0,
    "low52": 180.0,
-   "ma25": 273.88,
-   "ma75": 292.28,
+   "ma25": 272.32,
+   "ma75": 292.63,
    "div_warning": null,
    "avg_yield_10y": 3.18,
    "avg_per_10y": null,
@@ -20050,24 +18435,7 @@
      "value": 3377252000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 40687388000.0
-    },
-    {
-     "year": "2024",
-     "value": 37785116000.0
-    },
-    {
-     "year": "2025",
-     "value": 40611211000.0
-    },
-    {
-     "year": "2026",
-     "value": 40238809000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5738655000.0,
    "op_cf_hist": [
@@ -20092,8 +18460,8 @@
    "div_capacity_years": 7.23,
    "high52": 3350.0,
    "low52": 1860.0,
-   "ma25": 2983.28,
-   "ma75": 2866.38,
+   "ma25": 2999.96,
+   "ma75": 2873.45,
    "div_warning": "Yahoo参考値140.0円は2025年の実績64.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 3.58,
    "avg_per_10y": null,
@@ -20262,24 +18630,7 @@
      "value": 5229000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 103608000000.0
-    },
-    {
-     "year": "2024",
-     "value": 108278000000.0
-    },
-    {
-     "year": "2025",
-     "value": 115593000000.0
-    },
-    {
-     "year": "2026",
-     "value": 119257000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 15592000000.0,
    "op_cf_hist": [
@@ -20304,8 +18655,8 @@
    "div_capacity_years": 5.37,
    "high52": 2663.0,
    "low52": 1952.0,
-   "ma25": 2372.44,
-   "ma75": 2431.62,
+   "ma25": 2366.92,
+   "ma75": 2430.73,
    "div_warning": null,
    "avg_yield_10y": 4.34,
    "avg_per_10y": null,
@@ -20473,24 +18824,7 @@
      "value": 97394000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 324634000000.0
-    },
-    {
-     "year": "2023",
-     "value": 279974000000.0
-    },
-    {
-     "year": "2024",
-     "value": 299237000000.0
-    },
-    {
-     "year": "2025",
-     "value": 311402000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 52029000000.0,
    "op_cf_hist": [
@@ -20515,8 +18849,8 @@
    "div_capacity_years": 2.16,
    "high52": 8377.0,
    "low52": 4323.0,
-   "ma25": 4844.8,
-   "ma75": 4901.41,
+   "ma25": 4830.96,
+   "ma75": 4896.17,
    "div_warning": null,
    "avg_yield_10y": 4.61,
    "avg_per_10y": null,
@@ -20657,24 +18991,7 @@
      "value": 54214000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 5004242000.0
-    },
-    {
-     "year": "2024",
-     "value": 5859844000.0
-    },
-    {
-     "year": "2025",
-     "value": 7061312000.0
-    },
-    {
-     "year": "2026",
-     "value": 8335519000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1305960000.0,
    "op_cf_hist": [
@@ -20699,8 +19016,8 @@
    "div_capacity_years": 5.04,
    "high52": 648.0,
    "low52": 444.0,
-   "ma25": 586.32,
-   "ma75": 594.96,
+   "ma25": 585.96,
+   "ma75": 595.07,
    "div_warning": null,
    "avg_yield_10y": 0.76,
    "avg_per_10y": null,
@@ -20868,24 +19185,7 @@
      "value": 1600000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 18605517000.0
-    },
-    {
-     "year": "2024",
-     "value": 18024732000.0
-    },
-    {
-     "year": "2025",
-     "value": 20104378000.0
-    },
-    {
-     "year": "2026",
-     "value": 20941183000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2446384000.0,
    "op_cf_hist": [
@@ -20910,8 +19210,8 @@
    "div_capacity_years": 6.13,
    "high52": 671.0,
    "low52": 419.0,
-   "ma25": 442.4,
-   "ma75": 488.71,
+   "ma25": 442.12,
+   "ma75": 487.65,
    "div_warning": null,
    "avg_yield_10y": 1.15,
    "avg_per_10y": null,
@@ -21079,24 +19379,7 @@
      "value": 1741565000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 35269281000.0
-    },
-    {
-     "year": "2024",
-     "value": 37703437000.0
-    },
-    {
-     "year": "2025",
-     "value": 39214430000.0
-    },
-    {
-     "year": "2026",
-     "value": 42014040000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4516120000.0,
    "op_cf_hist": [
@@ -21121,8 +19404,8 @@
    "div_capacity_years": 7.99,
    "high52": 1660.0,
    "low52": 1388.0,
-   "ma25": 1444.6,
-   "ma75": 1473.22,
+   "ma25": 1445.52,
+   "ma75": 1472.45,
    "div_warning": null,
    "avg_yield_10y": 2.34,
    "avg_per_10y": null,
@@ -21230,7 +19513,7 @@
    "sector": "機械",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 50374389760.0,
-   "per": 13.05,
+   "per": 12.97,
    "pbr": 1.53,
    "op_margin": 17.32,
    "payout": 57.19,
@@ -21290,24 +19573,7 @@
      "value": 391245000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 28450684000.0
-    },
-    {
-     "year": "2024",
-     "value": 29217874000.0
-    },
-    {
-     "year": "2025",
-     "value": 30546287000.0
-    },
-    {
-     "year": "2026",
-     "value": 29091243000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2697946000.0,
    "op_cf_hist": [
@@ -21332,8 +19598,8 @@
    "div_capacity_years": 6.72,
    "high52": 3690.0,
    "low52": 2691.0,
-   "ma25": 3231.8,
-   "ma75": 3366.36,
+   "ma25": 3228.8,
+   "ma75": 3368.13,
    "div_warning": null,
    "avg_yield_10y": 3.15,
    "avg_per_10y": null,
@@ -21502,24 +19768,7 @@
      "value": 14680000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 132810000000.0
-    },
-    {
-     "year": "2024",
-     "value": 152864000000.0
-    },
-    {
-     "year": "2025",
-     "value": 175423000000.0
-    },
-    {
-     "year": "2026",
-     "value": 176467000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 24937000000.0,
    "op_cf_hist": [
@@ -21544,8 +19793,8 @@
    "div_capacity_years": 3.81,
    "high52": 4315.0,
    "low52": 3398.0,
-   "ma25": 3535.72,
-   "ma75": 3758.0,
+   "ma25": 3536.92,
+   "ma75": 3755.32,
    "div_warning": null,
    "avg_yield_10y": 3.74,
    "avg_per_10y": null,
@@ -21653,7 +19902,7 @@
    "sector": "電気機器",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 22934173696.0,
-   "per": 8.04,
+   "per": 7.96,
    "pbr": 2.91,
    "op_margin": 2.53,
    "payout": 37.59,
@@ -21713,24 +19962,7 @@
      "value": 1023650000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 19664455000.0
-    },
-    {
-     "year": "2024",
-     "value": 21334428000.0
-    },
-    {
-     "year": "2025",
-     "value": 24218746000.0
-    },
-    {
-     "year": "2026",
-     "value": 26491090000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5061816000.0,
    "op_cf_hist": [
@@ -21755,8 +19987,8 @@
    "div_capacity_years": 10.05,
    "high52": 2780.0,
    "low52": 1264.0,
-   "ma25": 1398.4,
-   "ma75": 1550.21,
+   "ma25": 1393.48,
+   "ma75": 1546.79,
    "div_warning": "Yahoo参考値66.0円は2025年の実績16.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 3.97,
    "avg_per_10y": null,
@@ -21864,7 +20096,7 @@
    "sector": "電気機器",
    "sector_yahoo_reference": "Technology",
    "market_cap": 24006457344.0,
-   "per": 7.82,
+   "per": 7.89,
    "pbr": 0.64,
    "op_margin": 14.44,
    "payout": 41.78,
@@ -21924,24 +20156,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 24876511000.0
-    },
-    {
-     "year": "2023",
-     "value": 28113010000.0
-    },
-    {
-     "year": "2024",
-     "value": 25727018000.0
-    },
-    {
-     "year": "2025",
-     "value": 29187200000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5133249000.0,
    "op_cf_hist": [
@@ -21966,8 +20181,8 @@
    "div_capacity_years": 7.17,
    "high52": 3850.0,
    "low52": 2188.0,
-   "ma25": 2463.44,
-   "ma75": 2869.26,
+   "ma25": 2436.36,
+   "ma75": 2857.25,
    "div_warning": null,
    "avg_yield_10y": 3.74,
    "avg_per_10y": null,
@@ -22137,24 +20352,7 @@
      "value": 548282000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 9155268000.0
-    },
-    {
-     "year": "2024",
-     "value": 9861203000.0
-    },
-    {
-     "year": "2025",
-     "value": 10756978000.0
-    },
-    {
-     "year": "2026",
-     "value": 11022975000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1861560000.0,
    "op_cf_hist": [
@@ -22179,8 +20377,8 @@
    "div_capacity_years": 6.0,
    "high52": 1155.0,
    "low52": 631.33,
-   "ma25": 1014.52,
-   "ma75": 1021.08,
+   "ma25": 1014.72,
+   "ma75": 1022.16,
    "div_warning": null,
    "avg_yield_10y": 4.57,
    "avg_per_10y": null,
@@ -22256,7 +20454,7 @@
    "sector": "サービス業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 8267078144.0,
-   "per": 13.95,
+   "per": 14.2,
    "pbr": 1.32,
    "op_margin": 10.01,
    "payout": 84.44,
@@ -22316,24 +20514,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 5197888000.0
-    },
-    {
-     "year": "2024",
-     "value": 7488534000.0
-    },
-    {
-     "year": "2025",
-     "value": 8392191000.0
-    },
-    {
-     "year": "2026",
-     "value": 9970901000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1375009000.0,
    "op_cf_hist": [
@@ -22358,8 +20539,8 @@
    "div_capacity_years": 9.37,
    "high52": 1740.0,
    "low52": 1297.0,
-   "ma25": 1366.8,
-   "ma75": 1446.7,
+   "ma25": 1361.08,
+   "ma75": 1444.66,
    "div_warning": null,
    "avg_yield_10y": 3.5,
    "avg_per_10y": null,
@@ -22529,24 +20710,7 @@
      "value": 1045000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 63445000000.0
-    },
-    {
-     "year": "2023",
-     "value": 71426000000.0
-    },
-    {
-     "year": "2024",
-     "value": 88475000000.0
-    },
-    {
-     "year": "2025",
-     "value": 85071000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 15096000000.0,
    "op_cf_hist": [
@@ -22571,8 +20735,8 @@
    "div_capacity_years": 5.92,
    "high52": 1571.0,
    "low52": 962.0,
-   "ma25": 1359.0,
-   "ma75": 1386.19,
+   "ma25": 1356.64,
+   "ma75": 1385.01,
    "div_warning": null,
    "avg_yield_10y": 3.97,
    "avg_per_10y": null,
@@ -22738,24 +20902,7 @@
      "value": 33630000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 73515000000.0
-    },
-    {
-     "year": "2023",
-     "value": 90052000000.0
-    },
-    {
-     "year": "2024",
-     "value": 106539000000.0
-    },
-    {
-     "year": "2025",
-     "value": 119223000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 19948000000.0,
    "op_cf_hist": [
@@ -22780,8 +20927,8 @@
    "div_capacity_years": 8.28,
    "high52": 2360.0,
    "low52": 1803.0,
-   "ma25": 1941.24,
-   "ma75": 2004.39,
+   "ma25": 1930.52,
+   "ma75": 1999.77,
    "div_warning": null,
    "avg_yield_10y": 3.05,
    "avg_per_10y": null,
@@ -22950,24 +21097,7 @@
      "value": 178000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 39568000000.0
-    },
-    {
-     "year": "2024",
-     "value": 44091000000.0
-    },
-    {
-     "year": "2025",
-     "value": 45113000000.0
-    },
-    {
-     "year": "2026",
-     "value": 45673000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 7081000000.0,
    "op_cf_hist": [
@@ -22993,7 +21123,7 @@
    "high52": 3830.0,
    "low52": 2800.0,
    "ma25": 3411.0,
-   "ma75": 3533.62,
+   "ma75": 3532.87,
    "div_warning": null,
    "avg_yield_10y": 3.03,
    "avg_per_10y": null,
@@ -23161,24 +21291,7 @@
      "value": 1359000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 94921000000.0
-    },
-    {
-     "year": "2023",
-     "value": 94461000000.0
-    },
-    {
-     "year": "2024",
-     "value": 104171000000.0
-    },
-    {
-     "year": "2025",
-     "value": 109170000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 13058000000.0,
    "op_cf_hist": [
@@ -23203,8 +21316,8 @@
    "div_capacity_years": 4.21,
    "high52": 2478.5,
    "low52": 1567.0,
-   "ma25": 2300.64,
-   "ma75": 2147.59,
+   "ma25": 2315.52,
+   "ma75": 2151.81,
    "div_warning": null,
    "avg_yield_10y": 3.17,
    "avg_per_10y": null,
@@ -23310,7 +21423,7 @@
    "sector": "繊維製品",
    "sector_yahoo_reference": "Consumer Cyclical",
    "market_cap": 290847162368.0,
-   "per": 12.77,
+   "per": 12.83,
    "pbr": 2.22,
    "op_margin": 17.14,
    "payout": 38.47,
@@ -23370,24 +21483,7 @@
      "value": 4540000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 115052000000.0
-    },
-    {
-     "year": "2024",
-     "value": 126907000000.0
-    },
-    {
-     "year": "2025",
-     "value": 132305000000.0
-    },
-    {
-     "year": "2026",
-     "value": 137516000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 26257000000.0,
    "op_cf_hist": [
@@ -23412,8 +21508,8 @@
    "div_capacity_years": 7.26,
    "high52": 2940.0,
    "low52": 2028.0,
-   "ma25": 2192.0,
-   "ma75": 2143.52,
+   "ma25": 2194.56,
+   "ma75": 2143.87,
    "div_warning": null,
    "avg_yield_10y": 1.2,
    "avg_per_10y": null,
@@ -23582,24 +21678,7 @@
      "value": 3609000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 109556000000.0
-    },
-    {
-     "year": "2024",
-     "value": 116861000000.0
-    },
-    {
-     "year": "2025",
-     "value": 121023000000.0
-    },
-    {
-     "year": "2026",
-     "value": 124741000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9298000000.0,
    "op_cf_hist": [
@@ -23624,8 +21703,8 @@
    "div_capacity_years": 6.56,
    "high52": 3120.0,
    "low52": 2648.0,
-   "ma25": 3006.8,
-   "ma75": 2992.03,
+   "ma25": 3006.84,
+   "ma75": 2992.14,
    "div_warning": null,
    "avg_yield_10y": 1.82,
    "avg_per_10y": null,
@@ -23739,24 +21818,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 3115106000.0
-    },
-    {
-     "year": "2023",
-     "value": 3190044000.0
-    },
-    {
-     "year": "2024",
-     "value": 3544750000.0
-    },
-    {
-     "year": "2026",
-     "value": 4166118000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 454642000.0,
    "op_cf_hist": [
@@ -23781,8 +21843,8 @@
    "div_capacity_years": 6.9,
    "high52": 847.0,
    "low52": 650.0,
-   "ma25": 783.88,
-   "ma75": 781.19,
+   "ma25": 784.04,
+   "ma75": 782.35,
    "div_warning": null,
    "avg_yield_10y": 3.65,
    "avg_per_10y": null,
@@ -23934,24 +21996,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 106132000000.0
-    },
-    {
-     "year": "2024",
-     "value": 115727000000.0
-    },
-    {
-     "year": "2025",
-     "value": 125908000000.0
-    },
-    {
-     "year": "2026",
-     "value": 135213000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 8929000000.0,
    "op_cf_hist": [
@@ -23976,8 +22021,8 @@
    "div_capacity_years": 5.2,
    "high52": 1299.0,
    "low52": 958.0,
-   "ma25": 1174.96,
-   "ma75": 1141.11,
+   "ma25": 1177.2,
+   "ma75": 1143.16,
    "div_warning": null,
    "avg_yield_10y": 2.76,
    "avg_per_10y": null,
@@ -24085,7 +22130,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 254120148992.0,
-   "per": 19.18,
+   "per": 18.86,
    "pbr": 3.61,
    "op_margin": 16.11,
    "payout": 54.52,
@@ -24145,24 +22190,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 77982000000.0
-    },
-    {
-     "year": "2024",
-     "value": 101263000000.0
-    },
-    {
-     "year": "2025",
-     "value": 107791000000.0
-    },
-    {
-     "year": "2026",
-     "value": 117813000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 16156000000.0,
    "op_cf_hist": [
@@ -24187,8 +22215,8 @@
    "div_capacity_years": 4.72,
    "high52": 3574.0,
    "low52": 2378.0,
-   "ma25": 3152.84,
-   "ma75": 3022.29,
+   "ma25": 3163.96,
+   "ma75": 3029.53,
    "div_warning": null,
    "avg_yield_10y": 2.66,
    "avg_per_10y": null,
@@ -24365,24 +22393,7 @@
      "value": 482000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 34308000000.0
-    },
-    {
-     "year": "2024",
-     "value": 38894000000.0
-    },
-    {
-     "year": "2025",
-     "value": 43061000000.0
-    },
-    {
-     "year": "2026",
-     "value": 46371000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 11045000000.0,
    "op_cf_hist": [
@@ -24407,8 +22418,8 @@
    "div_capacity_years": 4.47,
    "high52": 3147.5,
    "low52": 1440.0,
-   "ma25": 1724.68,
-   "ma75": 2080.73,
+   "ma25": 1712.4,
+   "ma75": 2076.58,
    "div_warning": "Yahoo参考値72.0円は2025年の実績35.5円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 4.09,
    "avg_per_10y": null,
@@ -24595,24 +22606,7 @@
      "value": 137240000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 627607000000.0
-    },
-    {
-     "year": "2024",
-     "value": 614095000000.0
-    },
-    {
-     "year": "2025",
-     "value": 670822000000.0
-    },
-    {
-     "year": "2026",
-     "value": 787715000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 33230000000.0,
    "op_cf_hist": [
@@ -24637,8 +22631,8 @@
    "div_capacity_years": -7.25,
    "high52": 3058.0,
    "low52": 2229.5,
-   "ma25": 2434.08,
-   "ma75": 2518.53,
+   "ma25": 2434.66,
+   "ma75": 2518.41,
    "div_warning": null,
    "avg_yield_10y": 3.85,
    "avg_per_10y": null,
@@ -24817,24 +22811,7 @@
      "value": 800000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 55890000000.0
-    },
-    {
-     "year": "2024",
-     "value": 60377000000.0
-    },
-    {
-     "year": "2025",
-     "value": 66283000000.0
-    },
-    {
-     "year": "2026",
-     "value": 60299000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6497000000.0,
    "op_cf_hist": [
@@ -24859,8 +22836,8 @@
    "div_capacity_years": 13.18,
    "high52": 2110.0,
    "low52": 1556.0,
-   "ma25": 1637.36,
-   "ma75": 1682.21,
+   "ma25": 1636.4,
+   "ma75": 1679.37,
    "div_warning": null,
    "avg_yield_10y": 4.45,
    "avg_per_10y": null,
@@ -25047,24 +23024,7 @@
      "value": 3521000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 185961000000.0
-    },
-    {
-     "year": "2024",
-     "value": 197431000000.0
-    },
-    {
-     "year": "2025",
-     "value": 262732000000.0
-    },
-    {
-     "year": "2026",
-     "value": 256228000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 58437000000.0,
    "op_cf_hist": [
@@ -25089,8 +23049,8 @@
    "div_capacity_years": 9.61,
    "high52": 3710.0,
    "low52": 2287.0,
-   "ma25": 3051.28,
-   "ma75": 2924.73,
+   "ma25": 3069.88,
+   "ma75": 2935.52,
    "div_warning": null,
    "avg_yield_10y": 4.0,
    "avg_per_10y": null,
@@ -25259,24 +23219,7 @@
      "value": 220795000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 17917892000.0
-    },
-    {
-     "year": "2023",
-     "value": 18451088000.0
-    },
-    {
-     "year": "2024",
-     "value": 19523921000.0
-    },
-    {
-     "year": "2025",
-     "value": 18256391000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2309404000.0,
    "op_cf_hist": [
@@ -25301,8 +23244,8 @@
    "div_capacity_years": 19.2,
    "high52": 2140.0,
    "low52": 1677.0,
-   "ma25": 1785.32,
-   "ma75": 1871.67,
+   "ma25": 1783.76,
+   "ma75": 1870.18,
    "div_warning": null,
    "avg_yield_10y": 2.86,
    "avg_per_10y": null,
@@ -25471,24 +23414,7 @@
      "value": 112584000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 1062157000000.0
-    },
-    {
-     "year": "2024",
-     "value": 1105494000000.0
-    },
-    {
-     "year": "2025",
-     "value": 1154074000000.0
-    },
-    {
-     "year": "2026",
-     "value": 1173688000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 56522000000.0,
    "op_cf_hist": [
@@ -25513,8 +23439,8 @@
    "div_capacity_years": -1.56,
    "high52": 4876.0,
    "low52": 3244.0,
-   "ma25": 4516.16,
-   "ma75": 4360.99,
+   "ma25": 4538.36,
+   "ma75": 4368.84,
    "div_warning": null,
    "avg_yield_10y": 2.47,
    "avg_per_10y": null,
@@ -25631,7 +23557,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 165857050624.0,
-   "per": 15.0,
+   "per": 14.97,
    "pbr": 3.93,
    "op_margin": 15.92,
    "payout": 54.48,
@@ -25691,24 +23617,7 @@
      "value": 1601000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 74526000000.0
-    },
-    {
-     "year": "2024",
-     "value": 76940000000.0
-    },
-    {
-     "year": "2025",
-     "value": 83621000000.0
-    },
-    {
-     "year": "2026",
-     "value": 94400000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 13283000000.0,
    "op_cf_hist": [
@@ -25733,8 +23642,8 @@
    "div_capacity_years": 6.06,
    "high52": 547.0,
    "low52": 385.0,
-   "ma25": 448.48,
-   "ma75": 439.17,
+   "ma25": 449.6,
+   "ma75": 439.69,
    "div_warning": null,
    "avg_yield_10y": 2.19,
    "avg_per_10y": null,
@@ -25896,24 +23805,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 3130946000.0
-    },
-    {
-     "year": "2023",
-     "value": 3131844000.0
-    },
-    {
-     "year": "2024",
-     "value": 3172550000.0
-    },
-    {
-     "year": "2026",
-     "value": 3148985000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 677448000.0,
    "op_cf_hist": [
@@ -25938,8 +23830,8 @@
    "div_capacity_years": 10.54,
    "high52": 1356.0,
    "low52": 1140.0,
-   "ma25": 1151.96,
-   "ma75": 1164.15,
+   "ma25": 1151.4,
+   "ma75": 1163.71,
    "div_warning": null,
    "avg_yield_10y": 3.25,
    "avg_per_10y": null,
@@ -26108,24 +24000,7 @@
      "value": 956937000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 21556087000.0
-    },
-    {
-     "year": "2024",
-     "value": 23320409000.0
-    },
-    {
-     "year": "2025",
-     "value": 25931487000.0
-    },
-    {
-     "year": "2026",
-     "value": 29083482000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2502740000.0,
    "op_cf_hist": [
@@ -26150,8 +24025,8 @@
    "div_capacity_years": 7.5,
    "high52": 2060.0,
    "low52": 1613.0,
-   "ma25": 1845.56,
-   "ma75": 1897.63,
+   "ma25": 1847.04,
+   "ma75": 1897.17,
    "div_warning": "Yahoo参考値160.0円は2025年の実績60.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 2.89,
    "avg_per_10y": null,
@@ -26336,24 +24211,7 @@
      "value": 52270000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 172811000000.0
-    },
-    {
-     "year": "2024",
-     "value": 154429000000.0
-    },
-    {
-     "year": "2025",
-     "value": 155199000000.0
-    },
-    {
-     "year": "2026",
-     "value": 152091000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 21594000000.0,
    "op_cf_hist": [
@@ -26378,8 +24236,8 @@
    "div_capacity_years": -3.44,
    "high52": 4200.0,
    "low52": 3310.0,
-   "ma25": 3717.2,
-   "ma75": 3743.64,
+   "ma25": 3731.8,
+   "ma75": 3744.86,
    "div_warning": null,
    "avg_yield_10y": 4.15,
    "avg_per_10y": null,
@@ -26566,24 +24424,7 @@
      "value": 15960000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 388614000000.0
-    },
-    {
-     "year": "2024",
-     "value": 382279000000.0
-    },
-    {
-     "year": "2025",
-     "value": 420647000000.0
-    },
-    {
-     "year": "2026",
-     "value": 411966000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 76436000000.0,
    "op_cf_hist": [
@@ -26608,8 +24449,8 @@
    "div_capacity_years": 0.94,
    "high52": 2618.0,
    "low52": 1709.5,
-   "ma25": 2039.2,
-   "ma75": 2257.89,
+   "ma25": 2030.24,
+   "ma75": 2252.65,
    "div_warning": null,
    "avg_yield_10y": 2.71,
    "avg_per_10y": null,
@@ -26796,24 +24637,7 @@
      "value": 11516941000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 123497991000.0
-    },
-    {
-     "year": "2024",
-     "value": 125739116000.0
-    },
-    {
-     "year": "2025",
-     "value": 128141144000.0
-    },
-    {
-     "year": "2026",
-     "value": 131377381000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 13399941000.0,
    "op_cf_hist": [
@@ -26838,8 +24662,8 @@
    "div_capacity_years": 7.22,
    "high52": 2915.0,
    "low52": 1426.0,
-   "ma25": 2475.4,
-   "ma75": 2458.64,
+   "ma25": 2472.44,
+   "ma75": 2456.31,
    "div_warning": null,
    "avg_yield_10y": 3.75,
    "avg_per_10y": null,
@@ -27026,24 +24850,7 @@
      "value": 62720000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 403343000000.0
-    },
-    {
-     "year": "2024",
-     "value": 399770000000.0
-    },
-    {
-     "year": "2025",
-     "value": 407145000000.0
-    },
-    {
-     "year": "2026",
-     "value": 416563000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 40612000000.0,
    "op_cf_hist": [
@@ -27068,8 +24875,8 @@
    "div_capacity_years": 3.35,
    "high52": 5104.0,
    "low52": 3535.0,
-   "ma25": 4250.68,
-   "ma75": 4470.52,
+   "ma25": 4236.48,
+   "ma75": 4464.68,
    "div_warning": null,
    "avg_yield_10y": 3.3,
    "avg_per_10y": null,
@@ -27256,24 +25063,7 @@
      "value": 33598000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 215531000000.0
-    },
-    {
-     "year": "2023",
-     "value": 228362000000.0
-    },
-    {
-     "year": "2024",
-     "value": 245570000000.0
-    },
-    {
-     "year": "2025",
-     "value": 257668000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 17005000000.0,
    "op_cf_hist": [
@@ -27298,8 +25088,8 @@
    "div_capacity_years": -2.81,
    "high52": 2762.0,
    "low52": 2130.0,
-   "ma25": 2542.08,
-   "ma75": 2609.28,
+   "ma25": 2534.6,
+   "ma75": 2607.2,
    "div_warning": null,
    "avg_yield_10y": 3.45,
    "avg_per_10y": null,
@@ -27418,7 +25208,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 136770027520.0,
-   "per": 22.48,
+   "per": 23.0,
    "pbr": 2.37,
    "op_margin": 28.76,
    "payout": 58.36,
@@ -27461,24 +25251,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 17605227000.0
-    },
-    {
-     "year": "2023",
-     "value": 19562478000.0
-    },
-    {
-     "year": "2024",
-     "value": 19634244000.0
-    },
-    {
-     "year": "2025",
-     "value": 20835656000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6401595000.0,
    "op_cf_hist": [
@@ -27503,8 +25276,8 @@
    "div_capacity_years": 0.9,
    "high52": 2169.0,
    "low52": 982.5,
-   "ma25": 1792.12,
-   "ma75": 1838.11,
+   "ma25": 1787.0,
+   "ma75": 1841.73,
    "div_warning": "Yahoo参考値195.0円は2025年の実績43.24円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 3.99,
    "avg_per_10y": null,
@@ -27685,24 +25458,7 @@
      "value": 10000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 7086088000.0
-    },
-    {
-     "year": "2024",
-     "value": 7960929000.0
-    },
-    {
-     "year": "2025",
-     "value": 8317480000.0
-    },
-    {
-     "year": "2026",
-     "value": 8730859000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 797567000.0,
    "op_cf_hist": [
@@ -27727,8 +25483,8 @@
    "div_capacity_years": 27.05,
    "high52": 1696.0,
    "low52": 1455.0,
-   "ma25": 1583.36,
-   "ma75": 1585.93,
+   "ma25": 1585.52,
+   "ma75": 1586.72,
    "div_warning": null,
    "avg_yield_10y": 4.29,
    "avg_per_10y": null,
@@ -27907,24 +25663,7 @@
      "value": 18861000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 78397000000.0
-    },
-    {
-     "year": "2024",
-     "value": 73832000000.0
-    },
-    {
-     "year": "2025",
-     "value": 75745000000.0
-    },
-    {
-     "year": "2026",
-     "value": 75853000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2416000000.0,
    "op_cf_hist": [
@@ -27949,8 +25688,8 @@
    "div_capacity_years": 2.58,
    "high52": 2567.0,
    "low52": 1920.0,
-   "ma25": 2023.16,
-   "ma75": 2166.42,
+   "ma25": 2017.4,
+   "ma75": 2161.71,
    "div_warning": null,
    "avg_yield_10y": 3.32,
    "avg_per_10y": null,
@@ -28137,24 +25876,7 @@
      "value": 0.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 88000000000.0
-    },
-    {
-     "year": "2024",
-     "value": 88609000000.0
-    },
-    {
-     "year": "2025",
-     "value": 90276000000.0
-    },
-    {
-     "year": "2026",
-     "value": 91834000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9612000000.0,
    "op_cf_hist": [
@@ -28179,8 +25901,8 @@
    "div_capacity_years": 8.35,
    "high52": 7350.0,
    "low52": 4000.0,
-   "ma25": 6362.8,
-   "ma75": 6626.86,
+   "ma25": 6338.0,
+   "ma75": 6620.4,
    "div_warning": null,
    "avg_yield_10y": 3.26,
    "avg_per_10y": null,
@@ -28365,24 +26087,7 @@
      "value": 1985000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 48712000000.0
-    },
-    {
-     "year": "2024",
-     "value": 47898000000.0
-    },
-    {
-     "year": "2025",
-     "value": 46141000000.0
-    },
-    {
-     "year": "2026",
-     "value": 43288000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5062000000.0,
    "op_cf_hist": [
@@ -28407,8 +26112,8 @@
    "div_capacity_years": 8.74,
    "high52": 1063.0,
    "low52": 821.0,
-   "ma25": 850.24,
-   "ma75": 887.84,
+   "ma25": 848.32,
+   "ma75": 886.39,
    "div_warning": null,
    "avg_yield_10y": 4.75,
    "avg_per_10y": null,
@@ -28587,24 +26292,7 @@
      "value": 358000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 9744697000.0
-    },
-    {
-     "year": "2024",
-     "value": 11015511000.0
-    },
-    {
-     "year": "2025",
-     "value": 11119396000.0
-    },
-    {
-     "year": "2026",
-     "value": 11155508000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1110363000.0,
    "op_cf_hist": [
@@ -28629,8 +26317,8 @@
    "div_capacity_years": 9.21,
    "high52": 1920.0,
    "low52": 1520.0,
-   "ma25": 1615.56,
-   "ma75": 1589.68,
+   "ma25": 1618.0,
+   "ma75": 1591.04,
    "div_warning": null,
    "avg_yield_10y": 3.65,
    "avg_per_10y": null,
@@ -28815,24 +26503,7 @@
      "value": 2741000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 48515000000.0
-    },
-    {
-     "year": "2024",
-     "value": 53425000000.0
-    },
-    {
-     "year": "2025",
-     "value": 54411000000.0
-    },
-    {
-     "year": "2026",
-     "value": 55909000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 8145000000.0,
    "op_cf_hist": [
@@ -28857,8 +26528,8 @@
    "div_capacity_years": 7.3,
    "high52": 2020.0,
    "low52": 1544.0,
-   "ma25": 1692.32,
-   "ma75": 1810.61,
+   "ma25": 1696.32,
+   "ma75": 1809.36,
    "div_warning": null,
    "avg_yield_10y": 3.55,
    "avg_per_10y": null,
@@ -28985,7 +26656,7 @@
    "sector": "機械",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 326827769856.0,
-   "per": 22.42,
+   "per": 22.34,
    "pbr": 2.96,
    "op_margin": 17.96,
    "payout": 44.45,
@@ -29045,24 +26716,7 @@
      "value": 1541000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 84316000000.0
-    },
-    {
-     "year": "2024",
-     "value": 86638000000.0
-    },
-    {
-     "year": "2025",
-     "value": 91839000000.0
-    },
-    {
-     "year": "2026",
-     "value": 99607000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 14799000000.0,
    "op_cf_hist": [
@@ -29087,8 +26741,8 @@
    "div_capacity_years": 7.76,
    "high52": 1975.0,
    "low52": 1467.5,
-   "ma25": 1795.08,
-   "ma75": 1849.37,
+   "ma25": 1794.84,
+   "ma75": 1849.96,
    "div_warning": null,
    "avg_yield_10y": 3.35,
    "avg_per_10y": null,
@@ -29213,7 +26867,7 @@
    "sector": "機械",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 77071867904.0,
-   "per": 11.89,
+   "per": 11.87,
    "pbr": 1.17,
    "op_margin": 15.44,
    "payout": 50.42,
@@ -29273,24 +26927,7 @@
      "value": 8387000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 44805000000.0
-    },
-    {
-     "year": "2024",
-     "value": 51943000000.0
-    },
-    {
-     "year": "2025",
-     "value": 57005000000.0
-    },
-    {
-     "year": "2026",
-     "value": 59339000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 8010000000.0,
    "op_cf_hist": [
@@ -29315,8 +26952,8 @@
    "div_capacity_years": 2.59,
    "high52": 1621.0,
    "low52": 1111.0,
-   "ma25": 1153.6,
-   "ma75": 1196.59,
+   "ma25": 1152.04,
+   "ma75": 1195.72,
    "div_warning": null,
    "avg_yield_10y": 3.61,
    "avg_per_10y": null,
@@ -29403,7 +27040,7 @@
    "sector": "サービス業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 24460566528.0,
-   "per": 22.84,
+   "per": 22.81,
    "pbr": 2.99,
    "op_margin": 21.47,
    "payout": 129.96,
@@ -29463,24 +27100,7 @@
      "value": 213596000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 4293413000.0
-    },
-    {
-     "year": "2024",
-     "value": 4574698000.0
-    },
-    {
-     "year": "2025",
-     "value": 7474012000.0
-    },
-    {
-     "year": "2026",
-     "value": 7647329000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1621036000.0,
    "op_cf_hist": [
@@ -29505,8 +27125,8 @@
    "div_capacity_years": 2.66,
    "high52": 1086.0,
    "low52": 907.0,
-   "ma25": 980.68,
-   "ma75": 990.71,
+   "ma25": 981.2,
+   "ma75": 990.44,
    "div_warning": null,
    "avg_yield_10y": 2.95,
    "avg_per_10y": null,
@@ -29693,24 +27313,7 @@
      "value": 27363000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 83869000000.0
-    },
-    {
-     "year": "2024",
-     "value": 72711000000.0
-    },
-    {
-     "year": "2025",
-     "value": 67380000000.0
-    },
-    {
-     "year": "2026",
-     "value": 72967000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 7442000000.0,
    "op_cf_hist": [
@@ -29735,8 +27338,8 @@
    "div_capacity_years": -2.38,
    "high52": 4215.0,
    "low52": 2822.0,
-   "ma25": 3110.04,
-   "ma75": 3499.96,
+   "ma25": 3098.24,
+   "ma75": 3492.36,
    "div_warning": null,
    "avg_yield_10y": 4.36,
    "avg_per_10y": null,
@@ -29892,24 +27495,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 9367586000.0
-    },
-    {
-     "year": "2024",
-     "value": 10283851000.0
-    },
-    {
-     "year": "2025",
-     "value": 9905864000.0
-    },
-    {
-     "year": "2026",
-     "value": 11236606000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1100442000.0,
    "op_cf_hist": [
@@ -29934,8 +27520,8 @@
    "div_capacity_years": 20.83,
    "high52": 2787.0,
    "low52": 1930.0,
-   "ma25": 2173.84,
-   "ma75": 2092.97,
+   "ma25": 2178.92,
+   "ma75": 2093.79,
    "div_warning": null,
    "avg_yield_10y": 3.78,
    "avg_per_10y": null,
@@ -30056,7 +27642,7 @@
    "sector": "電気機器",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 160550240256.0,
-   "per": 15.85,
+   "per": 16.57,
    "pbr": 2.3,
    "op_margin": 12.09,
    "payout": 34.37,
@@ -30116,24 +27702,7 @@
      "value": 1229000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 85457000000.0
-    },
-    {
-     "year": "2024",
-     "value": 93485000000.0
-    },
-    {
-     "year": "2025",
-     "value": 100900000000.0
-    },
-    {
-     "year": "2026",
-     "value": 105855000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 10626000000.0,
    "op_cf_hist": [
@@ -30158,8 +27727,8 @@
    "div_capacity_years": 11.82,
    "high52": 2357.0,
    "low52": 1428.33,
-   "ma25": 2064.0,
-   "ma75": 1996.87,
+   "ma25": 2065.76,
+   "ma75": 1998.21,
    "div_warning": null,
    "avg_yield_10y": 2.78,
    "avg_per_10y": null,
@@ -30280,7 +27849,7 @@
    "sector": "輸送用機器",
    "sector_yahoo_reference": "Consumer Cyclical",
    "market_cap": 71188029440.0,
-   "per": 10.73,
+   "per": 10.87,
    "pbr": 0.72,
    "op_margin": 7.65,
    "payout": 44.57,
@@ -30340,24 +27909,7 @@
      "value": 142000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 90643000000.0
-    },
-    {
-     "year": "2024",
-     "value": 104601000000.0
-    },
-    {
-     "year": "2025",
-     "value": 109205000000.0
-    },
-    {
-     "year": "2026",
-     "value": 115651000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9938000000.0,
    "op_cf_hist": [
@@ -30382,8 +27934,8 @@
    "div_capacity_years": 17.78,
    "high52": 7200.0,
    "low52": 5990.0,
-   "ma25": 6575.6,
-   "ma75": 6670.63,
+   "ma25": 6534.4,
+   "ma75": 6666.16,
    "div_warning": null,
    "avg_yield_10y": 2.78,
    "avg_per_10y": null,
@@ -30566,24 +28118,7 @@
      "value": 7102000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 75447000000.0
-    },
-    {
-     "year": "2024",
-     "value": 76873000000.0
-    },
-    {
-     "year": "2025",
-     "value": 79175000000.0
-    },
-    {
-     "year": "2026",
-     "value": 83949000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2795000000.0,
    "op_cf_hist": [
@@ -30608,8 +28143,8 @@
    "div_capacity_years": 6.8,
    "high52": 1820.0,
    "low52": 1395.0,
-   "ma25": 1717.76,
-   "ma75": 1696.12,
+   "ma25": 1717.52,
+   "ma75": 1697.26,
    "div_warning": null,
    "avg_yield_10y": 3.52,
    "avg_per_10y": null,
@@ -30796,24 +28331,7 @@
      "value": 521000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 105709000000.0
-    },
-    {
-     "year": "2024",
-     "value": 105824000000.0
-    },
-    {
-     "year": "2025",
-     "value": 113939000000.0
-    },
-    {
-     "year": "2026",
-     "value": 120533000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 10989000000.0,
    "op_cf_hist": [
@@ -30838,8 +28356,8 @@
    "div_capacity_years": 18.38,
    "high52": 3755.0,
    "low52": 2780.0,
-   "ma25": 3043.88,
-   "ma75": 3025.87,
+   "ma25": 3050.28,
+   "ma75": 3028.78,
    "div_warning": null,
    "avg_yield_10y": 3.7,
    "avg_per_10y": null,
@@ -31004,24 +28522,7 @@
      "value": 18965000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 21607233000.0
-    },
-    {
-     "year": "2024",
-     "value": 21850545000.0
-    },
-    {
-     "year": "2025",
-     "value": 22553238000.0
-    },
-    {
-     "year": "2026",
-     "value": 23781456000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4734751000.0,
    "op_cf_hist": [
@@ -31046,8 +28547,8 @@
    "div_capacity_years": 15.21,
    "high52": 3095.0,
    "low52": 2600.0,
-   "ma25": 2684.84,
-   "ma75": 2752.74,
+   "ma25": 2686.72,
+   "ma75": 2751.67,
    "div_warning": null,
    "avg_yield_10y": 2.72,
    "avg_per_10y": null,
@@ -31232,24 +28733,7 @@
      "value": 83646000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 27568134000.0
-    },
-    {
-     "year": "2024",
-     "value": 29278256000.0
-    },
-    {
-     "year": "2025",
-     "value": 29678785000.0
-    },
-    {
-     "year": "2026",
-     "value": 31154957000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3763052000.0,
    "op_cf_hist": [
@@ -31274,8 +28758,8 @@
    "div_capacity_years": 10.11,
    "high52": 1598.33,
    "low52": 927.67,
-   "ma25": 1334.75,
-   "ma75": 1315.98,
+   "ma25": 1340.32,
+   "ma75": 1317.03,
    "div_warning": "Yahoo参考値180.0円は2025年の実績45.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 4.0,
    "avg_per_10y": null,
@@ -31398,7 +28882,7 @@
    "sector": "陸運業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 22421559296.0,
-   "per": 9.89,
+   "per": 10.01,
    "pbr": 0.88,
    "op_margin": 6.2,
    "payout": 31.66,
@@ -31458,24 +28942,7 @@
      "value": 8247000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 44813000000.0
-    },
-    {
-     "year": "2024",
-     "value": 46940000000.0
-    },
-    {
-     "year": "2025",
-     "value": 48631000000.0
-    },
-    {
-     "year": "2026",
-     "value": 49947000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2745000000.0,
    "op_cf_hist": [
@@ -31500,8 +28967,8 @@
    "div_capacity_years": -3.75,
    "high52": 3880.0,
    "low52": 2858.0,
-   "ma25": 2972.4,
-   "ma75": 3112.01,
+   "ma25": 2967.76,
+   "ma75": 3110.08,
    "div_warning": null,
    "avg_yield_10y": 3.11,
    "avg_per_10y": null,
@@ -31688,24 +29155,7 @@
      "value": 379554000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 696288000000.0
-    },
-    {
-     "year": "2024",
-     "value": 778370000000.0
-    },
-    {
-     "year": "2025",
-     "value": 854550000000.0
-    },
-    {
-     "year": "2026",
-     "value": 899620000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 61118000000.0,
    "op_cf_hist": [
@@ -31730,8 +29180,8 @@
    "div_capacity_years": -35.38,
    "high52": 2549.0,
    "low52": 1695.0,
-   "ma25": 2349.22,
-   "ma75": 2314.05,
+   "ma25": 2346.96,
+   "ma75": 2314.32,
    "div_warning": null,
    "avg_yield_10y": 3.66,
    "avg_per_10y": null,
@@ -31850,7 +29300,7 @@
    "sector": "空運業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 18580703232.0,
-   "per": 10.99,
+   "per": 11.16,
    "pbr": 0.8,
    "op_margin": 6.78,
    "payout": 54.57,
@@ -31910,24 +29360,7 @@
      "value": 5887718000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 33674202000.0
-    },
-    {
-     "year": "2023",
-     "value": 37304148000.0
-    },
-    {
-     "year": "2024",
-     "value": 40270804000.0
-    },
-    {
-     "year": "2025",
-     "value": 41591491000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 705458000.0,
    "op_cf_hist": [
@@ -31952,8 +29385,8 @@
    "div_capacity_years": -1.47,
    "high52": 1333.0,
    "low52": 1010.0,
-   "ma25": 1054.0,
-   "ma75": 1102.24,
+   "ma25": 1050.6,
+   "ma75": 1100.89,
    "div_warning": null,
    "avg_yield_10y": 2.97,
    "avg_per_10y": null,
@@ -32140,24 +29573,7 @@
      "value": 78494000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 223945000000.0
-    },
-    {
-     "year": "2024",
-     "value": 184657000000.0
-    },
-    {
-     "year": "2025",
-     "value": 193394000000.0
-    },
-    {
-     "year": "2026",
-     "value": 196241000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 28162000000.0,
    "op_cf_hist": [
@@ -32182,8 +29598,8 @@
    "div_capacity_years": -4.62,
    "high52": 4340.0,
    "low52": 3370.0,
-   "ma25": 3931.2,
-   "ma75": 4073.45,
+   "ma25": 3917.0,
+   "ma75": 4070.39,
    "div_warning": null,
    "avg_yield_10y": 4.19,
    "avg_per_10y": null,
@@ -32370,24 +29786,7 @@
      "value": 27752000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 78500000000.0
-    },
-    {
-     "year": "2024",
-     "value": 73413000000.0
-    },
-    {
-     "year": "2025",
-     "value": 78617000000.0
-    },
-    {
-     "year": "2026",
-     "value": 79738000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5742000000.0,
    "op_cf_hist": [
@@ -32412,8 +29811,8 @@
    "div_capacity_years": -6.84,
    "high52": 2268.0,
    "low52": 1165.0,
-   "ma25": 1904.92,
-   "ma75": 2001.71,
+   "ma25": 1899.28,
+   "ma75": 2000.79,
    "div_warning": null,
    "avg_yield_10y": 3.73,
    "avg_per_10y": null,
@@ -32598,24 +29997,7 @@
      "value": 35353000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 134063000000.0
-    },
-    {
-     "year": "2024",
-     "value": 122555000000.0
-    },
-    {
-     "year": "2025",
-     "value": 124765000000.0
-    },
-    {
-     "year": "2026",
-     "value": 125517000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9294000000.0,
    "op_cf_hist": [
@@ -32640,8 +30022,8 @@
    "div_capacity_years": -4.02,
    "high52": 1479.0,
    "low52": 1057.0,
-   "ma25": 1305.88,
-   "ma75": 1361.11,
+   "ma25": 1299.4,
+   "ma75": 1358.96,
    "div_warning": null,
    "avg_yield_10y": 2.69,
    "avg_per_10y": null,
@@ -32750,7 +30132,7 @@
    "sector": "倉庫・運輸関連業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 37247356928.0,
-   "per": 10.2,
+   "per": 10.19,
    "pbr": 0.81,
    "op_margin": 8.06,
    "payout": 40.54,
@@ -32810,24 +30192,7 @@
      "value": 4208000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 59139000000.0
-    },
-    {
-     "year": "2024",
-     "value": 61493000000.0
-    },
-    {
-     "year": "2025",
-     "value": 61129000000.0
-    },
-    {
-     "year": "2026",
-     "value": 64546000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3674000000.0,
    "op_cf_hist": [
@@ -32852,8 +30217,8 @@
    "div_capacity_years": 5.42,
    "high52": 983.0,
    "low52": 843.0,
-   "ma25": 916.12,
-   "ma75": 921.98,
+   "ma25": 915.2,
+   "ma75": 921.93,
    "div_warning": null,
    "avg_yield_10y": 3.68,
    "avg_per_10y": null,
@@ -32962,7 +30327,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 27743059968.0,
-   "per": 13.74,
+   "per": 13.53,
    "pbr": 1.47,
    "op_margin": 9.99,
    "payout": 54.44,
@@ -33005,24 +30370,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 20358000000.0
-    },
-    {
-     "year": "2024",
-     "value": 21778000000.0
-    },
-    {
-     "year": "2025",
-     "value": 23608000000.0
-    },
-    {
-     "year": "2026",
-     "value": 25767000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 3417000000.0,
    "op_cf_hist": [
@@ -33047,8 +30395,8 @@
    "div_capacity_years": 6.26,
    "high52": 1793.33,
    "low52": 1391.67,
-   "ma25": 1518.36,
-   "ma75": 1527.83,
+   "ma25": 1516.72,
+   "ma75": 1528.51,
    "div_warning": null,
    "avg_yield_10y": 3.79,
    "avg_per_10y": null,
@@ -33235,24 +30583,7 @@
      "value": 53034000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 147157000000.0
-    },
-    {
-     "year": "2024",
-     "value": 146641000000.0
-    },
-    {
-     "year": "2025",
-     "value": 154066000000.0
-    },
-    {
-     "year": "2026",
-     "value": 171280000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 10469000000.0,
    "op_cf_hist": [
@@ -33277,8 +30608,8 @@
    "div_capacity_years": -2.6,
    "high52": 1891.0,
    "low52": 1487.0,
-   "ma25": 1730.8,
-   "ma75": 1699.72,
+   "ma25": 1737.72,
+   "ma75": 1700.17,
    "div_warning": null,
    "avg_yield_10y": 3.59,
    "avg_per_10y": null,
@@ -33403,7 +30734,7 @@
    "sector": "卸売業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 194236858368.0,
-   "per": 13.91,
+   "per": 13.97,
    "pbr": 2.49,
    "op_margin": 10.73,
    "payout": 39.72,
@@ -33463,24 +30794,7 @@
      "value": 6673000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 126696000000.0
-    },
-    {
-     "year": "2024",
-     "value": 140732000000.0
-    },
-    {
-     "year": "2025",
-     "value": 155958000000.0
-    },
-    {
-     "year": "2026",
-     "value": 170013000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 9594000000.0,
    "op_cf_hist": [
@@ -33505,8 +30819,8 @@
    "div_capacity_years": 0.89,
    "high52": 4860.0,
    "low52": 3485.0,
-   "ma25": 4291.8,
-   "ma75": 4149.39,
+   "ma25": 4306.8,
+   "ma75": 4162.28,
    "div_warning": null,
    "avg_yield_10y": 4.0,
    "avg_per_10y": null,
@@ -33679,24 +30993,7 @@
      "value": 255831000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 22164393000.0
-    },
-    {
-     "year": "2024",
-     "value": 20918335000.0
-    },
-    {
-     "year": "2025",
-     "value": 20228578000.0
-    },
-    {
-     "year": "2026",
-     "value": 20089845000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 2826095000.0,
    "op_cf_hist": [
@@ -33721,8 +31018,8 @@
    "div_capacity_years": 25.16,
    "high52": 1626.0,
    "low52": 1154.0,
-   "ma25": 1232.92,
-   "ma75": 1321.75,
+   "ma25": 1229.08,
+   "ma75": 1317.88,
    "div_warning": "Yahoo参考値90.0円は2025年の実績40.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 1.96,
    "avg_per_10y": null,
@@ -33835,7 +31132,7 @@
    "sector": "電気機器",
    "sector_yahoo_reference": "Healthcare",
    "market_cap": 37446410240.0,
-   "per": 12.52,
+   "per": 12.46,
    "pbr": 1.04,
    "op_margin": 15.52,
    "payout": 39.2,
@@ -33878,24 +31175,7 @@
     }
    ],
    "debt_hist": [],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 23868087000.0
-    },
-    {
-     "year": "2024",
-     "value": 25726997000.0
-    },
-    {
-     "year": "2025",
-     "value": 27877879000.0
-    },
-    {
-     "year": "2026",
-     "value": 28501956000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 4165283000.0,
    "op_cf_hist": [
@@ -33920,8 +31200,8 @@
    "div_capacity_years": 5.73,
    "high52": 4160.0,
    "low52": 2490.0,
-   "ma25": 2903.36,
-   "ma75": 3184.01,
+   "ma25": 2895.16,
+   "ma75": 3177.5,
    "div_warning": null,
    "avg_yield_10y": 2.14,
    "avg_per_10y": null,
@@ -34094,24 +31374,7 @@
      "value": 3952829000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 44500177000.0
-    },
-    {
-     "year": "2024",
-     "value": 48296211000.0
-    },
-    {
-     "year": "2025",
-     "value": 53168544000.0
-    },
-    {
-     "year": "2026",
-     "value": 54327010000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 1387044000.0,
    "op_cf_hist": [
@@ -34136,8 +31399,8 @@
    "div_capacity_years": 3.27,
    "high52": 2529.0,
    "low52": 1895.0,
-   "ma25": 2177.08,
-   "ma75": 2140.37,
+   "ma25": 2180.52,
+   "ma75": 2141.8,
    "div_warning": "Yahoo参考値182.0円は2025年の実績40.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
    "avg_yield_10y": 2.63,
    "avg_per_10y": null,
@@ -34302,24 +31565,7 @@
      "value": 12801000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 425229000000.0
-    },
-    {
-     "year": "2024",
-     "value": 430186000000.0
-    },
-    {
-     "year": "2025",
-     "value": 460319000000.0
-    },
-    {
-     "year": "2026",
-     "value": 470392000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 49298000000.0,
    "op_cf_hist": [
@@ -34344,8 +31590,8 @@
    "div_capacity_years": 18.4,
    "high52": 4456.0,
    "low52": 3211.0,
-   "ma25": 3571.72,
-   "ma75": 3494.06,
+   "ma25": 3577.04,
+   "ma75": 3493.41,
    "div_warning": null,
    "avg_yield_10y": 1.46,
    "avg_per_10y": null,
@@ -34518,24 +31764,7 @@
      "value": 67689000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 233871000000.0
-    },
-    {
-     "year": "2024",
-     "value": 233408000000.0
-    },
-    {
-     "year": "2025",
-     "value": 232978000000.0
-    },
-    {
-     "year": "2026",
-     "value": 251911000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 17221000000.0,
    "op_cf_hist": [
@@ -34560,8 +31789,8 @@
    "div_capacity_years": 2.53,
    "high52": 5350.0,
    "low52": 4245.0,
-   "ma25": 4455.0,
-   "ma75": 4557.14,
+   "ma25": 4450.4,
+   "ma75": 4553.58,
    "div_warning": null,
    "avg_yield_10y": 3.1,
    "avg_per_10y": null,
@@ -34674,7 +31903,7 @@
    "sector": "陸運業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 139770757120.0,
-   "per": 11.77,
+   "per": 11.67,
    "pbr": 0.93,
    "op_margin": 9.96,
    "payout": 35.71,
@@ -34734,24 +31963,7 @@
      "value": 25996000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 140861000000.0
-    },
-    {
-     "year": "2024",
-     "value": 140194000000.0
-    },
-    {
-     "year": "2025",
-     "value": 144572000000.0
-    },
-    {
-     "year": "2026",
-     "value": 148603000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 17166000000.0,
    "op_cf_hist": [
@@ -34776,7 +31988,7 @@
    "div_capacity_years": -1.59,
    "high52": 4805.0,
    "low52": 3440.0,
-   "ma25": 3623.0,
+   "ma25": 3624.0,
    "ma75": 3625.28,
    "div_warning": null,
    "avg_yield_10y": 2.79,
@@ -34950,24 +32162,7 @@
      "value": 269000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 44846000000.0
-    },
-    {
-     "year": "2024",
-     "value": 53397000000.0
-    },
-    {
-     "year": "2025",
-     "value": 55607000000.0
-    },
-    {
-     "year": "2026",
-     "value": 61028000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 554000000.0,
    "op_cf_hist": [
@@ -34992,8 +32187,8 @@
    "div_capacity_years": 14.95,
    "high52": 1821.0,
    "low52": 1320.0,
-   "ma25": 1434.64,
-   "ma75": 1496.95,
+   "ma25": 1437.28,
+   "ma75": 1497.6,
    "div_warning": null,
    "avg_yield_10y": 3.18,
    "avg_per_10y": null,
@@ -35106,7 +32301,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Technology",
    "market_cap": 61499637760.0,
-   "per": 12.03,
+   "per": 12.23,
    "pbr": 1.81,
    "op_margin": 14.52,
    "payout": 35.17,
@@ -35166,24 +32361,7 @@
      "value": 5452000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 41461000000.0
-    },
-    {
-     "year": "2024",
-     "value": 43971000000.0
-    },
-    {
-     "year": "2025",
-     "value": 46160000000.0
-    },
-    {
-     "year": "2026",
-     "value": 48926000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 6541000000.0,
    "op_cf_hist": [
@@ -35208,8 +32386,8 @@
    "div_capacity_years": 4.94,
    "high52": 2358.0,
    "low52": 1655.0,
-   "ma25": 2178.88,
-   "ma75": 2123.07,
+   "ma25": 2172.28,
+   "ma75": 2124.8,
    "div_warning": null,
    "avg_yield_10y": 2.19,
    "avg_per_10y": null,
@@ -35358,24 +32536,7 @@
      "value": 208821000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2023",
-     "value": 24253875000.0
-    },
-    {
-     "year": "2024",
-     "value": 27912345000.0
-    },
-    {
-     "year": "2025",
-     "value": 30951761000.0
-    },
-    {
-     "year": "2026",
-     "value": 34391392000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 5542135000.0,
    "op_cf_hist": [
@@ -35400,8 +32561,8 @@
    "div_capacity_years": 8.31,
    "high52": 2337.0,
    "low52": 1569.0,
-   "ma25": 2019.84,
-   "ma75": 2098.54,
+   "ma25": 2021.24,
+   "ma75": 2099.89,
    "div_warning": null,
    "avg_yield_10y": 1.7,
    "avg_per_10y": null,
@@ -35515,7 +32676,7 @@
    "sector": "食料品",
    "sector_yahoo_reference": "Consumer Defensive",
    "market_cap": 2659120054272.0,
-   "per": 14.93,
+   "per": 15.0,
    "pbr": 0.86,
    "op_margin": 9.47,
    "payout": 42.69,
@@ -35575,24 +32736,7 @@
      "value": 1644177000000.0
     }
    ],
-   "revenue_hist": [
-    {
-     "year": "2022",
-     "value": 2511108000000.0
-    },
-    {
-     "year": "2023",
-     "value": 2769091000000.0
-    },
-    {
-     "year": "2024",
-     "value": 2939422000000.0
-    },
-    {
-     "year": "2025",
-     "value": 2894676000000.0
-    }
-   ],
+   "revenue_hist": [],
    "eps_hist": [],
    "op_cf": 104816000000.0,
    "op_cf_hist": [
@@ -35617,8 +32761,8 @@
    "div_capacity_years": -19.56,
    "high52": 1856.5,
    "low52": 1452.5,
-   "ma25": 1764.58,
-   "ma75": 1678.39,
+   "ma25": 1772.58,
+   "ma75": 1679.39,
    "div_warning": null,
    "avg_yield_10y": 2.56,
    "avg_per_10y": null,
