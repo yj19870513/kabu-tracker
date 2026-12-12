@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12 08:58",
+ "updated": "2026-12-12 11:12",
  "vix": 23.25,
- "vix_updated": "2026-12-12 08:58",
+ "vix_updated": "2026-12-12 11:12",
  "stocks": [
   {
    "code": "1343",
@@ -10925,7 +10925,7 @@
    "sector": "情報・通信業",
    "sector_yahoo_reference": "Communication Services",
    "market_cap": 56852471808.0,
-   "per": 10.35,
+   "per": 10.57,
    "pbr": 1.39,
    "op_margin": 27.98,
    "payout": 26.28,
@@ -15307,7 +15307,7 @@
    "sector": "建設業",
    "sector_yahoo_reference": "Industrials",
    "market_cap": 171669454848.0,
-   "per": 12.73,
+   "per": 12.66,
    "pbr": 1.94,
    "op_margin": 13.93,
    "payout": 44.17,
