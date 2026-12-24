@@ -15,6 +15,7 @@ JST = timezone(timedelta(hours=9))
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV_PATH = os.path.join(BASE, "data", "stocks_list.csv")
 OUT_PATH = os.path.join(BASE, "data", "stocks.json")
+SOURCES_PATH = os.path.join(BASE, "data", "dividend_sources.json")
 ADJUSTED_PATH = os.path.join(BASE, "data", "dividend_history_adjusted.json")
 OVERRIDES_PATH = os.path.join(BASE, "data", "dividend_audit_overrides.json")
 SECTOR_MASTER_PATH = os.path.join(BASE, "data", "sector_classification.json")
@@ -34,6 +35,35 @@ def load_adjusted_histories():
     except (OSError, json.JSONDecodeError):
         return {}
 
+
+def load_dividend_sources():
+    with open(SOURCES_PATH, encoding="utf-8") as f:
+        sources = json.load(f)
+    with open(OVERRIDES_PATH, encoding="utf-8") as f:
+        sources.update(json.load(f).get("sources", {}))
+    return sources
+
+
+def apply_verified_dividend(row, source, adjusted):
+    """画面と同じ対象期の会社予想を優先し、過去の記念配当を持ち越さない。"""
+    actual = source.get("actual_latest") or adjusted.get("actual_latest") or {}
+    forecast = source.get("forecast") or adjusted.get("forecast") or {}
+    actual_year = num(actual.get("year"))
+    forecast_year = num(forecast.get("year"))
+    if forecast_year and (not actual_year or forecast_year > actual_year):
+        value = None if forecast.get("review_note") else num(forecast.get("value"))
+        label = "会社予想"
+    elif actual_year:
+        value = num(actual.get("value"))
+        label = "直近実績"
+    else:
+        return
+    if value is None or value < 0:
+        value, label = None, "未確認"
+    price = num(row.get("price"))
+    row["dividend"] = value
+    row["dividend_source"] = label
+    row["yield_pct"] = rnd(value / price * 100) if value is not None and price else None
 
 def load_list():
     rows = []
@@ -139,7 +169,7 @@ def compute_historical_averages(ticker, div_by_year, eps_hist, equity_hist, shar
     return out
 
 
-def fetch_one(code, adjusted_histories=None, sector_master=None):
+def fetch_one(code, adjusted_histories=None, sector_master=None, sources=None):
     d = {"code": code, "error": False}
     try:
         t = yf.Ticker(f"{code}.T")
@@ -270,6 +300,7 @@ def fetch_one(code, adjusted_histories=None, sector_master=None):
         # --- 配当余力（ネットキャッシュ÷1株配当＝配当何年分の余力か） ---
         # ネットキャッシュ＝現金等－有利子負債。「確かめたい4つのこと」記事の指標⑤に対応。
         d["div_capacity_years"] = None
+        apply_verified_dividend(d, (sources or {}).get(str(code), {}), adjusted)
         if cash_hist and d.get("shares_outstanding") and d.get("dividend"):
             latest_cash = cash_hist[-1]["value"]
             latest_debt = debt_hist[-1]["value"] if debt_hist else 0
@@ -325,11 +356,12 @@ def fetch_vix():
 
 def main():
     adjusted_histories = load_adjusted_histories()
+    sources = load_dividend_sources()
     sector_master = load_sector_master()
     stocks = []
     for code, name in load_list():
         print(f"取得中: {code} {name}")
-        s = fetch_one(code, adjusted_histories, sector_master)
+        s = fetch_one(code, adjusted_histories, sector_master, sources)
         s["name"] = name  # 日本語名はCSVが正。translate_names.pyでも上書きされる
         stocks.append(s)
         time.sleep(1)  # API負荷対策
