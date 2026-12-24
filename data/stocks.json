@@ -16205,9 +16205,9 @@
     "2025": 100.0
    },
    "dividend_raw_yahoo": 70.0,
-   "dividend": 100.0,
-   "dividend_source": "IR BANK調整履歴",
-   "yield_pct": 6.18,
+   "dividend": 70.0,
+   "dividend_source": "会社予想",
+   "yield_pct": 4.33,
    "name_en": "NAGAILEBEN CO",
    "sector": "卸売業",
    "sector_yahoo_reference": "Consumer Cyclical",
@@ -16311,7 +16311,7 @@
     }
    ],
    "shares_outstanding": 28929074.0,
-   "div_capacity_years": 7.74,
+   "div_capacity_years": 11.06,
    "high52": 1940.0,
    "low52": 1589.0,
    "ma25": 1664.72,
