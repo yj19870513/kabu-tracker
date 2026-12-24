@@ -1367,7 +1367,19 @@
         "url": "http://www.kabupro.jp/edp/20110516/S00088WE.pdf",
         "period": "2007〜2011年・株式分割の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 2,
+      "value": 50
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 2,
+      "value": 50,
+      "announced_on": "2026-09-25",
+      "source_url": "https://c1.cb-asahi.co.jp/ir/library/Non-consolidated-Financial-Results-for-the-Six-Months-Ended-August-20-2026_ja.pdf#page=1"
+    }
   },
   "3433": {
     "status": "reviewed",
