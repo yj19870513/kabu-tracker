@@ -912,6 +912,8 @@ function fin8(code){ const F = window.FIN8; return (F && F.stocks) ? F.stocks[co
 /* IR BANK決算ページは証券コードではなくEDINETコードで開く。
    未確認の銘柄を推測で結び付けないため、登録済みの対応表だけを使う。 */
 const IRBANK_EDINET_CODES = {
+  "2359":"E05332",
+  "9845":"E02708",
 "5010":"E01005",
 "6988":"E01888",
 "1414":"E00329",
