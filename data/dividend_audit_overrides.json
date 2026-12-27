@@ -165,6 +165,103 @@
         }
       ]
     },
+    "1716": {
+      "status": "reviewed",
+      "checked_at": "2026-12-28",
+      "exclude_special_dividends": true,
+      "confidence": "high",
+      "history": {
+        "2009": 2.5,
+        "2010": 2.5,
+        "2011": 2.5,
+        "2012": 2.5,
+        "2013": 2.5,
+        "2014": 3,
+        "2015": 4,
+        "2016": 6,
+        "2017": 6,
+        "2018": 10,
+        "2019": 10,
+        "2020": 12.5,
+        "2021": 18,
+        "2022": 28,
+        "2023": 35,
+        "2024": 38,
+        "2025": 40,
+        "2026": 45
+      },
+      "actual_latest": {
+        "year": "2026",
+        "month": 6,
+        "value": 45
+      },
+      "forecast": {
+        "year": "2027",
+        "month": 6,
+        "value": 45,
+        "announced_on": "2026-11-13",
+        "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261113578221.pdf"
+      },
+      "confirmed_real_cuts": 0,
+      "note": "2009〜2026年6月期の普通配当は減配なし。2015年7月と2021年1月の各1株→2株の分割を反映。2014年は普通3円＋記念2円、2017年は普通6円＋記念1.5円、2018年は普通10円＋記念2.5円（分割後換算）。2008年は内訳未確認。",
+      "sources": [
+        {
+          "kind": "dividend",
+          "label": "IR BANK 配当履歴・注記",
+          "url": "https://irbank.net/E00320/dividend",
+          "period": "2011〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "2026年6月期決算短信",
+          "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260814/20260810517258.pdf",
+          "period": "2026年実績・2027年会社予想"
+        },
+        {
+          "kind": "ir",
+          "label": "会社IR 株式情報",
+          "url": "https://www.daiichi-cutter.co.jp/ir/stock/",
+          "period": "配当情報"
+        },
+        {
+          "kind": "ir",
+          "label": "2009年有価証券報告書",
+          "url": "https://f.irbank.net/pdf/E00320/ir/S00048YD.pdf#page=28",
+          "period": "2009年"
+        },
+        {
+          "kind": "ir",
+          "label": "配当予想の修正",
+          "url": "https://f.irbank.net/pdf/20140616/140120140616091501.pdf",
+          "period": "2014年の普通配当・記念配当"
+        },
+        {
+          "kind": "ir",
+          "label": "決算短信",
+          "url": "https://f.irbank.net/pdf/20140812/140120140808030295.pdf#page=1",
+          "period": "2014年の記念配当"
+        },
+        {
+          "kind": "ir",
+          "label": "決算短信",
+          "url": "https://www2.jpx.co.jp/disc/17160/140120180801490247.pdf#page=1",
+          "period": "2017・2018年の記念配当"
+        },
+        {
+          "kind": "ir",
+          "label": "有価証券報告書",
+          "url": "https://f.irbank.net/pdf/E00320/ir/S100MO5Z.pdf#page=3",
+          "period": "2021年の分割"
+        },
+        {
+          "kind": "ir",
+          "label": "有価証券報告書",
+          "url": "https://f.irbank.net/pdf/E00320/ir/S100Z3L6.pdf#page=35",
+          "period": "2026年の配当"
+        }
+      ],
+      "confirmed_through": 2026
+    },
     "1717": {
       "status": "reviewed",
       "checked_at": "2026-12-27",
@@ -1445,10 +1542,11 @@
     },
     "5464": {
       "status": "reviewed",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2009": 6,
         "2010": 5,
         "2011": 9,
         "2012": 9,
@@ -1458,7 +1556,7 @@
         "2016": 10,
         "2017": 10,
         "2018": 11,
-        "2019": 18,
+        "2019": 12,
         "2020": 18,
         "2021": 18,
         "2022": 26,
@@ -1479,14 +1577,50 @@
         "announced_on": "2026-10-30",
         "source_url": "https://tdnet-pdf.kabutan.jp/20261030/140120261029559382.pdf#page=1"
       },
-      "confirmed_real_cuts": 2,
-      "note": "分割・併合を調整。2024年3月期46円→2025年42円→2026年36円で2期連続減配。",
+      "confirmed_real_cuts": 3,
+      "note": "2009〜2026年3月期の普通配当は2010年（6円→5円）、2025年（46円→42円）、2026年（42円→36円）の3回減配。2016年10月の5株→1株の併合と2025年4月の1株→5株の分割を反映。2019年は普通12円＋記念6円。2008年は内訳未確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/5464/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "有価証券報告書",
+          "url": "https://f.irbank.net/pdf/E01315/ir/S0003GTE.pdf#page=20",
+          "period": "2009年の配当"
+        },
+        {
+          "kind": "ir",
+          "label": "有価証券報告書",
+          "url": "https://f.irbank.net/pdf/E01315/ir/S0006409.pdf#page=20",
+          "period": "2010年の配当"
+        },
+        {
+          "kind": "ir",
+          "label": "有価証券報告書",
+          "url": "https://www.mory.co.jp/content/investor/ir/fstatement/20171109-24.pdf/#page=26",
+          "period": "2017年の併合調整"
+        },
+        {
+          "kind": "ir",
+          "label": "株主総会決議",
+          "url": "https://www.mory.co.jp/content/wp-content/uploads/ir_20190626.pdf",
+          "period": "2019年の記念配当"
+        },
+        {
+          "kind": "ir",
+          "label": "有価証券報告書",
+          "url": "https://www.mory.co.jp/content/investor/ir/fstatement/20260623-1.pdf/#page=7",
+          "period": "2022〜2026年の配当・分割"
+        },
+        {
+          "kind": "ir",
+          "label": "株主総会決議",
+          "url": "https://www.mory.co.jp/content/investor/stock/meeting/20260625-1.pdf/",
+          "period": "2026年の期末配当"
         }
       ],
       "confirmed_through": 2026
