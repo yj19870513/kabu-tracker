@@ -762,7 +762,7 @@ function dividendStability(s){
   const pause=source&&source.dividend_pause;
   if(pause&&Number(pause.years)>=2) return {key:"pause", label:"無配期間あり・要注意", history:history, cuts:audit.cuts, coverage:longCoverage?"long":"partial", pause};
   const cuts=dividendCutCount(s,history);
-  if(cuts>=2) return {key:longCoverage?"red":"red-partial", label:longCoverage?"複数回減配・要注意":"複数回減配（期間不足）・要注意", history:history, cuts:cuts, coverage:longCoverage?"long":"partial"};
+  if(cuts>=2) return {key:longCoverage?"red":"red-partial", label:`減配${cuts}回${longCoverage?"":"（期間不足）"}・要注意`, history:history, cuts:cuts, coverage:longCoverage?"long":"partial"};
   if(cuts===1) return {key:longCoverage?"green":"amber", label:longCoverage?"減配1回":"減配1回（期間不足）", history:history, cuts:cuts, coverage:longCoverage?"long":"partial"};
   const reviewStatus=(source&&source.status)|| (review&&review.status);
   const sourceReviewed=source&&source.status==="reviewed";
@@ -797,7 +797,7 @@ function dividendVerificationLabel(s, st){
     return h.length ? `確認期間限定（${h[0].year.slice(0,4)}年以降）` : "確認期間不足";
   }
   if(st&&st.key==="aqua") return "通常配当・分割確認済み（2010年以降）";
-  if(st&&st.key==="blue") return "通常配当・分割・長期確認済み";
+  if(st&&st.key==="blue") return `通常配当・分割確認済み（${st.history[0].year}〜${st.history.at(-1).year}年）`;
   if(st&&(st.key==="green"||st.key==="amber"||st.key==="red"||st.key==="red-partial"||st.key==="pause")) return "減配・配当中断履歴確認済み";
   return source ? "個別確認済み" : "確認用リンク";
 }
