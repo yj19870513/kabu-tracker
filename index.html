@@ -560,7 +560,7 @@ function dividendBasis(s,includeManual=true){
   const metadata=(source&&source.actual_latest)||(adjusted&&adjusted.actual_latest);
   const forecast=(source&&source.forecast)||(adjusted&&adjusted.forecast);
   let actual=dividendNumber(metadata&&metadata.value), actualYear=actual!==null?String(metadata.year||""):"";
-  let next=dividendNumber(forecast&&forecast.value), forecastYear=next!==null?String(forecast.year||""):"";
+  let next=dividendNumber(forecast&&forecast.value), forecastYear=forecast?String(forecast.year||""):"";
   if(actual===null){
     const untypedHistory=(source&&source.history)||(adjusted&&adjusted.history);
     const history=untypedHistory||s.div_confirmed||{};
@@ -569,7 +569,7 @@ function dividendBasis(s,includeManual=true){
   }
   // 確定済み年度と同年以前の古い予想を、将来の予想として使わない。
   if(actualYear&&forecastYear&&Number(forecastYear)<=Number(actualYear)){ next=null; forecastYear=""; }
-  const review=next!==null&&forecast.review_note?String(forecast.review_note):"";
+  const review=forecastYear&&forecast?.review_note?String(forecast.review_note):"";
   return {actual,forecast:review?null:next,value:review?null:(next??actual),actualYear,forecastYear,
     forecastRecord:forecastYear?forecast:null,review,source:"登録済み配当資料",warning:actual===null&&next===null?"配当未確認":null};
 }
@@ -585,13 +585,12 @@ function forecastPeriod(d){
   return Number.isInteger(m)&&m>=1&&m<=12?`${d.forecastYear}年${m}月期`:dividendPeriod(d.forecastYear);
 }
 function forecastCitation(d){
-  if(d.review) return "再確認中 · "+reviewEscape(d.review);
   if(!d.forecastRecord) return "会社予想未確認";
   const {announced_on,source_url}=d.forecastRecord;
   const date=/^\d{4}-\d{2}-\d{2}$/.test(announced_on)?`会社発表 ${announced_on}`:"発表日未確認";
   const link=/^https:\/\//i.test(source_url)?
     `<a href="${reviewEscape(source_url)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">会社資料</a>`:"出典未確認";
-  return date+" · "+link;
+  return (d.review?reviewEscape(d.review)+" · ":"")+date+" · "+link;
 }
 function dividendBreakdownRows(s){
   const source=(window.DIV_SOURCES||{})[s.code], adjusted=(window.DIV_ADJUSTED||{})[s.code];
@@ -708,7 +707,7 @@ function divHistory(s){
   if (canonical && canonical.history) {
     const cy = Number(currentYear());
     const out=Object.keys(canonical.history).map(y=>({year:String(y),value:Number(canonical.history[y])}))
-      .filter(x=>Number(x.year)<cy && Number.isFinite(x.value))
+      .filter(x=>(Number(x.year)<cy || Number(x.year)<=Number(canonical.confirmed_through)) && Number.isFinite(x.value))
       .sort((a,b)=>a.year.localeCompare(b.year));
     // 当年度の実績・分割後参考値は年度途中の比較になり得るため、
     // 過年度の減配判定へ混ぜない。最新値はカード上部で別表示する。
@@ -2255,6 +2254,10 @@ function reviewRows(){
     const source=(window.DIV_SOURCES||{})[code], adjusted=(window.DIV_ADJUSTED||{})[code];
     const registeredForecast=source?.forecast||adjusted?.forecast;
     const ordinary=dividendNumber(registeredForecast?.ordinary);
+    const prior=dividendNumber(source?.actual_latest?.ordinary)??forecast.actual;
+    if(forecast.forecast!==null&&prior!==null&&(ordinary??forecast.forecast)<prior-0.01){
+      reasons.push("今期の会社予想は減配");
+    }
     if(!owned&&typeof y==="number"&&ordinary!==null&&dividendYield(ordinary,price)<NEW_CANDIDATE_MIN_YIELD){
       reasons.push("普通配当だけでは利回り条件未満");
     }
@@ -2784,7 +2787,20 @@ function enhanceModal(code){
     const r2=await fetch("data/financial8_verified.json?t="+t);
     window.FIN8=await r2.json();
   }catch(e){ window.FIN8=null; }
-  if(DATA) { refreshUpdatedLine(); }
+  if(DATA) {
+    for(const item of Object.values(window.DIV_SOURCES)){
+      if(item.split && DATA.updated.slice(0,10)>=item.split.from){
+        const ratio=item.split.ratio;
+        for(const y of Object.keys(item.history)) item.history[y]/=ratio;
+        for(const record of [item.actual_latest,item.forecast]){
+          for(const key of ["value","ordinary","commemorative","special"]){
+            if(record?.[key]!=null) record[key]/=ratio;
+          }
+        }
+      }
+    }
+    refreshUpdatedLine();
+  }
   if (DATA) render();
 })();
 </script>

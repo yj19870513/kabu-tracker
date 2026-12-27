@@ -121,7 +121,7 @@ def main():
                         )
                 except (TypeError, ValueError):
                     errors.append(f"{code}: stocks.jsonの{year}年配当が不正です")
-        if row and row.get("dividend") and history:
+        if row and row.get("dividend") and history and not source_item.get("forecast"):
             latest_meta = item.get("actual_latest") if isinstance(item, dict) else None
             if isinstance(latest_meta, dict) and latest_meta.get("value") is not None:
                 latest_adjusted = float(latest_meta["value"])
@@ -142,7 +142,7 @@ def main():
         pairs = sorted(
             (int(str(year)[:4]), float(value))
             for year, value in item["history"].items()
-            if int(str(year)[:4]) < 2026
+            if int(str(year)[:4]) < 2026 or int(str(year)[:4]) <= item.get("confirmed_through", 0)
         )
         computed = sum(1 for (_, before), (_, after) in zip(pairs, pairs[1:]) if after < before - 0.01)
         declared = item.get("confirmed_real_cuts")

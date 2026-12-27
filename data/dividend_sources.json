@@ -51,7 +51,7 @@
   },
   "1414": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 3.75,
@@ -84,7 +84,7 @@
       "month": 6,
       "value": 46.5,
       "announced_on": "2026-11-10",
-      "source_url": "https://www2.jpx.co.jp/disc/14140/140120261110571364.pdf#page=1"
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/1414/20261110571364.pdf"
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
@@ -106,7 +106,7 @@
   },
   "1662": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 3,
     "history": {
@@ -125,10 +125,11 @@
       "2022": 10,
       "2023": 74,
       "2024": 60,
-      "2025": 55
+      "2025": 55,
+      "2026": 65
     },
     "confidence": "high",
-    "note": "IR BANKの分割調整欄とJAPEX公式配当表を突合。2016年10円→2017年3円、2023年74円→2024年60円、2024年60円→2025年55円の実質減配3回を確認。2024年10月の1株5分割を反映。特別配当と明記された数値は別扱いとし、公式資料に特別配当の明記がない年度は実績配当として扱う。",
+    "note": "IR BANKの分割調整欄とJAPEX公式配当表を突合。2016年10円→2017年3円、2023年74円→2024年60円、2024年60円→2025年55円の実質減配3回を確認。2024年10月の1株5分割を反映。特別配当と明記された数値は別扱いとし、公式資料に特別配当の明記がない年度は実績配当として扱う。 2026年3月期は65円、2027年3月期は45円の会社予想。",
     "sources": [
       {
         "kind": "dividend",
@@ -136,11 +137,23 @@
         "url": "https://irbank.net/1662/dividend",
         "period": "2008〜2026年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 65
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 45,
+      "announced_on": "2026-11-12",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/1662/20261112575060.pdf#page=1"
+    }
   },
   "1716": {
     "status": "pending",
-    "checked_at": "2026-11-03",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2011": 2.5,
@@ -162,14 +175,18 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 6,
       "value": 45
     },
     "forecast": {
       "year": "2027",
-      "value": 45
+      "month": 6,
+      "value": 45,
+      "announced_on": "2026-11-13",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261113578221.pdf"
     },
     "confidence": "provisional",
-    "note": "IR BANKの分割調整後データと記念配当注記を確認。2014年等の会社原本および全年度の調整確認は未完了のため判定保留。2026年配当は決算短信記載、期末配当の実施確定は追加確認中。",
+    "note": "2011年以降の配当を確認。過年度の記念配当・分割調整の照合が残るため長期判定は保留。",
     "sources": [
       {
         "kind": "dividend",
@@ -365,6 +382,182 @@
       }
     ]
   },
+  "1930": {
+    "history": {
+      "2008": 5,
+      "2009": 4.58333333,
+      "2010": 4.16666667,
+      "2011": 4.16666667,
+      "2012": 5,
+      "2013": 6.66666667,
+      "2014": 8.33333333,
+      "2015": 10,
+      "2016": 11.66666667,
+      "2017": 13.33333333,
+      "2018": 15,
+      "2019": 17.5,
+      "2020": 20.83333333,
+      "2021": 25,
+      "2022": 28.33333333,
+      "2023": 36,
+      "2024": 40,
+      "2025": 44,
+      "2026": 48
+    },
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 48
+    },
+    "confirmed_real_cuts": 2,
+    "method": "company_filings_ordinary_dividends",
+    "confidence": "high",
+    "status": "reviewed",
+    "checked_at": "2026-12-27",
+    "exclude_special_dividends": true,
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 48,
+      "announced_on": "2026-10-28",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261028/140120261019552738.pdf"
+    },
+    "note": "分割調整後の普通配当は2008年から2009年、2009年から2010年に減少。2016年以降は減配なし。2026年実績と2027年予想は各48円。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "http://www.kabupro.jp/edp/20080627/S0000MGB.pdf",
+        "period": "2008年3月期"
+      },
+      {
+        "kind": "split",
+        "label": "株式分割の確認資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100OLWP.pdf",
+        "period": "2008年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S0003CES.pdf",
+        "period": "2009年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S000633B.pdf",
+        "period": "2010年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S0008SZL.pdf",
+        "period": "2011年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S000B8I5.pdf",
+        "period": "2012年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S000DVTZ.pdf",
+        "period": "2013年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S1002CGI.pdf",
+        "period": "2014年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S10059KX.pdf",
+        "period": "2015年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S10080ZB.pdf",
+        "period": "2016年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100ANI2.pdf",
+        "period": "2017年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100DGDD.pdf",
+        "period": "2018年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100G96K.pdf",
+        "period": "2019年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100J3JM.pdf",
+        "period": "2020年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100LUNQ.pdf",
+        "period": "2021年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100RA0C.pdf",
+        "period": "2023年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100TWJM.pdf",
+        "period": "2024年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100W966.pdf",
+        "period": "2025年3月期"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社配当資料",
+        "url": "https://f.irbank.net/pdf/E00207/ir/S100YI00.pdf",
+        "period": "2026年3月期"
+      },
+      {
+        "kind": "ir",
+        "label": "財務・配当を確認した会社資料",
+        "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260428/20260423509614.pdf",
+        "period": "連結決算"
+      },
+      {
+        "kind": "ir",
+        "label": "財務・配当を確認した会社資料",
+        "url": "https://www.rikudenko.co.jp/ir/report_file/0206/2027032Qtanshin.pdf",
+        "period": "連結決算"
+      },
+      {
+        "kind": "dividend",
+        "label": "最新中間決算短信",
+        "period": "2027年3月期中間",
+        "url": "https://www.rikudenko.co.jp/ir/report_file/0206/2027032Qtanshin.pdf"
+      }
+    ]
+  },
   "1944": {
     "status": "reviewed",
     "checked_at": "2026-08-17",
@@ -425,7 +618,7 @@
   },
   "1967": {
     "status": "reviewed",
-    "checked_at": "2026-11-07",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 6,
@@ -450,11 +643,15 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 60
     },
     "forecast": {
       "year": "2027",
-      "value": 91
+      "month": 3,
+      "value": 91,
+      "announced_on": "2026-11-04",
+      "source_url": "https://www2.jpx.co.jp/disc/19670/140120261027556934.pdf"
     },
     "confirmed_real_cuts": 0,
     "method": "company_filings_ordinary_dividends",
@@ -597,7 +794,7 @@
   },
   "1968": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 10,
@@ -627,7 +824,19 @@
         "period": "2008〜2026年"
       }
     ],
-    "confirmed_real_cuts": 4
+    "confirmed_real_cuts": 4,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 70
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 75,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www.taihei-dengyo.co.jp/ir/20261113_IR-01.pdf#page=1"
+    }
   },
   "1976": {
     "status": "source_history_pending",
@@ -715,7 +924,7 @@
   },
   "1982": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配1回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -730,16 +939,20 @@
     "confirmed_real_cuts": 1,
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 75
     },
     "forecast": {
       "year": "2027",
-      "value": 110
+      "month": 3,
+      "value": 110,
+      "announced_on": "2026-11-11",
+      "source_url": "https://www.hibiya-eng.co.jp/ja/ir/news/auto_20261111572633/pdfFile.pdf"
     }
   },
   "2003": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 15,
@@ -778,16 +991,20 @@
     ],
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 70
     },
     "forecast": {
       "year": "2027",
-      "value": 70
+      "month": 3,
+      "value": 70,
+      "announced_on": "2026-11-02",
+      "source_url": "https://japanir.jp/wp-content/uploads/2026/11/2003-20261102-01.pdf"
     }
   },
   "2124": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 0.42,
@@ -823,11 +1040,23 @@
         "url": "https://ir.jac-recruitment.jp/ja/investors/stock/dividend.html",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 36
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 38,
+      "announced_on": "2026-11-13",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/2124/20261113577805.pdf#page=1"
+    }
   },
   "2127": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 1.04,
@@ -864,15 +1093,33 @@
         "url": "https://www.nihon-ma.co.jp/groups/ir/pdf/ir_integrated_report2025.pdf",
         "period": "分割・記念/特別配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 29,
+      "ordinary": 23,
+      "commemorative": 0,
+      "special": 6
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 29,
+      "announced_on": "2026-10-30",
+      "source_url": "https://www2.jpx.co.jp/disc/21270/140120261029560115.pdf#page=1",
+      "ordinary": 25,
+      "commemorative": 0,
+      "special": 4
+    }
   },
   "2148": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 0,
     "confidence": "medium",
-    "note": "2015年12月1日の1株3分割と記念配当の存在は確認できるが、2013年以前を含む分割調整後の通常配当を一次資料で安全に連結できないため、枠色は変更しない。現状は未確認扱いを維持する。",
+    "note": "2014年以前は比較に必要な資料が不足。2026年3月期実績は100円、2027年3月期予想は50円。",
     "sources": [
       {
         "kind": "dividend",
@@ -886,11 +1133,39 @@
         "url": "https://corp.itmedia.co.jp/ir/library/",
         "period": "株式分割・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 100
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 50,
+      "announced_on": "2026-11-05",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261105/140120261104564802.pdf#page=1"
+    },
+    "history": {
+      "2013": 1.33,
+      "2014": 3,
+      "2015": 5.67,
+      "2016": 9,
+      "2017": 10,
+      "2018": 10,
+      "2019": 12,
+      "2020": 13,
+      "2021": 19,
+      "2022": 26,
+      "2023": 29,
+      "2024": 100,
+      "2025": 100,
+      "2026": 100
+    }
   },
   "2169": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2009": 10,
@@ -927,7 +1202,19 @@
         "url": "https://www.cds-japan.jp/ja/ir/stockinformation/",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 74
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 74,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/21690/140120261106567768.pdf"
+    }
   },
   "2185": {
     "status": "source_history_pending",
@@ -1014,11 +1301,11 @@
   },
   "2301": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "medium",
-    "note": "2010年以降では2020年10月期に42円予想から実績30円へ減少。以後は37円→43円→51円→65円→67円と回復・増配しているが、1回の減配は残る。",
+    "note": "2019年10月期37円→2020年30円に減配。2026年10月期は75円。2028年3月期は17か月の変則決算で、普通80円＋特別40円の予想。",
     "sources": [
       {
         "kind": "dividend",
@@ -1032,7 +1319,43 @@
         "url": "https://company.gakujo.ne.jp/ir/",
         "period": "配当方針・決算資料の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 10,
+      "value": 75
+    },
+    "forecast": {
+      "year": "2028",
+      "month": 3,
+      "value": 120,
+      "announced_on": "2026-12-14",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261214/140120261209594129.pdf#page=6",
+      "ordinary": 80,
+      "commemorative": 0,
+      "special": 40,
+      "note": "17か月の変則決算予定。年間利回り比較に使用しない",
+      "review_note": "17か月決算・年利回り対象外"
+    },
+    "history": {
+      "2010": 10,
+      "2011": 10,
+      "2012": 10,
+      "2013": 10,
+      "2014": 16,
+      "2015": 24,
+      "2016": 28,
+      "2017": 32,
+      "2018": 34,
+      "2019": 37,
+      "2020": 30,
+      "2021": 37,
+      "2022": 43,
+      "2023": 51,
+      "2024": 65,
+      "2025": 67,
+      "2026": 75
+    }
   },
   "2317": {
     "status": "source_history_pending",
@@ -1076,21 +1399,211 @@
       }
     ]
   },
+  "2359": {
+    "status": "blue_ok",
+    "checked_at": "2026-12-27",
+    "exclude_special_dividends": true,
+    "history": {
+      "2008": 20,
+      "2009": 20,
+      "2010": 20,
+      "2011": 20,
+      "2012": 20,
+      "2013": 20,
+      "2014": 20,
+      "2015": 20,
+      "2016": 20,
+      "2017": 20,
+      "2018": 20,
+      "2019": 20,
+      "2020": 27,
+      "2021": 30,
+      "2022": 35,
+      "2023": 40,
+      "2024": 45,
+      "2025": 55,
+      "2026": 60
+    },
+    "confirmed_real_cuts": 0,
+    "confidence": "high",
+    "note": "2008〜2026年3月期の普通配当は減配・無配なし。2013・2019・2024年の記念配当各5円を除外。2026年は60円、2027年予想は65円。",
+    "sources": [
+      {
+        "kind": "ir",
+        "label": "2008年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2008/ir_20080627.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2009年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2009/ir_20090430_3.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2010年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2010/ir_20100610_1.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2011年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2011/ir_20110628_2.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2012年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2012/ir_20120703_1.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2013年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2013/ir_20130426.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2014年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2014/ir_20140703-2.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2015年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2015/ir_20150702-1.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2016年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2016/ir_20160630.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2017年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2017/ir_20170629.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2018年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2018/ir_20180626.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2019年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/pdf/pdf_2019/ir_20190626.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2020年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/sites/default/files/2020-07/ir_20200701.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2021年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/system/files/2021-06/ir_20210628.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2022年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/system/files/2022-06/ir_20220623-3.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2023年3月期の配当確認資料",
+        "url": "https://ccreb-gateway.jp/?dowloadfile=edinet%2F23590%2FPDF%2F23590_S100R1K0_%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B3%E3%82%A2_20230622.pdf&typepdf=securities"
+      },
+      {
+        "kind": "ir",
+        "label": "2024年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/system/files/2024-06/ir_20240625-2.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2025年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/system/files/2025-06/ir_20250625-3.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2026年3月期の配当確認資料",
+        "url": "https://www.core.co.jp/system/files/2026-06/ir_20260618.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "2027年3月期 中間決算短信",
+        "url": "https://www2.jpx.co.jp/disc/23590/140120261028557576.pdf"
+      },
+      {
+        "kind": "ir",
+        "label": "財務推移（IR BANK）",
+        "url": "https://irbank.net/E05332/results"
+      }
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 60,
+      "ordinary": 60,
+      "commemorative": 0,
+      "special": 0
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 65,
+      "announced_on": "2026-10-28",
+      "source_url": "https://www2.jpx.co.jp/disc/23590/140120261028557576.pdf"
+    }
+  },
   "2379": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
-    "note": "IR BANKの分割調整後データを確認。2010年以降の通常配当ベースで実質減配なし。2008〜2009年は判定対象外。",
+    "note": "2008年、2009年、2010年2月期各800円。分割累計500倍で換算。2008年は当年の決算短信で照合。 IR BANKの分割調整後データを確認。",
     "sources": [
       {
         "kind": "dividend",
         "label": "IR BANK 配当推移",
         "url": "https://irbank.net/E05368/dividend",
         "period": "2010〜2026年"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://fs2.magicalir.net/edinet/2013/2379/PDF_20130527_104437.pdf#page=3",
+        "period": "2008・2009・2010年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 0,
+    "actual_latest": {
+      "year": "2026",
+      "month": 2,
+      "value": 95
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 2,
+      "value": 97,
+      "announced_on": "2026-10-13",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261013/140120261008548077.pdf#page=1"
+    },
+    "history": {
+      "2008": 1.6,
+      "2009": 1.6,
+      "2010": 1.6,
+      "2011": 1.6,
+      "2012": 1.6,
+      "2013": 1.6,
+      "2014": 3.6,
+      "2015": 15.6,
+      "2016": 26,
+      "2017": 36,
+      "2018": 43,
+      "2019": 50,
+      "2020": 56,
+      "2021": 56,
+      "2022": 61,
+      "2023": 72,
+      "2024": 88,
+      "2025": 95,
+      "2026": 95
+    }
   },
   "2391": {
     "status": "source_history_pending",
@@ -1133,9 +1646,158 @@
       }
     ]
   },
+  "2502": {
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 52
+    },
+    "history": {
+      "2007": 6.333333,
+      "2008": 6.666667,
+      "2009": 7,
+      "2010": 7.666667,
+      "2011": 8.333333,
+      "2012": 9.333333,
+      "2013": 14.333333,
+      "2014": 15,
+      "2015": 16.666667,
+      "2016": 18,
+      "2017": 25,
+      "2018": 33,
+      "2019": 33.333333,
+      "2020": 35.333333,
+      "2021": 36.333333,
+      "2022": 37.666667,
+      "2023": 40.333333,
+      "2024": 49,
+      "2025": 52
+    },
+    "confirmed_real_cuts": 0,
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 57,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/25020/140120261112575238.pdf"
+    },
+    "status": "reviewed",
+    "checked_at": "2026-12-27",
+    "exclude_special_dividends": true,
+    "method": "company_filings_ordinary_dividends",
+    "confidence": "high",
+    "note": "2007〜2025年12月期の普通配当を会社開示で確認。2024年10月に1株→3株に分割。2024年は中間66円÷3＋期末27円＝49円。2026年12月期は年間57円の会社予想。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "2026年12月期 第3四半期決算短信",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2026_tanshin_3q.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社の配当情報",
+        "url": "https://www.asahigroup-holdings.com/ir/stock/dividendinfo.html"
+      },
+      {
+        "kind": "dividend",
+        "label": "2007年12月期 配当確認資料",
+        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2008.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2008年12月期 配当確認資料",
+        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2009.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2009年12月期 配当確認資料",
+        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2010_05.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2010年12月期 配当確認資料",
+        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2011.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2011年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka_2012.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2012年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2012_all_jp.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2013年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka90_2013.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2014年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka91_2014all.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2015年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka92_2015all.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2016年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/securities2016_full.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2017年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2017_tanshin4.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2018年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2018_tanshin4.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2019年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2019_tanshin4.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2020年12月期 配当確認資料",
+        "url": "https://www2.jpx.co.jp/disc/25020/140120210210461301.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2021年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2021_tanshin_4q.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2022年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2022_tanshin4.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2023年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2023_tanshin_all.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2024年12月期 配当確認資料",
+        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2024_tanshin_4q.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2025年12月期 配当確認資料",
+        "url": "https://storage.googleapis.com/disclosed-file-bucket-d4575ee/20260707588934/1/general.pdf"
+      }
+    ]
+  },
   "2659": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 9.25,
@@ -1172,11 +1834,29 @@
         "url": "https://irbank.net/2659",
         "period": "株式分割・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 2,
+      "value": 125,
+      "ordinary": 100,
+      "commemorative": 25,
+      "special": 0
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 2,
+      "value": 110,
+      "announced_on": "2026-10-06",
+      "source_url": "https://www2.jpx.co.jp/disc/26590/140120261005545888.pdf",
+      "ordinary": 110,
+      "commemorative": 0,
+      "special": 0
+    }
   },
   "2815": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "IR BANKの配当推移を確認。2010年以降の通常配当ベースで実質減配なし。2008〜2009年は判定対象外。 2026年3月期実績180円。2027年3月期の会社予想は総額300円（普通180円＋記念120円）。表示の予想利回りは記念配当込み。",
@@ -1196,18 +1876,23 @@
     "confirmed_real_cuts": 0,
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 180
     },
     "forecast": {
       "year": "2027",
+      "month": 3,
       "value": 300,
+      "announced_on": "2026-11-06",
+      "source_url": "https://www.ariakejapan.com/ja/ir/news/auto_20261105566349/pdfFile.pdf",
       "ordinary": 180,
-      "commemorative": 120
+      "commemorative": 120,
+      "special": 0
     }
   },
   "3003": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2009": 10,
@@ -1244,13 +1929,27 @@
         "url": "https://www.hulic.co.jp/ir/stock/basic/",
         "period": "配当方針・株式情報の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 62
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 70,
+      "announced_on": "2026-10-28",
+      "source_url": "https://www2.jpx.co.jp/disc/30030/140120261027557085.pdf"
+    }
   },
   "3076": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 20,
+      "2009": 20,
       "2010": 16,
       "2011": 16,
       "2012": 16,
@@ -1266,11 +1965,12 @@
       "2022": 60,
       "2023": 80,
       "2024": 90,
-      "2025": 90
+      "2025": 90,
+      "2026": 125
     },
-    "confirmed_real_cuts": 0,
+    "confirmed_real_cuts": 1,
     "confidence": "high",
-    "note": "2010〜2025年の通常配当ベースで減配なし。2025年の特別配当10円は除外し、通常配当90円で表示。2008〜2009年は現在の比較対象から外しているため、水色扱い。",
+    "note": "2012年6月期有報の提出会社比較表で20円、20円、16円。2010年に20％減。 2025年の特別配当10円は除外し、通常配当90円で表示。",
     "sources": [
       {
         "kind": "dividend",
@@ -1283,14 +1983,34 @@
         "label": "あいホールディングス IR",
         "url": "https://www.aiholdings.co.jp/ir/",
         "period": "特別配当・配当方針の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.aiholdings.co.jp/wp-content/uploads/2021/10/Securities-Report_06.pdf#page=3",
+        "period": "2008・2009・2010年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 6,
+      "value": 125
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 6,
+      "value": 140,
+      "announced_on": "2026-11-16",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/3076/20261116580955.pdf"
+    }
   },
   "3231": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 6,
+      "2009": 8,
       "2010": 5,
       "2011": 5,
       "2012": 5,
@@ -1306,11 +2026,12 @@
       "2022": 19.5,
       "2023": 24,
       "2024": 28,
-      "2025": 34
+      "2025": 34,
+      "2026": 40
     },
-    "confirmed_real_cuts": 0,
+    "confirmed_real_cuts": 1,
     "confidence": "high",
-    "note": "2010〜2025年の分割調整後通常配当で減配なし。2025年4月1日の1株5分割後の2026年値は年度途中の比較が混在するため、判定履歴から除外。2008〜2009年を安全に連結できないため、水色扱い。",
+    "note": "2010年3月期有報の提出会社比較表で30円、40円、25円。2025年4月の1株5分割を反映。2010年に37.5％減。 2025年4月1日の1株5分割後の2026年値は年度途中の比較が混在するため、判定履歴から除外。",
     "sources": [
       {
         "kind": "dividend",
@@ -1323,12 +2044,30 @@
         "label": "野村不動産HD 株主還元",
         "url": "https://www.nomura-re-hd.co.jp/ir/",
         "period": "株式分割・配当推移の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/3231-20100630-6361193719.pdf#page=3",
+        "period": "2008・2009・2010年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 40
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 44,
+      "announced_on": "2026-10-29",
+      "source_url": "https://www2.jpx.co.jp/disc/32310/140120261029559343.pdf"
+    }
   },
   "3333": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 5,
@@ -1377,13 +2116,65 @@
       "year": "2027",
       "month": 2,
       "value": 50,
-      "announced_on": "2026-09-25",
-      "source_url": "https://c1.cb-asahi.co.jp/ir/library/Non-consolidated-Financial-Results-for-the-Six-Months-Ended-August-20-2026_ja.pdf#page=1"
+      "announced_on": "2026-12-25",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261225/140120261225503409.pdf"
     }
+  },
+  "3371": {
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 62
+    },
+    "history": {
+      "2020": 10,
+      "2021": 15,
+      "2022": 20,
+      "2023": 25,
+      "2024": 48,
+      "2025": 55,
+      "2026": 62
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 67,
+      "announced_on": "2026-12-07",
+      "source_url": "https://www.softcreate-holdings.co.jp/cms/html/pdf/press/sof261207-3.pdf",
+      "note": "2027年1月1日付の1株→2株の分割前の株数基準。中間31円、期末は分割後18円。"
+    },
+    "status": "source_history_pending",
+    "checked_at": "2026-12-27",
+    "exclude_special_dividends": false,
+    "method": "verified_dividend_history_adjusted",
+    "confidence": "medium",
+    "note": "2020〜2026年3月期は2023年4月の分割後の基準。2027年3月期予想は中間31円＋期末36円で67円。2027年1月の分割後は中間15.5円＋期末18円で33.5円。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "会社の配当推移",
+        "url": "https://www.softcreate-holdings.co.jp/cms/html/pdf/press/sof250402.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2026年3月期 有価証券報告書",
+        "url": "https://www.softcreate-holdings.co.jp/cms/html/pdf/press/sof260619-01.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2027年3月期 中間決算短信",
+        "url": "https://www.softcreate-holdings.co.jp/cms/html/pdf/press/sof261102-2.pdf"
+      }
+    ],
+    "split": {
+      "from": "2026-12-29",
+      "ratio": 2
+    },
+    "confirmed_real_cuts": 0
   },
   "3433": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 4,
     "confidence": "medium",
@@ -1401,11 +2192,23 @@
         "url": "https://www.tocalo.co.jp/ir/",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 85
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 99,
+      "announced_on": "2026-11-05",
+      "source_url": "https://www.tocalo.co.jp/ja/ir/news/auto_20261105565086/pdfFile.pdf#page=1"
+    }
   },
   "3635": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "medium",
@@ -1423,7 +2226,38 @@
         "url": "https://www.koeitecmo.co.jp/ir/",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 66
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 56,
+      "announced_on": "2026-10-26",
+      "source_url": "https://get.koeitecmo.co.jp/ir/docs/ir1_20261026.pdf#page=1"
+    },
+    "history": {
+      "2010": 3.47,
+      "2011": 5.34,
+      "2012": 7.21,
+      "2013": 8.81,
+      "2014": 10.68,
+      "2015": 14.69,
+      "2016": 16.67,
+      "2017": 17.95,
+      "2018": 19.87,
+      "2019": 21.15,
+      "2020": 23.46,
+      "2021": 45,
+      "2022": 54,
+      "2023": 50,
+      "2024": 54,
+      "2025": 60,
+      "2026": 66
+    }
   },
   "3649": {
     "status": "pending",
@@ -1491,7 +2325,7 @@
   },
   "3817": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 25,
@@ -1531,11 +2365,23 @@
         "url": "http://www.kabupro.jp/edp/20140627/S1002DIA.pdf",
         "period": "2010〜2014年・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 200
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 220,
+      "announced_on": "2026-11-11",
+      "source_url": "https://www.sra-hd.co.jp/Portals/0/ir/settlement/tanshin/tanshin2611.pdf"
+    }
   },
   "3834": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の調整済み履歴で減配なしを確認。2008年以降の長期比較が可能なため青枠相当。",
@@ -1547,13 +2393,27 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 0,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 25
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 26,
+      "announced_on": "2026-11-06",
+      "source_url": "https://www2.jpx.co.jp/disc/38340/140120261105566367.pdf#page=1"
+    }
   },
   "3844": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 1.22,
+      "2009": 1.44,
       "2010": 1.56,
       "2011": 1.67,
       "2012": 2.06,
@@ -1574,7 +2434,7 @@
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
-    "note": "2012年の1株300分割、2017年の1株3分割、2019年の1株2分割を反映したIR BANKの分割調整値を使用。2014年は東証一部指定記念配当2円を除いた通常配当相当で表示。2010年以降の通常配当ベースで減配なし。ただし2008〜2009年は分割調整値の安全な突合ができないため、2010年以降の確認として扱う。",
+    "note": "第28期事業報告の年度別配当金は2,200円、2,600円、2,800円。2012年・2017年・2019年の株式分割の累計1,800倍で換算。 2012年の1株300分割、2017年の1株3分割、2019年の1株2分割を反映したIR BANKの分割調整値を使用。2014年は東証一部指定記念配当2円を除いた通常配当相当で表示。",
     "sources": [
       {
         "kind": "dividend",
@@ -1587,12 +2447,30 @@
         "label": "コムチュア公式 配当の状況",
         "url": "https://www.comture.com/ir/irdata/cashdividend.html",
         "period": "配当方針・分割調整の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.comture.com/ir/irlibrary/pdf/BusinessReport28th.pdf#page=6",
+        "period": "2008・2009・2010年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 50
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 52,
+      "announced_on": "2026-11-04",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/3844/20261104564102.pdf"
+    }
   },
   "3901": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2009": 3.13,
@@ -1611,8 +2489,7 @@
       "2022": 29,
       "2023": 36,
       "2024": 48,
-      "2025": 52,
-      "2026": 58
+      "2025": 52
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
@@ -1635,8 +2512,8 @@
       "year": "2026",
       "month": 12,
       "value": 58,
-      "announced_on": "2026-11-13",
-      "source_url": "https://www2.jpx.co.jp/disc/39010/140120261111572739.pdf#page=1"
+      "announced_on": "2026-08-06",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/3901/20260804508499.pdf"
     },
     "actual_latest": {
       "year": "2025",
@@ -1646,7 +2523,7 @@
   },
   "3912": {
     "status": "reviewed",
-    "checked_at": "2026-08-21",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2015": 5,
@@ -1682,11 +2559,23 @@
         "url": "https://www.mobilefactory.jp/ir/",
         "period": "配当方針・復配資料の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 44
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 51,
+      "announced_on": "2026-10-23",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/3912/20261022554527.pdf#page=1"
+    }
   },
   "3916": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配1回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -1698,15 +2587,48 @@
         "period": "2012〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2026",
+      "month": 6,
+      "value": 37.5
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 6,
+      "value": 42,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/39160/140120261111573811.pdf#page=1",
+      "ordinary": 39.5,
+      "commemorative": 2.5,
+      "special": 0,
+      "note": "2026年1月1日1→2分割後に換算"
+    },
+    "history": {
+      "2012": 0.38,
+      "2013": 0.5,
+      "2014": 0.88,
+      "2015": 2.5,
+      "2016": 3,
+      "2017": 3.75,
+      "2018": 5.5,
+      "2019": 8,
+      "2020": 10,
+      "2021": 12,
+      "2022": 20,
+      "2023": 18,
+      "2024": 23,
+      "2025": 36,
+      "2026": 37.5
+    }
   },
   "3932": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "medium",
-    "note": "2018年以降の配当実績は短く、2019年50円→2020年30円の減少が残る。長期判定には期間不足のため、青枠にはしない。",
+    "note": "2026年10月の1株→3株の分割後に換算。2019年から2020年に減配。2027年3月期の期末は未定。",
     "sources": [
       {
         "kind": "dividend",
@@ -1720,11 +2642,36 @@
         "url": "https://aktsk.jp/ir/",
         "period": "配当方針・決算資料の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 38.333333333333336
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": null,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www2.jpx.co.jp/disc/39320/140120261109569862.pdf#page=1",
+      "note": "期末未定、2026年10月1日1→3分割後換算。実績は分割前115円",
+      "review_note": "期末未定"
+    },
+    "history": {
+      "2018": 3.333333,
+      "2019": 16.666667,
+      "2020": 10,
+      "2021": 23.333333,
+      "2022": 26.666667,
+      "2023": 26.666667,
+      "2024": 26.666667,
+      "2025": 31.666667,
+      "2026": 38.333333
+    }
   },
   "3937": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 0,
     "confidence": "medium",
@@ -1742,11 +2689,25 @@
         "url": "https://www.ubicom-hd.com/ir/",
         "period": "配当方針・決算資料の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 40
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": null,
+      "announced_on": "2026-11-12",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/3937/20261111574393.pdf#page=1",
+      "note": "期末未定",
+      "review_note": "期末未定"
+    }
   },
   "4008": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 10,
@@ -1758,21 +2719,21 @@
       "2013": 10,
       "2014": 15,
       "2015": 15,
-      "2016": 75,
-      "2017": 75,
-      "2018": 100,
-      "2019": 100,
-      "2020": 100,
-      "2021": 100,
-      "2022": 120,
-      "2023": 200,
-      "2024": 200,
-      "2025": 200,
-      "2026": 220
+      "2016": 15,
+      "2017": 15,
+      "2018": 20,
+      "2019": 20,
+      "2020": 20,
+      "2021": 20,
+      "2022": 24,
+      "2023": 40,
+      "2024": 40,
+      "2025": 40,
+      "2026": 44
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
-    "note": "2016年10月1日の5株→1株株式併合を反映。併合後基準では2016年75円、2017年75円で横ばい。2007年以降の通常配当ベースで実質減配なし。2026年4月の株式分割後予想は判定対象外。",
+    "note": "2016年の5株→1株の併合と2026年の1株→5株の分割を反映。2016年以降を5分の1に換算。2026年3月期は44円、2027年3月期予想は70円。",
     "sources": [
       {
         "kind": "dividend",
@@ -1795,11 +2756,15 @@
     ],
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 44
     },
     "forecast": {
       "year": "2027",
-      "value": 70
+      "month": 3,
+      "value": 70,
+      "announced_on": "2026-11-11",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/4008/20261110572155.pdf"
     }
   },
   "4041": {
@@ -1846,9 +2811,11 @@
   },
   "4042": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 16,
+      "2009": 12,
       "2010": 12,
       "2011": 12,
       "2012": 12,
@@ -1867,9 +2834,9 @@
       "2025": 100,
       "2026": 100
     },
-    "confirmed_real_cuts": 0,
+    "confirmed_real_cuts": 1,
     "confidence": "high",
-    "note": "IR BANKの分割調整後配当を使用。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の比較可能な数値を安全に連結できないため、水色扱い。",
+    "note": "2012年3月期有報の提出会社比較表で8円、6円、6円。2017年の2株を1株への併合を反映。2009年に25％減。 IR BANKの分割調整後配当を使用。",
     "sources": [
       {
         "kind": "dividend",
@@ -1882,12 +2849,30 @@
         "label": "東ソー IR",
         "url": "https://www.tosoh.co.jp/ir/",
         "period": "配当方針・決算資料の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/4042-20120628-C2CF4DB13F.pdf#page=2",
+        "period": "2008・2009・2010年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 100
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 100,
+      "announced_on": "2026-11-05",
+      "source_url": "https://japanir.jp/wp-content/uploads/2026/11/4042-20261105-01.pdf"
+    }
   },
   "4097": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 12,
@@ -1924,14 +2909,26 @@
         "url": "https://www.koatsugas.co.jp/ir/",
         "period": "記念配当・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 40
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 40,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/40970/140120261112577057.pdf"
+    }
   },
   "4109": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "high",
-    "note": "2010〜2025年の通常配当ベースで実質減配なし。2026年の180円は創業110周年記念配当を含むため、通常配当170円としてグラフ・判定から記念分を除外。",
+    "note": "2010年3月期有報の提出会社比較表で33円、33円、37円。 2026年の180円は創業110周年記念配当を含むため、通常配当170円としてグラフ・判定から記念分を除外。",
     "sources": [
       {
         "kind": "dividend",
@@ -1944,9 +2941,52 @@
         "label": "ステラケミファ 配当方針・記念配当資料",
         "url": "https://irbank.net/E00805/notes/DividendPolicyTextBlock?f=S100W3QL",
         "period": "通常配当・記念配当の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.stella-chemifa.co.jp/ir/securities/files/h22_result.pdf#page=47",
+        "period": "2008・2009・2010年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 0,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 180,
+      "ordinary": 170,
+      "commemorative": 10,
+      "special": 0
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 180,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www.stella-chemifa.co.jp/files/kt_20261112.pdf#page=1",
+      "note": "2026年3月期は記念10円含む"
+    },
+    "history": {
+      "2008": 33,
+      "2009": 33,
+      "2010": 37,
+      "2011": 38,
+      "2012": 38,
+      "2013": 38,
+      "2014": 38,
+      "2015": 38,
+      "2016": 40,
+      "2017": 41,
+      "2018": 41,
+      "2019": 45,
+      "2020": 45,
+      "2021": 47,
+      "2022": 60,
+      "2023": 60,
+      "2024": 154,
+      "2025": 170,
+      "2026": 170
+    }
   },
   "4205": {
     "status": "source_history_pending",
@@ -1995,7 +3035,7 @@
   },
   "4206": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 24,
@@ -2041,7 +3081,19 @@
         "url": "http://www.kabupro.jp/edp/20170626/S100AKLI.pdf",
         "period": "2013〜2017年・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 138
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 144,
+      "announced_on": "2026-11-13",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/4206/20261111574160.pdf"
+    }
   },
   "4220": {
     "status": "source_history_pending",
@@ -2087,7 +3139,7 @@
   },
   "4251": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2013": 0.58,
@@ -2120,11 +3172,23 @@
         "url": "https://www.keiwa.co.jp/ir/",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 40
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 50,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/42510/140120261113578545.pdf#page=1"
+    }
   },
   "4290": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 0.625,
@@ -2170,11 +3234,29 @@
         "url": "http://www.kabupro.jp/edp/20160627/S1007UQW.pdf",
         "period": "株式分割の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 26,
+      "ordinary": 26,
+      "commemorative": 0,
+      "special": 0
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 28,
+      "announced_on": "2026-10-29",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261029/20261026555893.pdf",
+      "ordinary": 28,
+      "commemorative": 0,
+      "special": 0
+    }
   },
   "4345": {
     "status": "reviewed",
-    "checked_at": "2026-08-21",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2017": 6,
@@ -2209,11 +3291,23 @@
         "url": "https://finance.yahoo.co.jp/quote/4345.T/dividend",
         "period": "2017〜2026年の調整後値を照合"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 29
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 30,
+      "announced_on": "2026-10-29",
+      "source_url": "https://japanir.jp/wp-content/uploads/2026/10/4345-20261029-01.pdf#page=1"
+    }
   },
   "4362": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配1回として登録。根拠の詳細はカードの「根拠」から確認できる。 2026年3月期実績98円、2027年3月期は年間104円の会社予想。",
@@ -2233,11 +3327,15 @@
     "confirmed_real_cuts": 1,
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 98
     },
     "forecast": {
       "year": "2027",
-      "value": 104
+      "month": 3,
+      "value": 104,
+      "announced_on": "2026-04-28",
+      "source_url": "https://www2.jpx.co.jp/disc/43620/140120260428513502.pdf"
     }
   },
   "4401": {
@@ -2284,7 +3382,7 @@
   },
   "4481": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2014": 5.83,
@@ -2316,13 +3414,30 @@
         "url": "https://www.base-corp.co.jp/ir/",
         "period": "株式分割・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 117
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 186,
+      "announced_on": "2026-11-13",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/4481/20261113578122.pdf#page=1",
+      "ordinary": 126,
+      "commemorative": 60,
+      "special": 0
+    }
   },
   "4516": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 16,
+      "2009": 18,
       "2010": 19,
       "2011": 19,
       "2012": 19,
@@ -2338,11 +3453,12 @@
       "2022": 110,
       "2023": 114,
       "2024": 124,
-      "2025": 124
+      "2025": 124,
+      "2026": 124
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
-    "note": "IR BANKの2010〜2025年実績を確認。株式分割の記載はなく、確認期間中の通常配当は前年比同額または増配で、減配なし。2008〜2009年の確認値がないため、2010年以降確認として扱う。",
+    "note": "2009年3月期有報の提出会社比較表で2008年16円、2009年18円。2010年は既存の19円。",
     "sources": [
       {
         "kind": "dividend",
@@ -2355,15 +3471,33 @@
         "label": "日本新薬 IR",
         "url": "https://www.nippon-shinyaku.co.jp/ir/",
         "period": "配当方針・決算資料の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/4516-20090630-BFC8C3C8F0.pdf#page=3",
+        "period": "2008・2009・2010年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 124
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 124,
+      "announced_on": "2026-11-13",
+      "source_url": "https://pdf.irpocket.com/C4516/xoA3/Laiu/mSu5/WC4e.pdf#page=1"
+    }
   },
   "4528": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "high",
-    "note": "2016年の1株5分割を反映。2018年の5円記念配当を通常配当から除外し、2010年以降の通常配当ベースで実質減配なし。",
+    "note": "2011年3月期有報の提出会社比較表で202円、180円、180円。2008年の特別配当22円を除き2016年の1株5分割を反映。 2016年の1株5分割を反映。",
     "sources": [
       {
         "kind": "dividend",
@@ -2376,13 +3510,52 @@
         "label": "小野薬品 株主還元・株式分割",
         "url": "https://prd.ono-pharma.com/ja/ir/stock/shareholder_return",
         "period": "分割・記念配当・配当方針の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/4528-20110630-C52BF764DB.pdf#page=3",
+        "period": "2008・2009・2010年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 0,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 80
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 80,
+      "announced_on": "2026-10-29",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/4528/20261028557958.pdf#page=1"
+    },
+    "history": {
+      "2008": 36,
+      "2009": 36,
+      "2010": 36,
+      "2011": 36,
+      "2012": 36,
+      "2013": 36,
+      "2014": 36,
+      "2015": 36,
+      "2016": 36,
+      "2017": 40,
+      "2018": 45,
+      "2019": 45,
+      "2020": 45,
+      "2021": 50,
+      "2022": 56,
+      "2023": 70,
+      "2024": 80,
+      "2025": 80,
+      "2026": 80
+    }
   },
   "4540": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 17,
@@ -2422,11 +3595,23 @@
         "url": "http://www.kabupro.jp/edp/20260623/S100YFC1.pdf",
         "period": "2022〜2026年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 147
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 158,
+      "announced_on": "2026-11-09",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261109/20261109568549.pdf"
+    }
   },
   "4595": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2015": 4.62,
@@ -2457,7 +3642,19 @@
         "url": "https://www.mizuho-m.co.jp/ir/",
         "period": "株式分割・特別配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 100
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 100,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/45950/140120261111574465.pdf#page=1"
+    }
   },
   "4633": {
     "status": "source_history_pending",
@@ -2502,30 +3699,30 @@
   },
   "4641": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
-      "2009": 20,
-      "2010": 28,
-      "2011": 31,
-      "2012": 28,
-      "2013": 45,
-      "2014": 60,
-      "2015": 71,
-      "2016": 98,
-      "2017": 116,
-      "2018": 80,
-      "2019": 73,
-      "2020": 75,
-      "2021": 76,
-      "2022": 85,
-      "2023": 103,
-      "2024": 93,
-      "2025": 108
+      "2009": 6.666667,
+      "2010": 9.333333,
+      "2011": 10.333333,
+      "2012": 9.333333,
+      "2013": 15,
+      "2014": 20,
+      "2015": 23.666667,
+      "2016": 32.666667,
+      "2017": 38.666667,
+      "2018": 26.666667,
+      "2019": 24.333333,
+      "2020": 25,
+      "2021": 25.333333,
+      "2022": 28.333333,
+      "2023": 34.333333,
+      "2024": 31,
+      "2025": 36
     },
     "confirmed_real_cuts": 4,
     "confidence": "high",
-    "note": "IR BANKの分割調整欄から2009〜2025年の実績を転記。2011年31円→2012年28円、2017年116円→2018年80円、2018年80円→2019年73円、2023年103円→2024年93円の実質減配4回を確認。2008年は創業40周年記念配当を含むため別途確認対象。2026年の株式分割後予想は過年度判定から除外。",
+    "note": "2026年7月1日の1株→3株の分割後に換算。2025年12月期実績と2026年12月期予想は各36円。2008年は創業40周年記念配当の確認が必要。",
     "sources": [
       {
         "kind": "dividend",
@@ -2542,16 +3739,20 @@
     ],
     "actual_latest": {
       "year": "2025",
+      "month": 12,
       "value": 36
     },
     "forecast": {
       "year": "2026",
-      "value": 36
+      "month": 12,
+      "value": 36,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www.alpsgiken.co.jp/ir/library/pdf/results/ir20261112_02.pdf"
     }
   },
   "4674": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "high",
@@ -2569,11 +3770,26 @@
         "url": "https://www.cresco.co.jp/ja/ir/stockholder/dividend.html",
         "period": "記念配当・株式分割の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 64
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 80,
+      "announced_on": "2026-11-05",
+      "source_url": "https://kabuyoho-sls-disclose.ifis.co.jp/5af/140120261104564356.pdf",
+      "ordinary": 70,
+      "commemorative": 10,
+      "special": 0
+    }
   },
   "4687": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "TDCソフト公式資料で2023年の45円（分割調整後22.5円）は15円の記念配当を含むことを確認。通常配当ベースでは2010〜2025年に実質減配なしとして、2023年を15円へ補正したグラフを使用。2008〜2009年は判定対象外。",
@@ -2609,11 +3825,23 @@
       "2023": 15,
       "2024": 24,
       "2025": 27
+    },
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 33
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 34,
+      "announced_on": "2026-11-09",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/4687/20261109568435.pdf#page=1"
     }
   },
   "4719": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 16.67,
@@ -2659,23 +3887,74 @@
         "url": "http://www.kabupro.jp/edp/20110630/S0008SIO.pdf",
         "period": "2007〜2011年・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 135
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 140,
+      "announced_on": "2026-11-06",
+      "source_url": "https://japanir.jp/wp-content/uploads/2026/11/4719-20261106-01.pdf"
+    }
   },
   "4743": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
-    "note": "既存の調整済み履歴で減配なしを確認。2008年以降の長期比較が可能なため青枠相当。",
+    "note": "2011年3月期有報の提出会社比較表で9.5円、10円、10円。",
     "sources": [
       {
         "kind": "dividend",
         "label": "IR BANK 配当推移（確認用）",
         "url": "https://irbank.net/4743/dividend",
         "period": "2010〜2026年"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://f.irbank.net/pdf/E02909/ir/S0008HFU.pdf#page=3",
+        "period": "2008・2009・2010年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 0,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 80
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 80,
+      "announced_on": "2026-11-12",
+      "source_url": "https://pdf.irpocket.com/C4743/xoA3/Laiu/Vm91/wuC3.pdf#page=1"
+    },
+    "history": {
+      "2008": 9.5,
+      "2009": 10,
+      "2010": 10,
+      "2011": 10,
+      "2012": 15,
+      "2013": 15,
+      "2014": 15,
+      "2015": 15,
+      "2016": 17,
+      "2017": 17,
+      "2018": 19,
+      "2019": 20,
+      "2020": 23,
+      "2021": 23,
+      "2022": 30,
+      "2023": 30,
+      "2024": 40,
+      "2025": 50,
+      "2026": 80
+    }
   },
   "4746": {
     "status": "source_history_pending",
@@ -2763,19 +4042,57 @@
   },
   "4820": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
-    "note": "IR BANKの分割調整後データを確認。2010年以降の通常配当ベースで実質減配なし。2008〜2009年は判定対象外。",
+    "note": "2011年3月期有報の提出会社比較表で23円、13円、13円。分割累計8倍で換算。2009年43.48％減。2010年1.63円は丸め値。 IR BANKの分割調整後データを確認。",
     "sources": [
       {
         "kind": "dividend",
         "label": "IR BANK 配当推移",
         "url": "https://irbank.net/48200/dividend",
         "period": "2010〜2025年"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://emsystems.co.jp/ir/financial/ysh28.pdf#page=5",
+        "period": "2008・2009・2010年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 39
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 23,
+      "announced_on": "2026-11-13",
+      "source_url": "https://emsystems.co.jp/ir/irnews/2026/261113_01.pdf#page=1"
+    },
+    "history": {
+      "2008": 2.875,
+      "2009": 1.625,
+      "2010": 1.625,
+      "2011": 2.25,
+      "2012": 2.63,
+      "2013": 3.75,
+      "2014": 4.63,
+      "2015": 5.63,
+      "2016": 5.88,
+      "2017": 7.75,
+      "2018": 9.25,
+      "2019": 9.5,
+      "2020": 10,
+      "2021": 11,
+      "2022": 12,
+      "2023": 14,
+      "2024": 35,
+      "2025": 39
+    }
   },
   "4828": {
     "status": "pending",
@@ -2794,7 +4111,7 @@
   },
   "4832": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "high",
@@ -2812,11 +4129,23 @@
         "url": "https://www.jfe-systems.com/ir/stock/haitou.html",
         "period": "記念配当・株式分割の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 68
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 70,
+      "announced_on": "2026-10-28",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/4832/20261026556380.pdf"
+    }
   },
   "4928": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2011": 36,
@@ -2851,13 +4180,27 @@
         "url": "https://www.noevirholdings.co.jp/ir/stock/DividendInformation/index.htm",
         "period": "配当方針・配当推移の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 9,
+      "value": 232
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 9,
+      "value": 232,
+      "announced_on": "2026-11-10",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/4928/20261109569844.pdf#page=1"
+    }
   },
   "4975": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 7.5,
+      "2009": 7.125,
       "2010": 6.75,
       "2011": 7.13,
       "2012": 7.5,
@@ -2873,31 +4216,42 @@
       "2022": 57,
       "2023": 66,
       "2024": 70,
-      "2025": 76
+      "2025": 76,
+      "2026": 95
     },
-    "confirmed_real_cuts": 0,
+    "confirmed_real_cuts": 2,
     "confidence": "medium",
-    "note": "IR BANKの分割調整欄から2010〜2025年の実績を転記。確認範囲内は6.75円→76円で減配なし。2009年以前はこの正本の判定対象外。",
+    "note": "2008年3月期60円、2009年57円、2010年54円。分割累計8倍。2009年5％減、2010年5.26％減。",
     "sources": [
       {
         "kind": "dividend",
         "label": "IR BANK 配当推移",
         "url": "https://irbank.net/4975/dividend",
         "period": "2010〜2026年"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.jcu-i.com/wp-content/uploads/2017/03/irks_20091106.pdf#page=11",
+        "period": "2008・2009・2010年"
       }
     ],
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 95
     },
     "forecast": {
       "year": "2027",
-      "value": 180
+      "month": 3,
+      "value": 180,
+      "announced_on": "2026-05-12",
+      "source_url": "https://www2.jpx.co.jp/disc/49750/140120260512525249.pdf"
     }
   },
   "5010": {
     "status": "reviewed",
-    "checked_at": "2026-08-30",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2009": 5,
@@ -2916,16 +4270,21 @@
       "2022": 2.5,
       "2023": 0,
       "2024": 0,
-      "2025": 0,
-      "2026": 0
+      "2025": 0
     },
     "actual_latest": {
       "year": "2025",
+      "month": 12,
       "value": 0
     },
     "forecast": {
       "year": "2026",
-      "value": 0
+      "month": 12,
+      "value": null,
+      "announced_on": "2026-11-16",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/5010/20261028558479.pdf",
+      "note": "期末配当は未定",
+      "review_note": "期末未定"
     },
     "confirmed_real_cuts": 3,
     "confidence": "high",
@@ -2934,7 +4293,7 @@
       "to": "2026",
       "years": 4
     },
-    "note": "IR BANKの配当履歴と日本精蝋公式の決算資料を確認。2012年に15円→10円の減配、2020年に10円→無配、2021〜2022年は2.5円へ回復したが、2023年以降は無配。2025年12月期決算短信では配当0円、2026年12月期も無配予想。利益・営業CF・自己資本比率も不安定なため、配当安定銘柄の悪い例として扱う。",
+    "note": "2012年に15円→10円、2020年に無配。2021〜2022年は2.5円、2023〜2025年は無配。2026年12月期は期末未定。",
     "sources": [
       {
         "kind": "dividend",
@@ -3000,7 +4359,7 @@
   },
   "5108": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2009": 8,
@@ -3037,11 +4396,23 @@
         "url": "https://www.bridgestone.co.jp/ir/stock-rating/dividend/",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 115
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 125,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www.bridgestone.co.jp/ir/library/result/pdf/r8_3.pdf"
+    }
   },
   "5121": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配2回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -3053,7 +4424,19 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 2
+    "confirmed_real_cuts": 2,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 76
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 140,
+      "announced_on": "2026-11-10",
+      "source_url": "https://www2.jpx.co.jp/disc/51210/140120261110571513.pdf#page=1"
+    }
   },
   "5186": {
     "status": "source_history_pending",
@@ -3099,7 +4482,7 @@
   },
   "5195": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 12,
@@ -3117,7 +4500,8 @@
       "2022": 40,
       "2023": 52,
       "2024": 72,
-      "2025": 76
+      "2025": 76,
+      "2026": 100
     },
     "confidence": "high",
     "note": "IR BANKの分割調整欄から2010〜2025年の実績を転記。2020年32円→2021年26円の実質減配1回を確認。2009年以前はこの正本の判定対象外。",
@@ -3129,14 +4513,30 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 120,
+      "ordinary": 100,
+      "commemorative": 20,
+      "special": 0
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 102,
+      "announced_on": "2026-11-13",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261112577309.pdf#page=1",
+      "note": "2026年3月期は記念20円含む"
+    }
   },
   "5214": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
-    "note": "2017年の株式併合（1株5株）と決算期変更を踏まえて確認。2010〜2025年の比較可能な通常配当ベースで実質減配なし。",
+    "note": "2008年3月期9円、2009年10円、2010年11円。2017年の5株を1株への併合を反映。 2017年の株式併合（1株5株）と決算期変更を踏まえて確認。",
     "sources": [
       {
         "kind": "dividend",
@@ -3149,13 +4549,51 @@
         "label": "日本電気硝子 株式情報",
         "url": "https://www.neg.co.jp/ir/stock/",
         "period": "株式併合・決算期変更の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://pdf.irpocket.com/C5214/cXlT/EuZO/bdNR.pdf#page=1",
+        "period": "2008・2009・2010年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 0,
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 150
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 160,
+      "announced_on": "2026-10-30",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/5214/20261029558718.pdf#page=1"
+    },
+    "history": {
+      "2008": 45,
+      "2009": 50,
+      "2010": 55,
+      "2011": 65,
+      "2012": 75,
+      "2013": 80,
+      "2014": 80,
+      "2015": 80,
+      "2016": 80,
+      "2017": 90,
+      "2018": 100,
+      "2019": 100,
+      "2020": 100,
+      "2021": 110,
+      "2022": 120,
+      "2023": 120,
+      "2024": 130,
+      "2025": 150
+    }
   },
   "5388": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 10,
@@ -3201,7 +4639,19 @@
         "url": "http://www.kabupro.jp/edp/20260626/S100YLG9.pdf",
         "period": "2022〜2026年・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 40
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 40,
+      "announced_on": "2026-10-30",
+      "source_url": "https://www.kunimine.co.jp/dcms_media/other/2026_sihanki2_tansin.pdf"
+    }
   },
   "5464": {
     "status": "source_history_pending",
@@ -3247,7 +4697,7 @@
   },
   "5947": {
     "status": "reviewed",
-    "checked_at": "2026-11-07",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 12,
@@ -3272,11 +4722,15 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 100
     },
     "forecast": {
       "year": "2027",
-      "value": 106
+      "month": 3,
+      "value": 106,
+      "announced_on": "2026-11-05",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261105/140120261102563229.pdf#page=1"
     },
     "confirmed_real_cuts": 0,
     "method": "company_filings_ordinary_dividends",
@@ -3431,7 +4885,7 @@
   },
   "5982": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2007": 14,
@@ -3471,15 +4925,27 @@
         "url": "http://web.archive.org/web/20110613113627if_/http://www.maruzen-kitchen.co.jp/toushika/PDF/maruzen201102-yuuhou.pdf",
         "period": "2007〜2011年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 2,
+      "value": 125
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 2,
+      "value": 125,
+      "announced_on": "2026-10-09",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261009/20260930542986.pdf"
+    }
   },
   "6036": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "medium",
-    "note": "上場後の比較可能な期間で実質減配1回。上場前後の特殊な株式構造による古い数値は長期判定に使わず、期間不足の黄枠相当とした。",
+    "note": "2026年11月の1株→2株の分割後に換算。上場後の比較可能な期間で実質減配1回。",
     "sources": [
       {
         "kind": "dividend",
@@ -3487,11 +4953,38 @@
         "url": "https://irbank.net/6036/dividend",
         "period": "2015〜2026年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 6,
+      "value": 50
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 6,
+      "value": 50,
+      "announced_on": "2026-11-16",
+      "source_url": "https://www2.jpx.co.jp/disc/60360/140120261116581145.pdf#page=1",
+      "note": "2026年11月1日1→2分割後に換算"
+    },
+    "history": {
+      "2015": 0.5,
+      "2016": 1.5,
+      "2017": 2.375,
+      "2018": 2.25,
+      "2019": 3,
+      "2020": 3.75,
+      "2021": 10,
+      "2022": 15.5,
+      "2023": 21.5,
+      "2024": 25,
+      "2025": 30,
+      "2026": 50
+    }
   },
   "6073": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 0,
     "confidence": "medium",
@@ -3509,11 +5002,42 @@
         "url": "https://www.asante.co.jp/ir/",
         "period": "上場時期・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 62
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 62,
+      "announced_on": "2026-11-05",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261105/20261003545598.pdf"
+    },
+    "history": {
+      "2010": 10,
+      "2011": 12,
+      "2012": 15,
+      "2013": 20,
+      "2014": 25,
+      "2015": 32,
+      "2016": 40,
+      "2017": 46,
+      "2018": 50,
+      "2019": 54,
+      "2020": 60,
+      "2021": 60,
+      "2022": 62,
+      "2023": 62,
+      "2024": 62,
+      "2025": 62,
+      "2026": 62
+    }
   },
   "6088": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2015": 6,
@@ -3544,11 +5068,23 @@
         "url": "https://www.sigmaxyz.com/ja/ir/shareholder/capitalefficiency.html",
         "period": "株式分割・配当推移の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 26
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 26,
+      "announced_on": "2026-11-06",
+      "source_url": "https://www.sigmaxyz.com/ja/ir/news/auto_20261106566838/pdfFile.pdf#page=1"
+    }
   },
   "6184": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配1回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -3560,11 +5096,23 @@
         "period": "2018〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2026",
+      "month": 1,
+      "value": 20
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 1,
+      "value": 20,
+      "announced_on": "2026-12-10",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6184/20261210594356.pdf#page=1"
+    }
   },
   "6196": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2016": 1.94,
@@ -3594,11 +5142,23 @@
         "url": "https://www.strike.co.jp/ir/",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 9,
+      "value": 65
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 9,
+      "value": 80,
+      "announced_on": "2026-10-30",
+      "source_url": "https://japanir.jp/wp-content/uploads/2026/10/6196-20261030-01.pdf#page=2"
+    }
   },
   "6200": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2016": 1.1,
@@ -3610,7 +5170,8 @@
       "2022": 10.75,
       "2023": 13,
       "2024": 20,
-      "2025": 25
+      "2025": 25,
+      "2026": 29.5
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
@@ -3633,20 +5194,21 @@
       "year": "2027",
       "month": 9,
       "value": 36,
-      "announced_on": "2026-11-02",
-      "source_url": "https://www.insource.co.jp/resource/pdf/ir/26110204.pdf#page=1"
+      "announced_on": "2026-12-14",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261214/140120261214596390.pdf"
     },
     "actual_latest": {
       "year": "2026",
       "month": 9,
       "value": 35,
       "ordinary": 29.5,
-      "commemorative": 5.5
+      "commemorative": 5.5,
+      "special": 0
     }
   },
   "6240": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配2回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -3658,11 +5220,23 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 2
+    "confirmed_real_cuts": 2,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 18
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 20,
+      "announced_on": "2026-11-04",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6240/20261102562827.pdf#page=1"
+    }
   },
   "6272": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 5,
@@ -3692,7 +5266,19 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 5
+    "confirmed_real_cuts": 5,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 58
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 60,
+      "announced_on": "2026-11-11",
+      "source_url": "https://www.rheon.com/wp/wp-content/uploads/2026/11/61a3b8b238ab4e2a384197e25cc4f814.pdf#page=1"
+    }
   },
   "6322": {
     "status": "source_history_pending",
@@ -3738,7 +5324,7 @@
   },
   "6333": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配1回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -3750,11 +5336,42 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 133
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 132,
+      "announced_on": "2026-11-09",
+      "source_url": "https://www2.jpx.co.jp/disc/63330/140120261107568339.pdf#page=1"
+    },
+    "history": {
+      "2010": 10,
+      "2011": 10,
+      "2012": 11,
+      "2013": 12,
+      "2014": 12,
+      "2015": 13,
+      "2016": 14,
+      "2017": 15,
+      "2018": 20,
+      "2019": 24,
+      "2020": 36,
+      "2021": 36,
+      "2022": 50,
+      "2023": 116,
+      "2024": 92,
+      "2025": 110,
+      "2026": 133
+    }
   },
   "6345": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "high",
@@ -3772,7 +5389,40 @@
         "url": "https://www.aichi-corp.co.jp/ir/",
         "period": "決算・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 60
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 65,
+      "announced_on": "2026-10-29",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6345/20261028557963.pdf"
+    },
+    "history": {
+      "2008": 20,
+      "2009": 20,
+      "2010": 10,
+      "2011": 10,
+      "2012": 10,
+      "2013": 10,
+      "2014": 10,
+      "2015": 10,
+      "2016": 15,
+      "2017": 18,
+      "2018": 22,
+      "2019": 22,
+      "2020": 24,
+      "2021": 32,
+      "2022": 34,
+      "2023": 36,
+      "2024": 40,
+      "2025": 55,
+      "2026": 60
+    }
   },
   "6381": {
     "status": "source_history_pending",
@@ -3818,7 +5468,7 @@
   },
   "6417": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 30,
@@ -3836,19 +5486,24 @@
       "2022": 20,
       "2023": 30,
       "2024": 80,
-      "2025": 100
+      "2025": 100,
+      "2026": 90
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 90
     },
     "forecast": {
       "year": "2027",
-      "value": 100
+      "month": 3,
+      "value": 100,
+      "announced_on": "2026-11-05",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6417/20261102562828.pdf#page=1"
     },
-    "confirmed_real_cuts": 1,
+    "confirmed_real_cuts": 2,
     "confidence": "high",
-    "note": "IR BANKの分割調整欄で2010〜2025年を再確認。2022年の30円→20円の実質減配1回。2024年の1株5分割を反映し、2024年80円・2025年100円。2026年90円は当年度値のため過年度判定から除外。",
+    "note": "2024年の1株→5株の分割を反映。2022年と2026年に減配。2025年100円→2026年90円。2027年3月期予想は100円。",
     "sources": [
       {
         "kind": "dividend",
@@ -3856,11 +5511,12 @@
         "url": "https://irbank.net/6417/dividend",
         "period": "2010〜2027年"
       }
-    ]
+    ],
+    "confirmed_through": 2026
   },
   "6432": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 3,
     "confidence": "high",
@@ -3878,11 +5534,44 @@
         "url": "https://www.takeuchi-mfg.co.jp/ir/",
         "period": "決算・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 2,
+      "value": 210
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 2,
+      "value": 245,
+      "announced_on": "2026-10-13",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6432/20261013549309.pdf"
+    },
+    "history": {
+      "2008": 35,
+      "2009": 7,
+      "2010": 0,
+      "2011": 0,
+      "2012": 5,
+      "2013": 8,
+      "2014": 16,
+      "2015": 27,
+      "2016": 22,
+      "2017": 26,
+      "2018": 36,
+      "2019": 45,
+      "2020": 50,
+      "2021": 53,
+      "2022": 68,
+      "2023": 98,
+      "2024": 158,
+      "2025": 200,
+      "2026": 210
+    }
   },
   "6436": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配1回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -3894,7 +5583,19 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 180
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 180,
+      "announced_on": "2026-10-29",
+      "source_url": "https://www2.jpx.co.jp/disc/64360/140120261014550738.pdf#page=1"
+    }
   },
   "6454": {
     "status": "source_history_pending",
@@ -4087,7 +5788,7 @@
   },
   "6677": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配4回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -4099,7 +5800,38 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 4
+    "confirmed_real_cuts": 4,
+    "actual_latest": {
+      "year": "2026",
+      "month": 9,
+      "value": 152
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 9,
+      "value": 121,
+      "announced_on": "2026-11-09",
+      "source_url": "https://japanir.jp/wp-content/uploads/2026/11/6677-20261109-01.pdf#page=1"
+    },
+    "history": {
+      "2010": 10,
+      "2011": 13,
+      "2012": 0,
+      "2013": 10,
+      "2014": 15,
+      "2015": 18,
+      "2016": 18,
+      "2017": 15,
+      "2018": 17,
+      "2019": 35,
+      "2020": 10,
+      "2021": 20,
+      "2022": 64,
+      "2023": 162,
+      "2024": 109,
+      "2025": 130,
+      "2026": 152
+    }
   },
   "6678": {
     "status": "source_history_pending",
@@ -4187,7 +5919,7 @@
   },
   "6785": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 11,
@@ -4217,11 +5949,23 @@
         "url": "https://irbank.net/6785/dividend",
         "period": "2010〜2027年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 6,
+      "value": 105
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 6,
+      "value": 112,
+      "announced_on": "2026-11-10",
+      "source_url": "https://www2.jpx.co.jp/disc/67850/140120261109568755.pdf"
+    }
   },
   "6823": {
     "status": "reviewed",
-    "checked_at": "2026-11-07",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 15,
@@ -4246,11 +5990,15 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 85
     },
     "forecast": {
       "year": "2027",
-      "value": 90
+      "month": 3,
+      "value": 90,
+      "announced_on": "2026-10-29",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6823/20261029558825.pdf"
     },
     "confirmed_real_cuts": 0,
     "method": "company_filings_ordinary_dividends",
@@ -4399,7 +6147,7 @@
   },
   "6863": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 4,
@@ -4417,10 +6165,11 @@
       "2022": 12.67,
       "2023": 15.67,
       "2024": 20.67,
-      "2025": 31.67
+      "2025": 31.67,
+      "2026": 29.666667
     },
     "confidence": "high",
-    "note": "IR BANKの分割調整欄から2010〜2025年の実績を転記。2020年11.33円→2021年8円の実質減配1回を確認。2009年以前はこの正本の判定対象外。",
+    "note": "2026年8月の1株→3株の分割を反映。2020年から2021年、2025年から2026年に減配。2027年3月期予想は普通39円＋特別1円。",
     "sources": [
       {
         "kind": "dividend",
@@ -4429,11 +6178,28 @@
         "period": "2008〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 2,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 29.666666666666668
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 40,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www.nireco.jp/ir-archive/wp-content/uploads/sites/7/kessan_tanshin_2q_2027.pdf#page=1",
+      "ordinary": 39,
+      "commemorative": 0,
+      "special": 1,
+      "note": "2026年8月1日1→3分割後に換算"
+    },
+    "confirmed_through": 2026
   },
   "6929": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 20,
@@ -4471,13 +6237,27 @@
         "url": "https://www.nicera.co.jp/ir/irinformation",
         "period": "特別配当・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 165
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 165,
+      "announced_on": "2026-11-06",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6929/20261026555877.pdf#page=1"
+    }
   },
   "6988": {
     "status": "reviewed",
-    "checked_at": "2026-08-30",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 16,
+      "2009": 16,
       "2010": 8,
       "2011": 18,
       "2012": 20,
@@ -4498,15 +6278,19 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 60
     },
     "forecast": {
       "year": "2027",
-      "value": 64
+      "month": 3,
+      "value": 72,
+      "announced_on": "2026-10-27",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/6988/20261026556326.pdf#page=1"
     },
-    "confirmed_real_cuts": 0,
+    "confirmed_real_cuts": 1,
     "confidence": "high",
-    "note": "IR BANKの分割調整済み配当履歴と日東電工公式の株主還元情報・2026年3月期決算資料を確認。2024年10月1日の1株→5株分割を反映し、2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはせず2010年以降確認として扱う。2025年は分割前の年間168円を分割後56円へ換算。",
+    "note": "2008年・2009年3月期各80円、2010年40円。2024年10月の1株5分割を反映。2010年50％減。2008年の80円は当年の有価証券報告書で確認。 IR BANKの分割調整済み配当履歴と日東電工公式の株主還元情報・2026年3月期決算資料を確認。2025年は分割前の年間168円を分割後56円へ換算。",
     "sources": [
       {
         "kind": "dividend",
@@ -4525,6 +6309,12 @@
         "label": "日東電工 2026年3月期決算資料",
         "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260427/20260424510818.pdf",
         "period": "2026年実績・2027年予想・株式分割"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.nitto.com/jp/ja/others/ir/library/meeting/file/110512.pdf#page=27",
+        "period": "2008・2009・2010年"
       }
     ]
   },
@@ -4639,7 +6429,7 @@
   },
   "7447": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 30,
@@ -4684,7 +6474,7 @@
       "month": 8,
       "value": 70,
       "announced_on": "2026-10-01",
-      "source_url": "https://www.nagaileben.co.jp/wp-content/uploads/2026/06/86eedded98f1e3454885194cea08501e.pdf#page=1"
+      "source_url": "https://www2.jpx.co.jp/disc/74470/081220260930543766_tse-acedjpsm-74470-20261001374470-ixbrl.htm"
     },
     "actual_latest": {
       "year": "2026",
@@ -4736,7 +6526,7 @@
   },
   "7575": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 2,
     "confidence": "medium",
@@ -4748,11 +6538,26 @@
         "url": "https://irbank.net/7575/dividend",
         "period": "2010〜2027年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 54
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 81,
+      "announced_on": "2026-10-30",
+      "source_url": "https://pdf.irpocket.com/C7575/xoA3/f6yw/kJFw/qzbI.pdf#page=1",
+      "ordinary": 56,
+      "commemorative": 25,
+      "special": 0
+    }
   },
   "7723": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 23.33,
@@ -4782,11 +6587,23 @@
         "url": "https://irbank.net/7723/dividend",
         "period": "2006〜2027年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 113
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 120,
+      "announced_on": "2026-11-02",
+      "source_url": "https://www2.jpx.co.jp/disc/77230/140120261030560739.pdf"
+    }
   },
   "7740": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配2回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -4798,11 +6615,23 @@
         "period": "2009〜2026年"
       }
     ],
-    "confirmed_real_cuts": 2
+    "confirmed_real_cuts": 2,
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 36.25
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 51,
+      "announced_on": "2026-11-05",
+      "source_url": "https://www.tamron.com/jp/ir/upload_file/tdnrelease/7740_20261029560021_P01_.pdf#page=1"
+    }
   },
   "7744": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 5,
@@ -4832,7 +6661,19 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 73.67
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 84,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www2.jpx.co.jp/disc/77440/140120261112576695.pdf#page=1"
+    }
   },
   "7749": {
     "status": "source_history_pending",
@@ -4878,7 +6719,7 @@
   },
   "7820": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 5,
@@ -4915,11 +6756,23 @@
         "url": "https://irbank.net/E00640/reports",
         "period": "株式分割・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 36
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 36,
+      "announced_on": "2026-11-12",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261112/20261112574718.pdf"
+    }
   },
   "7839": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 5.75,
@@ -4937,7 +6790,8 @@
       "2022": 56,
       "2023": 66,
       "2024": 70,
-      "2025": 60
+      "2025": 60,
+      "2026": 70
     },
     "confirmed_real_cuts": 3,
     "confidence": "high",
@@ -4949,11 +6803,23 @@
         "url": "https://irbank.net/7839/dividend",
         "period": "2010〜2026年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 9,
+      "value": 70
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 9,
+      "value": 66,
+      "announced_on": "2026-11-13",
+      "source_url": "https://www.shoei.com/ir/docs/6acd9cf8d368163d4a4a7500755f57c2c65b9c65.pdf#page=1"
+    }
   },
   "7849": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 12.5,
@@ -4989,7 +6855,19 @@
         "url": "https://starts-pub.jp/ir/",
         "period": "株式分割・配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 120
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 130,
+      "announced_on": "2026-11-11",
+      "source_url": "https://www2.jpx.co.jp/disc/78490/140120261111573342.pdf#page=1"
+    }
   },
   "7921": {
     "status": "source_history_pending",
@@ -5035,7 +6913,7 @@
   },
   "7931": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 28,
@@ -5057,7 +6935,7 @@
       "2026": 145
     },
     "confidence": "high",
-    "note": "IR BANKの実績欄から2010〜2026年を転記。2015年42円→2016年32円の実質減配1回を確認。2025年150円→2026年145円は当年度値のため過年度の長期判定から除外。",
+    "note": "2015年42円→2016年32円、2025年150円→2026年145円の2回減配。",
     "sources": [
       {
         "kind": "dividend",
@@ -5066,14 +6944,27 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 2,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 145
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 135,
+      "announced_on": "2026-10-23",
+      "source_url": "https://www2.jpx.co.jp/disc/79310/140120261022554660.pdf#page=1"
+    },
+    "confirmed_through": 2026
   },
   "7956": {
     "status": "reviewed",
-    "checked_at": "2026-08-18",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "high",
-    "note": "2010〜2025年の分割調整後・通常配当ベースで実質減配なし。2023〜2026年の年間配当76円据え置きも減配ではない。",
+    "note": "2017年の会社資料で2008年1月期から分割調整後の配当推移を確認。当時の金額は28円、55円、64円。 2023〜2026年の年間配当76円据え置きも減配ではない。",
     "sources": [
       {
         "kind": "dividend",
@@ -5086,13 +6977,51 @@
         "label": "ピジョン 2025年12月期決算資料",
         "url": "https://www.pigeon.co.jp/ir/news/files/pdf/20260213tanshin.pdf",
         "period": "2025〜2026年配当の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.pigeon.co.jp/ir/assets/pdf/inv_guid_2017.pdf#page=2",
+        "period": "2008・2009・2010年"
       }
     ],
-    "confirmed_real_cuts": 0
+    "confirmed_real_cuts": 0,
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 76
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 76,
+      "announced_on": "2026-11-05",
+      "source_url": "https://www.pigeon.co.jp/ir/news/files/pdf/20261105tanshin.pdf#page=1"
+    },
+    "history": {
+      "2008": 4.67,
+      "2009": 9.17,
+      "2010": 10.67,
+      "2011": 14.67,
+      "2012": 14.67,
+      "2013": 19.17,
+      "2014": 29.33,
+      "2015": 35,
+      "2016": 42,
+      "2017": 53,
+      "2018": 66,
+      "2019": 68,
+      "2020": 72,
+      "2021": 74,
+      "2022": 76,
+      "2023": 76,
+      "2024": 76,
+      "2025": 76
+    }
   },
   "7989": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 10,
@@ -5112,8 +7041,7 @@
       "2022": 31,
       "2023": 36,
       "2024": 46,
-      "2025": 70,
-      "2026": 120
+      "2025": 70
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
@@ -5137,11 +7065,23 @@
         "url": "https://www.blind.co.jp/_assets/img/company/ir/library/houkoku_13.pdf",
         "period": "2009〜2013年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 70
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 120,
+      "announced_on": "2026-10-29",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261029/140120261028558268.pdf"
+    }
   },
   "7994": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 2,
     "confidence": "high",
@@ -5159,11 +7099,23 @@
         "url": "https://www.okamura.co.jp/company/ir/",
         "period": "有価証券報告書・配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 104
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 105,
+      "announced_on": "2026-11-06",
+      "source_url": "https://rakuten-disclose.ifis.co.jp/51d%2F140120261105566208.pdf"
+    }
   },
   "8111": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2011": 1.67,
@@ -5180,7 +7132,8 @@
       "2022": 28.33,
       "2023": 36.67,
       "2024": 54,
-      "2025": 54.33
+      "2025": 54.33,
+      "2026": 54.666667
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
@@ -5198,13 +7151,31 @@
         "url": "https://corp.goldwin.co.jp/ir/",
         "period": "株式分割・配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 58,
+      "ordinary": 54.666666666666664,
+      "commemorative": 3.3333333333333335,
+      "special": 0
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 70,
+      "announced_on": "2026-11-05",
+      "source_url": "https://japanir.jp/wp-content/uploads/2026/11/8111-20261105-01.pdf#page=1",
+      "note": "2025年10月1日1→3分割。2026年の58円に記念10/3円を含む"
+    }
   },
   "8130": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 37.5,
+      "2009": 37.5,
       "2010": 37.5,
       "2011": 37.5,
       "2012": 37.5,
@@ -5225,7 +7196,7 @@
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
-    "note": "2015年4月1日の1株2分割を反映したIR BANKの分割調整値を使用。2013年は記念配当3円（分割調整後1.5円相当）を除き、通常配当37.5円として表示。2010年以降の通常配当は減配なし。ただし2008〜2009年は安全に調整できる一株配当値が不足するため、2010年以降の確認として扱う。",
+    "note": "2011年3月期有報の提出会社比較表で各75円。2015年4月の1株2分割を反映。 2015年4月1日の1株2分割を反映したIR BANKの分割調整値を使用。2013年は記念配当3円（分割調整後1.5円相当）を除き、通常配当37.5円として表示。",
     "sources": [
       {
         "kind": "dividend",
@@ -5238,12 +7209,30 @@
         "label": "IR BANK 決算まとめ",
         "url": "https://irbank.net/81300/kessan",
         "period": "配当・決算期の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/8130-20110628-93BD82C9CC.pdf#page=3",
+        "period": "2008・2009・2010年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 155
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 155,
+      "announced_on": "2026-11-13",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/8130/20261113577825.pdf"
+    }
   },
   "8309": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 10,
@@ -5261,7 +7250,8 @@
       "2022": 20,
       "2023": 25,
       "2024": 27.5,
-      "2025": 36.25
+      "2025": 36.25,
+      "2026": 46.25
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
@@ -5282,16 +7272,21 @@
     ],
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 46.25
     },
     "forecast": {
       "year": "2027",
-      "value": 11.88
+      "month": 3,
+      "value": 51,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www2.jpx.co.jp/disc/83090/140120261110572294.pdf#page=1",
+      "note": "2026年8月1日1→4分割後。中間23.75、期末27.25"
     }
   },
   "8584": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 25,
@@ -5314,11 +7309,15 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 200
     },
     "forecast": {
       "year": "2027",
-      "value": 200
+      "month": 3,
+      "value": 200,
+      "announced_on": "2026-11-05",
+      "source_url": "https://www2.jpx.co.jp/disc/85840/140120261104564387.pdf#page=1"
     },
     "confirmed_real_cuts": 1,
     "confidence": "high",
@@ -5340,9 +7339,11 @@
   },
   "8593": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 4.2,
+      "2009": 4.6,
       "2010": 4.8,
       "2011": 5,
       "2012": 6,
@@ -5359,11 +7360,11 @@
       "2023": 33,
       "2024": 37,
       "2025": 40,
-      "2026": 45
+      "2026": 46
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
-    "note": "2013年4月1日の1株10分割を反映したIR BANKの分割調整値を使用。2021年3月期以前は旧三菱UFJリース等の実績を含むため、現在の法人だけでなく事業承継を含む連続性として表示。2010年以降の調整後配当は減配なし。特別配当を含む年度は通常配当の確認を優先して別途注記する。",
+    "note": "旧三菱UFJリースの履歴と接続。2013年の1株→10株の分割を反映。2026年3月期は46円、2027年3月期予想は51円。",
     "sources": [
       {
         "kind": "dividend",
@@ -5376,12 +7377,30 @@
         "label": "三菱HCキャピタル公式 株主通信",
         "url": "https://www.mitsubishi-hc-capital.com/investors/library/report/pdf/2022062805.pdf",
         "period": "旧会社・分割調整の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.mitsubishi-hc-capital.com/investors/library/integrated/pdf/2010csr.pdf#page=9",
+        "period": "2008・2009・2010年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 46
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 51,
+      "announced_on": "2026-11-12",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/8593/20261110571808.pdf"
+    }
   },
   "8595": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 16.67,
@@ -5399,7 +7418,8 @@
       "2022": 51,
       "2023": 150,
       "2024": 69,
-      "2025": 88
+      "2025": 88,
+      "2026": 133
     },
     "confirmed_real_cuts": 2,
     "confidence": "high",
@@ -5411,11 +7431,25 @@
         "url": "https://irbank.net/8595/dividend",
         "period": "2010〜2026年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 133
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 133,
+      "announced_on": "2026-10-28",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20261028/140120261028557561.pdf#page=1",
+      "note": "最低額",
+      "review_note": "最低配当額のみ公表"
+    }
   },
   "8725": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2009": 18,
@@ -5434,12 +7468,12 @@
       "2022": 60,
       "2023": 66.67,
       "2024": 90,
-      "2025": 145,
-      "2026": 160
+      "2025": 100,
+      "2026": 125
     },
     "confirmed_real_cuts": 0,
     "confidence": "high",
-    "note": "2024年4月1日の1株3分割を反映し、分割前の配当を3分の1に調整。2009〜2026年の通常配当ベースで実質減配なし。2008年は前身8752の株式移転比率0.3を用いて接続確認し、2008年の記念配当は通常配当判定から除外。",
+    "note": "2024年4月の1株→3株の分割を反映。2025年3月期の特別配当45円、2026年3月期の特別配当35円を除くと普通配当は各100円、125円。2027年3月期予想は普通140円＋特別30円。",
     "sources": [
       {
         "kind": "dividend",
@@ -5459,7 +7493,25 @@
         "url": "http://www.kabupro.jp/edp/20090625/S0003EPS.pdf",
         "period": "株式移転比率・前身との接続確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 160,
+      "ordinary": 125,
+      "commemorative": 0,
+      "special": 35
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 170,
+      "announced_on": "2026-11-19",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/8725/20261113580268.pdf",
+      "ordinary": 140,
+      "commemorative": 0,
+      "special": 30
+    }
   },
   "8850": {
     "history": {
@@ -5485,17 +7537,21 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 140
     },
     "confirmed_real_cuts": 1,
     "method": "company_filings_ordinary_dividends",
     "confidence": "high",
     "status": "reviewed",
-    "checked_at": "2026-11-07",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "forecast": {
       "year": "2027",
-      "value": 150
+      "month": 3,
+      "value": 150,
+      "announced_on": "2026-11-09",
+      "source_url": "https://www2.jpx.co.jp/disc/88500/140120261109569133.pdf#page=1"
     },
     "note": "2020年65円から2021年62円へ普通配当が4.6%減。2019年・2024年の記念配当各5円を分離。直近2026年実績140円、今期予想150円。",
     "sources": [
@@ -5545,10 +7601,10 @@
   },
   "9039": {
     "status": "reviewed",
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
-    "note": "2025年3月期の実績97円には記念配当10円を含むため、普通配当の履歴は87円。2026年3月期の実績98円、2027年3月期の会社予想117円（中間30円・期末87円）。2010〜2024年は従来の分割調整履歴。",
+    "note": "2008年3月期は特別配当10円を控除し普通配当50円。2009年と2010年は50円。分割調整後各12.5円。 2025年3月期の実績97円には記念配当10円を含むため、普通配当の履歴は87円。2026年3月期の実績98円、2027年3月期の会社予想117円（中間30円・期末87円）。",
     "sources": [
       {
         "kind": "dividend",
@@ -5567,10 +7623,18 @@
         "label": "会社第1四半期決算短信：年間配当117円予想",
         "url": "https://www.hikkoshi-sakai.co.jp/ir/ou63ua0000000tbc-att/20260810_fs.pdf",
         "period": "2027年3月期予想"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.hikkoshi-sakai.co.jp/ir/pdf/securities/20101008-2.pdf#page=2",
+        "period": "2008・2009・2010年"
       }
     ],
     "confirmed_real_cuts": 0,
     "history": {
+      "2008": 12.5,
+      "2009": 12.5,
       "2010": 12.5,
       "2011": 15,
       "2012": 15,
@@ -5591,11 +7655,15 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 98
     },
     "forecast": {
       "year": "2027",
-      "value": 117
+      "month": 3,
+      "value": 117,
+      "announced_on": "2026-11-10",
+      "source_url": "https://www2.jpx.co.jp/disc/90390/140120261110570817.pdf#page=1"
     }
   },
   "9057": {
@@ -5664,16 +7732,20 @@
     },
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 105
     },
     "confirmed_real_cuts": 0,
     "method": "company_filings_ordinary_dividends",
     "confidence": "high",
     "status": "reviewed",
-    "checked_at": "2026-11-07",
+    "checked_at": "2026-12-27",
     "forecast": {
       "year": "2027",
-      "value": 110
+      "month": 3,
+      "value": 110,
+      "announced_on": "2026-08-10",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260810/20260806512366.pdf"
     },
     "exclude_special_dividends": true,
     "note": "2018年の5株→1株併合、2026年10月の1株→2株分割を換算。2019年の中間・期末を個別調整し、2012年と2022年の記念配当を控除。会社の2027年3月期予想は中間100円（分割後換算50円）＋期末60円＝年110円。",
@@ -5790,7 +7862,7 @@
   },
   "9168": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 0,
     "confidence": "low",
@@ -5802,7 +7874,19 @@
         "url": "https://irbank.net/9168/dividend",
         "period": "2025〜2027年"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 2,
+      "value": 21
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 2,
+      "value": 21,
+      "announced_on": "2026-10-14",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/9168/20261014550624.pdf#page=1"
+    }
   },
   "9233": {
     "status": "source_history_pending",
@@ -5973,7 +8057,7 @@
   },
   "9340": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confidence": "medium",
     "note": "既存の分割・特別配当調整履歴と減配メモを突合し、実質減配1回として登録。根拠の詳細はカードの「根拠」から確認できる。",
@@ -5985,11 +8069,23 @@
         "period": "2021〜2026年"
       }
     ],
-    "confirmed_real_cuts": 1
+    "confirmed_real_cuts": 1,
+    "actual_latest": {
+      "year": "2026",
+      "month": 6,
+      "value": 26
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 6,
+      "value": 28,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www2.jpx.co.jp/disc/93400/140120261111573684.pdf#page=1"
+    }
   },
   "9364": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 8.5,
@@ -6027,7 +8123,19 @@
         "url": "https://www.kamigumi.co.jp/ir/",
         "period": "配当方針・決算資料の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 205
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 205,
+      "announced_on": "2026-11-12",
+      "source_url": "https://www.kamigumi.co.jp/ir/shareholders/dividends/"
+    }
   },
   "9368": {
     "status": "source_history_pending",
@@ -6073,7 +8181,7 @@
   },
   "9381": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 4.375,
@@ -6111,11 +8219,23 @@
         "url": "https://www.ait.co.jp/ir/",
         "period": "株式分割・記念配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 2,
+      "value": 100
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 2,
+      "value": 110,
+      "announced_on": "2026-10-09",
+      "source_url": "https://www2.jpx.co.jp/disc/93810/140120261001544140.pdf"
+    }
   },
   "9513": {
     "status": "blue_ok",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2008": 70,
@@ -6153,11 +8273,24 @@
         "url": "https://www.jpower.co.jp/ir/",
         "period": "配当方針・決算資料の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 100
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 105,
+      "announced_on": "2026-10-30",
+      "source_url": "https://f.irbank.net/pdf/20261030/140120261029560126.pdf"
+    }
   },
   "9682": {
     "actual_latest": {
       "year": "2026",
+      "month": 3,
       "value": 37
     },
     "history": {
@@ -6182,10 +8315,13 @@
     "confirmed_real_cuts": 1,
     "forecast": {
       "year": "2027",
-      "value": 38
+      "month": 3,
+      "value": 38,
+      "announced_on": "2026-11-02",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/9682/20261030561943.pdf#page=1"
     },
     "status": "reviewed",
-    "checked_at": "2026-11-28",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "method": "verified_dividend_history_adjusted",
     "confidence": "medium",
@@ -6274,7 +8410,7 @@
   },
   "9757": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "high",
@@ -6292,11 +8428,43 @@
         "url": "https://www.funaisoken.co.jp/ir",
         "period": "株式分割・配当方針の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2025",
+      "month": 12,
+      "value": 42.5
+    },
+    "forecast": {
+      "year": "2026",
+      "month": 12,
+      "value": 48,
+      "announced_on": "2026-11-06",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/9757/20261106566988.pdf"
+    },
+    "history": {
+      "2008": 6.944444,
+      "2009": 6.944444,
+      "2010": 6.111111,
+      "2011": 6.666667,
+      "2012": 7.222222,
+      "2013": 8.055556,
+      "2014": 8.888889,
+      "2015": 10,
+      "2016": 12,
+      "2017": 15,
+      "2018": 17.5,
+      "2019": 20,
+      "2020": 22.5,
+      "2021": 24,
+      "2022": 27.5,
+      "2023": 32.5,
+      "2024": 37.5,
+      "2025": 42.5
+    }
   },
   "9759": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
       "2010": 12.73,
@@ -6326,11 +8494,23 @@
         "period": "2010〜2026年"
       }
     ],
-    "confirmed_real_cuts": 3
+    "confirmed_real_cuts": 3,
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 96
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 100,
+      "announced_on": "2026-10-29",
+      "source_url": "https://www2.jpx.co.jp/disc/97590/140120261027557095.pdf#page=1"
+    }
   },
   "9769": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "confirmed_real_cuts": 1,
     "confidence": "high",
@@ -6348,13 +8528,48 @@
         "url": "https://www.gakkyusha.com/ir/",
         "period": "有価証券報告書・配当の確認"
       }
-    ]
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 103
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 127,
+      "announced_on": "2026-11-12",
+      "source_url": "https://fs2.magicalir.net/tdnet/2026/9769/20261112575007.pdf"
+    },
+    "history": {
+      "2008": 7.5,
+      "2009": 10,
+      "2010": 20,
+      "2011": 15,
+      "2012": 20,
+      "2013": 30,
+      "2014": 40,
+      "2015": 50,
+      "2016": 60,
+      "2017": 60,
+      "2018": 60,
+      "2019": 60,
+      "2020": 60,
+      "2021": 65,
+      "2022": 75,
+      "2023": 87,
+      "2024": 87,
+      "2025": 90,
+      "2026": 103
+    }
   },
   "9795": {
     "status": "reviewed",
-    "checked_at": "2026-08-17",
+    "checked_at": "2026-12-27",
     "exclude_special_dividends": true,
     "history": {
+      "2008": 16,
+      "2009": 17,
       "2010": 18,
       "2011": 19,
       "2012": 22,
@@ -6370,11 +8585,12 @@
       "2022": 46,
       "2023": 72,
       "2024": 77,
-      "2025": 85
+      "2025": 85,
+      "2026": 91
     },
     "confirmed_real_cuts": 0,
     "confidence": "medium",
-    "note": "2013年の記念配当を除外した通常配当ベースで2010〜2025年の減配なし。2008〜2009年は安全な比較値がないため、2010年以降確認として扱う。",
+    "note": "2008年9月期16円、2009年17円、2010年18円。2009年9月期決算短信と会社の配当推移を照合。",
     "sources": [
       {
         "kind": "dividend",
@@ -6387,6 +8603,12 @@
         "label": "ステップ IR",
         "url": "https://www.stepnet.co.jp/ir/",
         "period": "記念配当・配当方針の確認"
+      },
+      {
+        "kind": "ir",
+        "label": "過年度の配当資料",
+        "url": "https://www.stepnet.co.jp/company/data/200909kessan.pdf#page=6",
+        "period": "2008・2009・2010年"
       }
     ],
     "forecast": {
@@ -6394,758 +8616,12 @@
       "month": 9,
       "value": 94,
       "announced_on": "2026-10-29",
-      "source_url": "https://www.stepnet.co.jp/company/data/202609FR.pdf#page=1"
+      "source_url": "https://www2.jpx.co.jp/disc/97950/140120261028557780.pdf"
     },
     "actual_latest": {
       "year": "2026",
       "month": 9,
       "value": 91
-    }
-  },
-  "9882": {
-    "status": "source_history_pending",
-    "checked_at": "2026-08-29",
-    "exclude_special_dividends": false,
-    "history": {
-      "2010": 10,
-      "2011": 18,
-      "2012": 24,
-      "2013": 32,
-      "2014": 40,
-      "2015": 46,
-      "2016": 54,
-      "2017": 60,
-      "2018": 66,
-      "2019": 72,
-      "2020": 46,
-      "2021": 54,
-      "2022": 58,
-      "2023": 62,
-      "2024": 66,
-      "2025": 100,
-      "2026": 62
-    },
-    "actual_latest": {
-      "year": "2026",
-      "value": 62
-    },
-    "forecast": {
-      "year": "2027",
-      "value": 68
-    },
-    "confidence": "low",
-    "note": "IR BANKの配当履歴を取得済み。記念配当・特別配当の除外、年度途中の株式分割、一次資料との照合が未完了のため、減配判定は保留。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "IR BANK 配当推移（照合中）",
-        "url": "https://irbank.net/9882/dividend",
-        "period": "2010〜2026年"
-      }
-    ]
-  },
-  "9960": {
-    "status": "source_history_pending",
-    "checked_at": "2026-08-29",
-    "exclude_special_dividends": false,
-    "history": {
-      "2010": 13,
-      "2011": 13,
-      "2012": 13,
-      "2013": 18,
-      "2014": 19,
-      "2015": 22,
-      "2016": 34,
-      "2017": 42,
-      "2018": 52,
-      "2019": 67,
-      "2020": 80,
-      "2021": 84,
-      "2022": 139,
-      "2023": 162,
-      "2024": 205,
-      "2025": 116,
-      "2026": 128
-    },
-    "actual_latest": {
-      "year": "2026",
-      "value": 128
-    },
-    "forecast": {
-      "year": "2027",
-      "value": 128
-    },
-    "confidence": "low",
-    "note": "IR BANKの配当履歴を取得済み。記念配当・特別配当の除外、年度途中の株式分割、一次資料との照合が未完了のため、減配判定は保留。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "IR BANK 配当推移（照合中）",
-        "url": "https://irbank.net/9960/dividend",
-        "period": "2010〜2026年"
-      }
-    ]
-  },
-  "9986": {
-    "status": "reviewed",
-    "checked_at": "2026-08-17",
-    "exclude_special_dividends": true,
-    "confirmed_real_cuts": 3,
-    "confidence": "high",
-    "note": "株式分割なし。2009年30円→2010年18円、2020年61円→2021年53円、2023年109円→2024年100円の実質減配を確認。複数回のため赤枠相当。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "IR BANK 配当推移",
-        "url": "https://irbank.net/9986/dividend",
-        "period": "2010〜2027年"
-      },
-      {
-        "kind": "ir",
-        "label": "蔵王産業 IR",
-        "url": "https://www.zaoh.co.jp/ir/",
-        "period": "配当方針・記念配当の確認"
-      }
-    ]
-  },
-  "9989": {
-    "status": "blue_ok",
-    "checked_at": "2026-08-17",
-    "exclude_special_dividends": true,
-    "history": {
-      "2008": 13,
-      "2009": 14.5,
-      "2010": 15,
-      "2011": 17,
-      "2012": 20,
-      "2013": 24,
-      "2014": 28,
-      "2015": 30,
-      "2016": 42.5,
-      "2017": 50,
-      "2018": 60,
-      "2019": 66,
-      "2020": 68,
-      "2021": 70,
-      "2022": 71,
-      "2023": 100,
-      "2024": 114,
-      "2025": 130
-    },
-    "confirmed_real_cuts": 0,
-    "confidence": "high",
-    "note": "2017年4月1日の1株2分割を反映。2008〜2025年の分割調整後・通常配当ベースで実質減配なし。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "IR BANK 配当推移",
-        "url": "https://irbank.net/E03226/dividend",
-        "period": "2008〜2026年"
-      },
-      {
-        "kind": "ir",
-        "label": "サンドラッグ IR",
-        "url": "https://www.sundrug.co.jp/ir/",
-        "period": "株式分割・配当方針の確認"
-      }
-    ]
-  },
-  "1930": {
-    "history": {
-      "2008": 5,
-      "2009": 4.58333333,
-      "2010": 4.16666667,
-      "2011": 4.16666667,
-      "2012": 5,
-      "2013": 6.66666667,
-      "2014": 8.33333333,
-      "2015": 10,
-      "2016": 11.66666667,
-      "2017": 13.33333333,
-      "2018": 15,
-      "2019": 17.5,
-      "2020": 20.83333333,
-      "2021": 25,
-      "2022": 28.33333333,
-      "2023": 36,
-      "2024": 40,
-      "2025": 44,
-      "2026": 48
-    },
-    "actual_latest": {
-      "year": "2026",
-      "value": 48
-    },
-    "confirmed_real_cuts": 2,
-    "method": "company_filings_ordinary_dividends",
-    "confidence": "high",
-    "status": "reviewed",
-    "checked_at": "2026-11-13",
-    "exclude_special_dividends": true,
-    "forecast": {
-      "year": "2027",
-      "value": 48
-    },
-    "note": "分割前の普通配当は2008〜2010年に6→5.5→5円。単年8.3%と9.1%の減配。2022年の中間10円は1.2で割り、分割後の期末20円を加えた。2016年基準の直近10回に減配なし。2026年実績と2027年予想は各48円。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "http://www.kabupro.jp/edp/20080627/S0000MGB.pdf",
-        "period": "2008年3月期"
-      },
-      {
-        "kind": "split",
-        "label": "株式分割の確認資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100OLWP.pdf",
-        "period": "2008年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S0003CES.pdf",
-        "period": "2009年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S000633B.pdf",
-        "period": "2010年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S0008SZL.pdf",
-        "period": "2011年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S000B8I5.pdf",
-        "period": "2012年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S000DVTZ.pdf",
-        "period": "2013年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S1002CGI.pdf",
-        "period": "2014年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S10059KX.pdf",
-        "period": "2015年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S10080ZB.pdf",
-        "period": "2016年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100ANI2.pdf",
-        "period": "2017年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100DGDD.pdf",
-        "period": "2018年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100G96K.pdf",
-        "period": "2019年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100J3JM.pdf",
-        "period": "2020年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100LUNQ.pdf",
-        "period": "2021年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100RA0C.pdf",
-        "period": "2023年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100TWJM.pdf",
-        "period": "2024年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100W966.pdf",
-        "period": "2025年3月期"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社配当資料",
-        "url": "https://f.irbank.net/pdf/E00207/ir/S100YI00.pdf",
-        "period": "2026年3月期"
-      },
-      {
-        "kind": "ir",
-        "label": "財務・配当を確認した会社資料",
-        "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260428/20260423509614.pdf",
-        "period": "連結決算"
-      },
-      {
-        "kind": "ir",
-        "label": "財務・配当を確認した会社資料",
-        "url": "https://www.rikudenko.co.jp/ir/report_file/0206/2027032Qtanshin.pdf",
-        "period": "連結決算"
-      },
-      {
-        "kind": "dividend",
-        "label": "最新中間決算短信",
-        "period": "2027年3月期中間",
-        "url": "https://www.rikudenko.co.jp/ir/report_file/0206/2027032Qtanshin.pdf"
-      }
-    ]
-  },
-  "2502": {
-    "actual_latest": {
-      "year": "2025",
-      "value": 52
-    },
-    "history": {
-      "2007": 6.333333,
-      "2008": 6.666667,
-      "2009": 7,
-      "2010": 7.666667,
-      "2011": 8.333333,
-      "2012": 9.333333,
-      "2013": 14.333333,
-      "2014": 15,
-      "2015": 16.666667,
-      "2016": 18,
-      "2017": 25,
-      "2018": 33,
-      "2019": 33.333333,
-      "2020": 35.333333,
-      "2021": 36.333333,
-      "2022": 37.666667,
-      "2023": 40.333333,
-      "2024": 49,
-      "2025": 52
-    },
-    "confirmed_real_cuts": 0,
-    "forecast": {
-      "year": "2026",
-      "value": 57
-    },
-    "status": "reviewed",
-    "checked_at": "2026-11-28",
-    "exclude_special_dividends": true,
-    "method": "company_filings_ordinary_dividends",
-    "confidence": "high",
-    "note": "2007〜2025年12月期の普通配当を会社開示で確認。2024年10月に1株→3株に分割。2024年は中間66円÷3＋期末27円＝49円。2026年12月期は年間57円の会社予想。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "2026年12月期 第3四半期決算短信",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2026_tanshin_3q.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社の配当情報",
-        "url": "https://www.asahigroup-holdings.com/ir/stock/dividendinfo.html"
-      },
-      {
-        "kind": "dividend",
-        "label": "2007年12月期 配当確認資料",
-        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2008.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2008年12月期 配当確認資料",
-        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2009.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2009年12月期 配当確認資料",
-        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2010_05.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2010年12月期 配当確認資料",
-        "url": "https://www.asahibeer.co.jp/ir/pdf/msecu/yuka_2011.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2011年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka_2012.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2012年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2012_all_jp.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2013年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka90_2013.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2014年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka91_2014all.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2015年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/yuka92_2015all.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2016年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/securities2016_full.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2017年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2017_tanshin4.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2018年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2018_tanshin4.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2019年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2019_tanshin4.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2020年12月期 配当確認資料",
-        "url": "https://www2.jpx.co.jp/disc/25020/140120210210461301.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2021年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2021_tanshin_4q.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2022年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2022_tanshin4.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2023年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2023_tanshin_all.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2024年12月期 配当確認資料",
-        "url": "https://www.asahigroup-holdings.com/ir_library_file/file/2024_tanshin_4q.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2025年12月期 配当確認資料",
-        "url": "https://storage.googleapis.com/disclosed-file-bucket-d4575ee/20260707588934/1/general.pdf"
-      }
-    ]
-  },
-  "9928": {
-    "actual_latest": {
-      "year": "2026",
-      "value": 60
-    },
-    "history": {
-      "2008": 12,
-      "2009": 12,
-      "2010": 12,
-      "2011": 12,
-      "2012": 12,
-      "2013": 12,
-      "2014": 15,
-      "2015": 15,
-      "2016": 17,
-      "2017": 25,
-      "2018": 27,
-      "2019": 34,
-      "2020": 38,
-      "2021": 38,
-      "2022": 40,
-      "2023": 45,
-      "2024": 50,
-      "2025": 55,
-      "2026": 60
-    },
-    "confirmed_real_cuts": 0,
-    "forecast": {
-      "year": "2027",
-      "value": 65
-    },
-    "status": "reviewed",
-    "checked_at": "2026-11-28",
-    "exclude_special_dividends": true,
-    "method": "company_filings_ordinary_dividends",
-    "confidence": "high",
-    "note": "各年は3月決算の終了年。2022年3月期のみ会社の注記に基づき特別配当5円を控除。その他は有報の指標表・注記と会社の配当推移を照合。2008～26年の比較期間は同じ株数単位。普通配当の下落0回、無配0期。 2027年3月期は年間65円の会社予想。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "2027年3月期 中間決算短信",
-        "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261030/20261030560689.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2026年3月期 決算短信",
-        "url": "https://www2.jpx.co.jp/disc/99280/140120260515536638.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "会社の配当推移（2015〜2025年）",
-        "url": "https://www.mjs.co.jp/ir/event/presentation/assets/pdf/20251205_01.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2019年3月期 有価証券報告書",
-        "url": "https://kitaishihon.com/company/9928/ir-library/23683/download"
-      },
-      {
-        "kind": "dividend",
-        "label": "2024年3月期 有価証券報告書",
-        "url": "https://kitaishihon.s3.isk01.sakurastorage.jp/IrLibrary/9928_securities_2023_8vrk.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2025年3月期 有価証券報告書",
-        "url": "https://f.irbank.net/pdf/E04877/ir/S100W6WP.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2011年3月期 有価証券報告書",
-        "url": "https://f.irbank.net/pdf/E04877/ir/S0008NTC.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2012年3月期 決算短信",
-        "url": "https://buffett-code-archives.s3.amazonaws.com/tdnet_archives/9928-20120510-F5C8F25504.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2014年3月期 訂正有価証券報告書",
-        "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/9928-20140808-7E8ABCB4DC.pdf"
-      }
-    ]
-  },
-  "3371": {
-    "actual_latest": {
-      "year": "2026",
-      "value": 62
-    },
-    "history": {
-      "2020": 10,
-      "2021": 15,
-      "2022": 20,
-      "2023": 25,
-      "2024": 48,
-      "2025": 55,
-      "2026": 62
-    },
-    "forecast": {
-      "year": "2027",
-      "value": 62
-    },
-    "status": "source_history_pending",
-    "checked_at": "2026-11-28",
-    "exclude_special_dividends": false,
-    "method": "verified_dividend_history_adjusted",
-    "confidence": "medium",
-    "note": "2020〜2026年3月期の年間配当額を、2023年4月の1株→2株分割後に換算。2008〜2019年3月期と配当の内訳の長期照合は確認中。2027年3月期は年間62円の会社予想。",
-    "sources": [
-      {
-        "kind": "dividend",
-        "label": "会社の配当推移",
-        "url": "https://www.softcreate-holdings.co.jp/cms/html/pdf/press/sof250402.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2026年3月期 有価証券報告書",
-        "url": "https://www.softcreate-holdings.co.jp/cms/html/pdf/press/sof260619-01.pdf"
-      },
-      {
-        "kind": "dividend",
-        "label": "2027年3月期 中間決算短信",
-        "url": "https://www.softcreate-holdings.co.jp/cms/html/pdf/press/sof261102-2.pdf"
-      }
-    ]
-  },
-  "2359": {
-    "status": "blue_ok",
-    "checked_at": "2026-12-27",
-    "exclude_special_dividends": true,
-    "history": {
-      "2008": 20,
-      "2009": 20,
-      "2010": 20,
-      "2011": 20,
-      "2012": 20,
-      "2013": 20,
-      "2014": 20,
-      "2015": 20,
-      "2016": 20,
-      "2017": 20,
-      "2018": 20,
-      "2019": 20,
-      "2020": 27,
-      "2021": 30,
-      "2022": 35,
-      "2023": 40,
-      "2024": 45,
-      "2025": 55,
-      "2026": 60
-    },
-    "confirmed_real_cuts": 0,
-    "confidence": "high",
-    "note": "2008〜2026年3月期の普通配当は減配・無配なし。2013・2019・2024年の記念配当各5円を除外。2026年は60円、2027年予想は65円。",
-    "sources": [
-      {
-        "kind": "ir",
-        "label": "2008年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2008/ir_20080627.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2009年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2009/ir_20090430_3.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2010年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2010/ir_20100610_1.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2011年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2011/ir_20110628_2.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2012年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2012/ir_20120703_1.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2013年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2013/ir_20130426.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2014年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2014/ir_20140703-2.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2015年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2015/ir_20150702-1.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2016年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2016/ir_20160630.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2017年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2017/ir_20170629.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2018年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2018/ir_20180626.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2019年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/pdf/pdf_2019/ir_20190626.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2020年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/sites/default/files/2020-07/ir_20200701.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2021年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/system/files/2021-06/ir_20210628.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2022年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/system/files/2022-06/ir_20220623-3.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2023年3月期の配当確認資料",
-        "url": "https://ccreb-gateway.jp/?dowloadfile=edinet%2F23590%2FPDF%2F23590_S100R1K0_%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B3%E3%82%A2_20230622.pdf&typepdf=securities"
-      },
-      {
-        "kind": "ir",
-        "label": "2024年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/system/files/2024-06/ir_20240625-2.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2025年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/system/files/2025-06/ir_20250625-3.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2026年3月期の配当確認資料",
-        "url": "https://www.core.co.jp/system/files/2026-06/ir_20260618.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "2027年3月期 中間決算短信",
-        "url": "https://www2.jpx.co.jp/disc/23590/140120261028557576.pdf"
-      },
-      {
-        "kind": "ir",
-        "label": "財務推移（IR BANK）",
-        "url": "https://irbank.net/E05332/results"
-      }
-    ],
-    "actual_latest": {
-      "year": "2026",
-      "month": 3,
-      "value": 60,
-      "ordinary": 60,
-      "special": 0,
-      "commemorative": 0
-    },
-    "forecast": {
-      "year": "2027",
-      "month": 3,
-      "value": 65,
-      "ordinary": 65,
-      "special": 0,
-      "commemorative": 0,
-      "announced_on": "2026-10-28",
-      "source_url": "https://www2.jpx.co.jp/disc/23590/140120261028557576.pdf"
     }
   },
   "9845": {
@@ -7238,18 +8714,303 @@
       "month": 3,
       "value": 53,
       "ordinary": 53,
-      "special": 0,
-      "commemorative": 0
+      "commemorative": 0,
+      "special": 0
     },
     "forecast": {
       "year": "2027",
       "month": 3,
       "value": 53,
-      "ordinary": 53,
-      "special": 0,
+      "announced_on": "2026-05-12",
+      "source_url": "https://tdnet-pdf.kabutan.jp/20260512/140120260512525722.pdf"
+    }
+  },
+  "9882": {
+    "status": "source_history_pending",
+    "checked_at": "2026-08-29",
+    "exclude_special_dividends": false,
+    "history": {
+      "2010": 10,
+      "2011": 18,
+      "2012": 24,
+      "2013": 32,
+      "2014": 40,
+      "2015": 46,
+      "2016": 54,
+      "2017": 60,
+      "2018": 66,
+      "2019": 72,
+      "2020": 46,
+      "2021": 54,
+      "2022": 58,
+      "2023": 62,
+      "2024": 66,
+      "2025": 100,
+      "2026": 62
+    },
+    "actual_latest": {
+      "year": "2026",
+      "value": 62
+    },
+    "forecast": {
+      "year": "2027",
+      "value": 68
+    },
+    "confidence": "low",
+    "note": "IR BANKの配当履歴を取得済み。記念配当・特別配当の除外、年度途中の株式分割、一次資料との照合が未完了のため、減配判定は保留。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "IR BANK 配当推移（照合中）",
+        "url": "https://irbank.net/9882/dividend",
+        "period": "2010〜2026年"
+      }
+    ]
+  },
+  "9928": {
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 60
+    },
+    "history": {
+      "2008": 12,
+      "2009": 12,
+      "2010": 12,
+      "2011": 12,
+      "2012": 12,
+      "2013": 12,
+      "2014": 15,
+      "2015": 15,
+      "2016": 17,
+      "2017": 25,
+      "2018": 27,
+      "2019": 34,
+      "2020": 38,
+      "2021": 38,
+      "2022": 40,
+      "2023": 45,
+      "2024": 50,
+      "2025": 55,
+      "2026": 60
+    },
+    "confirmed_real_cuts": 0,
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 65,
+      "announced_on": "2026-05-15",
+      "source_url": "https://www2.jpx.co.jp/disc/99280/140120260515536638.pdf"
+    },
+    "status": "reviewed",
+    "checked_at": "2026-12-27",
+    "exclude_special_dividends": true,
+    "method": "company_filings_ordinary_dividends",
+    "confidence": "high",
+    "note": "各年は3月決算の終了年。2022年3月期のみ会社の注記に基づき特別配当5円を控除。その他は有報の指標表・注記と会社の配当推移を照合。2008～26年の比較期間は同じ株数単位。普通配当の下落0回、無配0期。 2027年3月期は年間65円の会社予想。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "2027年3月期 中間決算短信",
+        "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261030/20261030560689.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2026年3月期 決算短信",
+        "url": "https://www2.jpx.co.jp/disc/99280/140120260515536638.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "会社の配当推移（2015〜2025年）",
+        "url": "https://www.mjs.co.jp/ir/event/presentation/assets/pdf/20251205_01.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2019年3月期 有価証券報告書",
+        "url": "https://kitaishihon.com/company/9928/ir-library/23683/download"
+      },
+      {
+        "kind": "dividend",
+        "label": "2024年3月期 有価証券報告書",
+        "url": "https://kitaishihon.s3.isk01.sakurastorage.jp/IrLibrary/9928_securities_2023_8vrk.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2025年3月期 有価証券報告書",
+        "url": "https://f.irbank.net/pdf/E04877/ir/S100W6WP.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2011年3月期 有価証券報告書",
+        "url": "https://f.irbank.net/pdf/E04877/ir/S0008NTC.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2012年3月期 決算短信",
+        "url": "https://buffett-code-archives.s3.amazonaws.com/tdnet_archives/9928-20120510-F5C8F25504.pdf"
+      },
+      {
+        "kind": "dividend",
+        "label": "2014年3月期 訂正有価証券報告書",
+        "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/9928-20140808-7E8ABCB4DC.pdf"
+      }
+    ]
+  },
+  "9960": {
+    "status": "source_history_pending",
+    "checked_at": "2026-08-29",
+    "exclude_special_dividends": false,
+    "history": {
+      "2010": 13,
+      "2011": 13,
+      "2012": 13,
+      "2013": 18,
+      "2014": 19,
+      "2015": 22,
+      "2016": 34,
+      "2017": 42,
+      "2018": 52,
+      "2019": 67,
+      "2020": 80,
+      "2021": 84,
+      "2022": 139,
+      "2023": 162,
+      "2024": 205,
+      "2025": 116,
+      "2026": 128
+    },
+    "actual_latest": {
+      "year": "2026",
+      "value": 128
+    },
+    "forecast": {
+      "year": "2027",
+      "value": 128
+    },
+    "confidence": "low",
+    "note": "IR BANKの配当履歴を取得済み。記念配当・特別配当の除外、年度途中の株式分割、一次資料との照合が未完了のため、減配判定は保留。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "IR BANK 配当推移（照合中）",
+        "url": "https://irbank.net/9960/dividend",
+        "period": "2010〜2026年"
+      }
+    ]
+  },
+  "9986": {
+    "status": "reviewed",
+    "checked_at": "2026-12-27",
+    "exclude_special_dividends": true,
+    "confirmed_real_cuts": 3,
+    "confidence": "high",
+    "note": "株式分割なし。2009年30円→2010年18円、2020年61円→2021年53円、2023年109円→2024年100円の実質減配を確認。複数回のため赤枠相当。 2026年は記念配当5円を除き普通配当100円。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "IR BANK 配当推移",
+        "url": "https://irbank.net/9986/dividend",
+        "period": "2010〜2027年"
+      },
+      {
+        "kind": "ir",
+        "label": "蔵王産業 IR",
+        "url": "https://www.zaoh.co.jp/ir/",
+        "period": "配当方針・記念配当の確認"
+      }
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 105,
+      "ordinary": 100,
+      "commemorative": 5,
+      "special": 0
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 100,
+      "announced_on": "2026-11-10",
+      "source_url": "https://www.zaohnet.co.jp/wp-content/uploads/09986_20261110.pdf",
+      "ordinary": 100,
       "commemorative": 0,
-      "announced_on": "2026-11-04",
-      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261104/20261104563801.pdf"
+      "special": 0
+    },
+    "history": {
+      "2008": 30,
+      "2009": 30,
+      "2010": 18,
+      "2011": 31,
+      "2012": 36,
+      "2013": 44,
+      "2014": 46,
+      "2015": 50,
+      "2016": 55,
+      "2017": 55,
+      "2018": 61,
+      "2019": 61,
+      "2020": 61,
+      "2021": 53,
+      "2022": 78,
+      "2023": 109,
+      "2024": 100,
+      "2025": 100,
+      "2026": 100
+    }
+  },
+  "9989": {
+    "status": "blue_ok",
+    "checked_at": "2026-12-27",
+    "exclude_special_dividends": true,
+    "history": {
+      "2008": 13,
+      "2009": 14.5,
+      "2010": 15,
+      "2011": 17,
+      "2012": 20,
+      "2013": 24,
+      "2014": 28,
+      "2015": 30,
+      "2016": 42.5,
+      "2017": 50,
+      "2018": 60,
+      "2019": 66,
+      "2020": 68,
+      "2021": 70,
+      "2022": 71,
+      "2023": 100,
+      "2024": 114,
+      "2025": 130
+    },
+    "confirmed_real_cuts": 0,
+    "confidence": "high",
+    "note": "2017年4月1日の1株2分割を反映。2008〜2025年の分割調整後・通常配当ベースで実質減配なし。",
+    "sources": [
+      {
+        "kind": "dividend",
+        "label": "IR BANK 配当推移",
+        "url": "https://irbank.net/E03226/dividend",
+        "period": "2008〜2026年"
+      },
+      {
+        "kind": "ir",
+        "label": "サンドラッグ IR",
+        "url": "https://www.sundrug.co.jp/ir/",
+        "period": "株式分割・配当方針の確認"
+      }
+    ],
+    "actual_latest": {
+      "year": "2026",
+      "month": 3,
+      "value": 131
+    },
+    "forecast": {
+      "year": "2027",
+      "month": 3,
+      "value": 132,
+      "announced_on": "2026-11-13",
+      "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261113/20261112577036.pdf"
     }
   }
 }

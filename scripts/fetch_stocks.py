@@ -209,14 +209,24 @@ def fetch_one(code, adjusted_histories=None, sector_master=None, sources=None):
             pass
         # Yahooの分割未調整履歴を表示用データにしない。
         adjusted = (adjusted_histories or {}).get(str(code), {})
-        canonical_history = adjusted.get("history") or {}
+        source = (sources or {}).get(str(code), {})
+        canonical_history = source.get("history") or adjusted.get("history") or {}
+        split = source.get("split")
+        if split and datetime.now(JST).date().isoformat() >= split["from"]:
+            ratio = split["ratio"]
+            canonical_history = {y: value / ratio for y, value in canonical_history.items()}
+            source = dict(source)
+            for key in ("forecast", "actual_latest"):
+                record = source.get(key)
+                if record and record.get("value") is not None:
+                    source[key] = dict(record, value=record["value"] / ratio)
         if canonical_history:
             div_by_year = {str(y): rnd(v) for y, v in canonical_history.items() if num(v) is not None}
         d["div_hist"] = div_hist
         d["div_by_year"] = div_by_year
         # 進行中の年を除いた「確定済み」配当履歴（トレンド判定・変動計算はこちらを使う）
         this_year = str(datetime.now(JST).year)
-        d["div_confirmed"] = {y: v for y, v in div_by_year.items() if y != this_year}
+        d["div_confirmed"] = {y: v for y, v in div_by_year.items() if y != this_year or int(y) <= source.get("confirmed_through", 0)}
 
         # --- 配当 ---
         # dividendRateはYahoo Finance側のスナップショット値で、直近1回分だけを
@@ -300,7 +310,7 @@ def fetch_one(code, adjusted_histories=None, sector_master=None, sources=None):
         # --- 配当余力（ネットキャッシュ÷1株配当＝配当何年分の余力か） ---
         # ネットキャッシュ＝現金等－有利子負債。「確かめたい4つのこと」記事の指標⑤に対応。
         d["div_capacity_years"] = None
-        apply_verified_dividend(d, (sources or {}).get(str(code), {}), adjusted)
+        apply_verified_dividend(d, source, adjusted)
         if cash_hist and d.get("shares_outstanding") and d.get("dividend"):
             latest_cash = cash_hist[-1]["value"]
             latest_debt = debt_hist[-1]["value"] if debt_hist else 0

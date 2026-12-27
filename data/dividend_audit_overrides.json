@@ -120,7 +120,7 @@
     },
     "1384": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -144,11 +144,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 130
       },
       "forecast": {
         "year": "2027",
-        "value": 80
+        "month": 3,
+        "value": 100,
+        "announced_on": "2026-11-12",
+        "source_url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261111573260/140120261111573260.pdf"
       },
       "confirmed_real_cuts": 2,
       "note": "IR BANKの分割調整欄を採用。2014年11月12日の1:3株式分割を反映。通常配当ベースで2011年6.67円から2012年3.33円、2018年15円から2019年10円への減配を計2回確認。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
@@ -163,10 +167,12 @@
     },
     "1717": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 5,
+        "2009": 5,
         "2010": 4,
         "2011": 4,
         "2012": 5,
@@ -187,26 +193,42 @@
       },
       "actual_latest": {
         "year": "2026",
-        "value": 44
+        "month": 3,
+        "value": 44,
+        "ordinary": 44,
+        "commemorative": 0,
+        "special": 0
       },
       "forecast": {
         "year": "2027",
-        "value": 44
+        "month": 3,
+        "value": 44,
+        "announced_on": "2026-11-06",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/1717/20261106567202.pdf",
+        "ordinary": 44,
+        "commemorative": 0,
+        "special": 0
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績と注記を確認。2019年の記念配当5円、2020年の東証一部指定記念配当5円を除外した通常配当ベースで、2010〜2026年の減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
+      "confirmed_real_cuts": 1,
+      "note": "2008・2009年3月期は各5円、2010年3月期は4円。2010年に20％減配。2019・2020年の記念配当各5円を除外。 IR BANKの年度別実績と注記を確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/1717/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://www.meiho.co.jp/ir/document/201207031.pdf#page=5",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "1723": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -230,11 +252,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 40
       },
       "forecast": {
         "year": "2027",
-        "value": 56
+        "month": 3,
+        "value": 56,
+        "announced_on": "2026-11-04",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/1723/20261102563128.pdf"
       },
       "confirmed_real_cuts": 3,
       "note": "IR BANKの配当内訳・分割調整欄と日本電技公式・JPX決算短信を照合。2025年1月1日の1:2分割と2026年4月1日の1:4分割を反映し、現在の1株基準へ統一。2019年は普通配当74円に創立60周年記念配当10円が含まれるため、通常配当ベースでは10.5円相当として記録。通常配当ベースの実質減配は2011年、2012年、2022年の3回。2008〜2009年の一株配当表示が不足するため長期青枠にはしない。",
@@ -255,10 +281,12 @@
     },
     "1926": {
       "status": "reviewed",
-      "checked_at": "2026-11-10",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 2,
+        "2009": 2,
         "2010": 2,
         "2011": 2,
         "2012": 2,
@@ -279,14 +307,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 36.25
       },
       "forecast": {
         "year": "2027",
-        "value": 36.5
+        "month": 3,
+        "value": 38,
+        "announced_on": "2026-11-11",
+        "source_url": "https://www2.jpx.co.jp/disc/19260/140120261110572054.pdf"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績を確認。2010〜2026年の通常配当ベースで減配なし。ただし2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。 2026年10月1日の1株→4株分割後の株数基準に換算。中間40円÷4＋期末26.50円＝年36.50円。前期実績145円÷4＝36.25円。既存普通配当履歴も同じ基準へ換算（過去全期の再監査ではない）。",
+      "note": "2010年3月期有報の提出会社比較表で各8円。2026年10月の1株4分割を反映。 IR BANKの年度別実績を確認。 2026年10月1日の1株→4株分割後の株数基準に換算。中間40円÷4＋期末26.50円＝年36.50円。前期実績145円÷4＝36.25円。既存普通配当履歴も同じ基準へ換算（過去全期の再監査ではない）。",
       "sources": [
         {
           "kind": "dividend",
@@ -298,6 +330,12 @@
           "label": "株式分割・配当予想の会社開示（2026年）",
           "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260805/20260804508664.pdf",
           "period": "2026年3月期実績・2027年3月期予想"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E00098/ir/S00065LL.pdf#page=57",
+          "period": "2008・2009・2010年"
         }
       ],
       "history_notes": {
@@ -306,7 +344,7 @@
     },
     "1928": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -330,11 +368,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 1,
         "value": 144
       },
       "forecast": {
         "year": "2027",
-        "value": 145
+        "month": 1,
+        "value": 145,
+        "announced_on": "2026-12-10",
+        "source_url": "https://www.sekisuihouse.co.jp/nsp/financial/document/2026/t20261210.pdf"
       },
       "confirmed_real_cuts": 1,
       "note": "IR BANKの年度別実績を確認。2011年21円から2012年20円への減少を1回確認。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
@@ -349,7 +391,7 @@
     },
     "1944": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -373,11 +415,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 130
       },
       "forecast": {
         "year": "2027",
-        "value": 240
+        "month": 3,
+        "value": 240,
+        "announced_on": "2026-10-30",
+        "source_url": "https://japanir.jp/wp-content/uploads/2026/10/1944-20261030-01.pdf",
+        "ordinary": 140,
+        "commemorative": 0,
+        "special": 100
       },
       "confirmed_real_cuts": 1,
       "note": "IR BANKの年度別実績を確認。2010年16円から2011年14円への減配を1回確認。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
@@ -392,7 +441,7 @@
     },
     "1951": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -416,11 +465,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 68
       },
       "forecast": {
         "year": "2027",
-        "value": 80
+        "month": 3,
+        "value": 80,
+        "announced_on": "2026-11-06",
+        "source_url": "https://www2.jpx.co.jp/disc/19510/140120261106567155.pdf"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの分割調整欄と公式資料を照合。2024年4月1日の1:2株式分割を反映し、2021年度の社名変更記念配当2円を除外した通常配当ベースで再構成。2010〜2026年は減配なし。ただし2008〜2009年は確認できないため、長期（青）ではなく2010年以降確認（水色）とする。",
@@ -440,39 +493,45 @@
       ]
     },
     "1976": {
-      "status": "partial_ok",
-      "checked_at": "2026-08-30",
+      "status": "reviewed",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
-        "2010": 2,
-        "2011": 2,
-        "2012": 2,
-        "2013": 2,
-        "2014": 2.6667,
-        "2015": 2.6667,
-        "2016": 3.3333,
-        "2017": 4.6667,
-        "2018": 8.6667,
-        "2019": 10,
-        "2020": 10,
-        "2021": 10,
-        "2022": 10,
-        "2023": 12,
-        "2024": 18.3333,
-        "2025": 20,
-        "2026": 21.6667
+        "2008": 6,
+        "2009": 6,
+        "2010": 6,
+        "2011": 6,
+        "2012": 6,
+        "2013": 6,
+        "2014": 8,
+        "2015": 8,
+        "2016": 10,
+        "2017": 14,
+        "2018": 26,
+        "2019": 30,
+        "2020": 30,
+        "2021": 30,
+        "2022": 30,
+        "2023": 36,
+        "2024": 48,
+        "2025": 60,
+        "2026": 65
       },
       "actual_latest": {
         "year": "2026",
-        "value": 21.6667
+        "month": 3,
+        "value": 65
       },
       "forecast": {
         "year": "2027",
-        "value": 21.6667
+        "month": 3,
+        "value": 65,
+        "announced_on": "2026-10-30",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/1976/20261030561346.pdf"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの配当履歴と明星工業公式・JPX決算短信を照合。2026年5月1日の1:3株式分割を反映し、現在の1株基準へ統一。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の1株配当表示が不足するため、長期青枠ではなく2010年以降確認（水色）とする。",
+      "note": "株式分割を誤って二重に想定した旧登録を修正。2008〜2010年は各6円、2024年は記念配当7円を除いた48円。2026年3月期実績・2027年3月期予想は各65円。",
       "sources": [
         {
           "kind": "dividend",
@@ -485,12 +544,18 @@
           "label": "明星工業公式・JPX決算短信",
           "url": "https://www2.jpx.co.jp/disc/19760/140120260508519713.pdf",
           "period": "2026年5月1日1:3株式分割・配当"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://buffett-code-archives.s3.amazonaws.com/tdnet_archives/1976-20090508-F5D87A7D52.pdf#page=1",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "1980": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "history": {
         "2010": 5.33,
@@ -513,11 +578,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 83.33
       },
       "forecast": {
         "year": "2027",
-        "value": 85
+        "month": 3,
+        "value": 93,
+        "announced_on": "2026-11-11",
+        "source_url": "https://www.daidan.co.jp/wp/wp-content/uploads/2026/11/17ab480dfe8d97c91b3fea4b0b4cc9ec.pdf"
       },
       "confirmed_real_cuts": 1,
       "confidence": "high",
@@ -551,7 +620,7 @@
     },
     "2185": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -570,15 +639,23 @@
         "2022": 27,
         "2023": 38,
         "2024": 44,
-        "2025": 52
+        "2025": 52,
+        "2026": 55
       },
       "actual_latest": {
-        "year": "2025",
-        "value": 52
+        "year": "2026",
+        "month": 9,
+        "value": 57,
+        "ordinary": 55,
+        "commemorative": 2,
+        "special": 0
       },
       "forecast": {
-        "year": "2026",
-        "value": 55
+        "year": "2027",
+        "month": 9,
+        "value": 60,
+        "announced_on": "2026-11-11",
+        "source_url": "https://www.cmc.co.jp/cms/wp-content/uploads/2026/11/tanshin_20261111_1.pdf"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの年度別実績と公式資料を照合。2018年4月1日と2021年10月1日の株式分割を反映し、2020年の上場記念配当2円・2022年の60周年記念配当3円を通常配当から除外。通常配当ベースでは2010〜2025年に減配なし。ただし2008〜2009年は比較可能な一株配当が不足するため、長期（青）ではなく確認期間限定とする。",
@@ -599,7 +676,7 @@
     },
     "2269": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -623,11 +700,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 105
       },
       "forecast": {
         "year": "2027",
-        "value": 110
+        "month": 3,
+        "value": 110,
+        "announced_on": "2026-11-12",
+        "source_url": "https://www2.jpx.co.jp/disc/22690/140120261111573238.pdf"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの年度別実績を確認。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
@@ -642,12 +723,12 @@
     },
     "2317": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
-        "2010": 0.63,
-        "2011": 1.63,
+        "2010": 0.625,
+        "2011": 1.5,
         "2012": 1.81,
         "2013": 1.88,
         "2014": 1.88,
@@ -666,30 +747,40 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 14
       },
       "forecast": {
         "year": "2027",
-        "value": 18
+        "month": 3,
+        "value": 18,
+        "announced_on": "2026-10-29",
+        "source_url": "https://www2.jpx.co.jp/disc/23170/140120261028558260.pdf"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの分割調整列と注記を確認。2013年4月の1:100、2018年6月の1:4、2021年12月の1:4株式分割を調整した通常配当ベースで、2010〜2025年の減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
+      "note": "2010年3月期は5か月の変則決算で1,000円。2011年3月期は記念配当200円を除く2,400円。分割後の基準に換算。 IR BANKの分割調整列と注記を確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/2317/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://www.systena.co.jp/pdf/tanshin/20110628h23.pdf#page=5",
+          "period": "2010年"
         }
       ]
     },
     "2391": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
-        "2010": 27,
+        "2010": 22,
         "2011": 28,
         "2012": 30,
         "2013": 32,
@@ -704,39 +795,54 @@
         "2022": 42,
         "2023": 42.5,
         "2024": 43,
-        "2025": 43.5
+        "2025": 43.5,
+        "2026": 44
       },
       "actual_latest": {
-        "year": "2025",
-        "value": 43.5
-      },
-      "forecast": {
         "year": "2026",
+        "month": 7,
         "value": 44
       },
+      "forecast": {
+        "year": "2027",
+        "month": 7,
+        "value": 44.5,
+        "announced_on": "2026-11-25",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/2391/20261124584965.pdf"
+      },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績と注記を確認。2013年の期末配当は普通配当17円＋記念配当2円のため記念配当を除外し、通常配当は32円として再構成。2014年の35円は通常配当として確認。2010〜2025年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
+      "note": "2010年7月期の27円から創業25周年記念5円を除き普通配当22円。2013年の記念配当2円も除外。 IR BANKの年度別実績と注記を確認。2013年の期末配当は普通配当17円＋記念配当2円のため記念配当を除外し、通常配当は32円として再構成。2014年の35円は通常配当として確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/2391/dividend",
           "period": "2010〜2026年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://www.planet-van.co.jp/ir/pdf/h22jul_planetletter.pdf#page=4",
+          "period": "2010年"
         }
       ]
     },
     "3649": {
       "status": "reviewed",
-      "checked_at": "2026-08-19",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "actual_latest": {
         "year": "2025",
+        "month": 12,
         "value": 22
       },
       "forecast": {
         "year": "2026",
-        "value": 27
+        "month": 12,
+        "value": 27,
+        "announced_on": "2026-11-12",
+        "source_url": "https://findex.co.jp/ir/data/pdf/result_20261112.pdf"
       },
       "confirmed_real_cuts": 1,
       "note": "IR BANKの分割調整欄と分割注記（2012年1:2、2014年1:2、2015年1:3）を確認。2009〜2025年の履歴を調整後の1株配当で比較し、2014年3.33円から2015年1.67円への減少を1回確認。青枠にはせず、長期の減配1回として扱う。",
@@ -757,7 +863,7 @@
     },
     "3771": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -781,11 +887,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 70
       },
       "forecast": {
         "year": "2027",
-        "value": 80
+        "month": 3,
+        "value": 80,
+        "announced_on": "2026-10-28",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/3771/20261026556145.pdf"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの分割調整列と注記を確認。2016年4月・2019年10月・2024年4月の各1:2株式分割を調整した通常配当ベースで、2010〜2026年の減配なし。2027年予想は80円へ修正。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
@@ -800,7 +910,7 @@
     },
     "4041": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -824,11 +934,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 160
       },
       "forecast": {
         "year": "2027",
-        "value": 160
+        "month": 3,
+        "value": 170,
+        "announced_on": "2026-11-12",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/4041/20261110572075.pdf"
       },
       "confirmed_real_cuts": 1,
       "note": "IR BANKの分割調整欄を確認。2010年20円から2011年15円への通常配当の減少が1回あるため、青枠にはしない。2010〜2026年の履歴を現在の一株基準で表示する。",
@@ -843,10 +957,12 @@
     },
     "4205": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 12,
+        "2009": 9,
         "2010": 6,
         "2011": 10,
         "2012": 11,
@@ -867,6 +983,7 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 76
       },
       "forecast": {
@@ -874,28 +991,36 @@
         "month": 3,
         "value": 79,
         "announced_on": "2026-10-29",
-        "source_url": "https://www2.jpx.co.jp/disc/42050/140120261028558516.pdf#page=1"
+        "source_url": "https://www2.jpx.co.jp/disc/42050/140120261028558516.pdf"
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績を確認。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
+      "confirmed_real_cuts": 2,
+      "note": "2008〜2010年3月期は12円、9円、6円。2009・2010年に減配。 IR BANKの年度別実績を確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/4205/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://fs2.magicalir.net/edinet/2012/4205/PDF_20120628_114454.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "4220": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 8,
+        "2009": 6,
         "2010": 6,
         "2011": 8,
-        "2012": 9,
+        "2012": 8,
         "2013": 9,
         "2014": 9,
         "2015": 9,
@@ -913,29 +1038,41 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 54
       },
       "forecast": {
         "year": "2027",
-        "value": 54
+        "month": 3,
+        "value": 89,
+        "announced_on": "2026-10-30",
+        "source_url": "https://www2.jpx.co.jp/disc/42200/140120261030560622.pdf"
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績を確認。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期確認済みの青枠にはしない。",
+      "confirmed_real_cuts": 1,
+      "note": "2009年3月期に8円から6円に減配。2012年は創立60周年の記念1円を除いた普通配当8円。 IR BANKの年度別実績を確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/4220/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://www.rikentechnos.co.jp/pdf/csr/report/2010/2010CSR_all.pdf#page=20",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "4401": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 22,
+        "2009": 20,
         "2010": 20,
         "2011": 22,
         "2012": 22,
@@ -956,14 +1093,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 112
       },
       "forecast": {
         "year": "2027",
-        "value": 120
+        "month": 3,
+        "value": 140,
+        "announced_on": "2026-11-11",
+        "source_url": "https://www.adeka.co.jp/news/pdf/261111pe.pdf"
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績とADEKA公式資料を確認。2017年は年間35円のうち創立100周年記念配当5円を除外し、通常配当30円として再構成。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
+      "confirmed_real_cuts": 1,
+      "note": "2009年3月期に22円から20円へ減配。2017年の記念配当5円を除外。 IR BANKの年度別実績とADEKA公式資料を確認。2017年は年間35円のうち創立100周年記念配当5円を除外し、通常配当30円として再構成。",
       "sources": [
         {
           "kind": "dividend",
@@ -976,12 +1117,18 @@
           "label": "ADEKA公式・創立100周年記念配当資料",
           "url": "https://www.adeka.co.jp/news/2016/11/20173100.html",
           "period": "2017年記念配当5円"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E00878/ir/S0005XSN.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "4633": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1004,11 +1151,15 @@
       },
       "actual_latest": {
         "year": "2025",
+        "month": 12,
         "value": 95
       },
       "forecast": {
         "year": "2026",
-        "value": 100
+        "month": 12,
+        "value": 100,
+        "announced_on": "2026-11-06",
+        "source_url": "https://www.inx.co.jp/news/news_file/file/2026_financial-results_3q.pdf"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの配当推移を確認。2015年は3月期から12月期への決算期変更があるため、年次グラフでは同年の実績を重複計上せず20円を採用。特別配当の記載は確認できず、通常配当ベースで2010〜2025年に減配なし。株式分割による調整は確認されない。",
@@ -1023,39 +1174,43 @@
     },
     "4746": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
-        "2009": 19,
-        "2010": 20,
-        "2011": 18,
-        "2012": 22.5,
-        "2013": 22.5,
-        "2014": 27.5,
-        "2015": 32.5,
-        "2016": 35,
-        "2017": 40,
-        "2018": 45,
-        "2019": 55,
-        "2020": 62.5,
-        "2021": 80,
-        "2022": 95,
-        "2023": 110,
-        "2024": 125,
-        "2025": 173
+        "2009": 4.75,
+        "2010": 5,
+        "2011": 4.5,
+        "2012": 5.625,
+        "2013": 5.625,
+        "2014": 6.875,
+        "2015": 8.125,
+        "2016": 8.75,
+        "2017": 10,
+        "2018": 11.25,
+        "2019": 13.75,
+        "2020": 15.625,
+        "2021": 20,
+        "2022": 23.75,
+        "2023": 27.5,
+        "2024": 31.25,
+        "2025": 43.25
       },
       "actual_latest": {
         "year": "2025",
-        "value": 173
+        "month": 12,
+        "value": 43.25
       },
       "forecast": {
         "year": "2026",
-        "value": 476.5,
-        "review_note": "株式分割前の登録額と表示株価の株数基準を照合中"
+        "month": 12,
+        "value": 145.625,
+        "announced_on": "2026-12-15",
+        "source_url": "https://japanir.jp/wp-content/uploads/2026/12/4746-20261215-01.pdf",
+        "note": "2026年10月1日付1株→4株分割後の基準。中間86.5円÷4＋期末124円。"
       },
       "confirmed_real_cuts": 1,
-      "note": "IR BANKの分割調整欄・注記と東計電算公式資料を確認。2024年1月1日の1:2株式分割を反映した通常配当ベース。2010年20円→2011年18円への減少を1回確認し、減配なしとは扱わない。2026年は10月1日効力発生の1:4株式分割予定。会社予想は分割前換算で中間86.5円＋期末390円＝年間476.5円（分割後換算119.125円相当）として記録。",
+      "note": "2024年1月と2026年10月の分割を反映。2025年12月期の173円は分割後43.25円。2026年12月期は中間86.5円÷4＋期末124円で145.625円の会社予想。",
       "sources": [
         {
           "kind": "dividend",
@@ -1073,7 +1228,7 @@
     },
     "4752": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1097,11 +1252,18 @@
       },
       "actual_latest": {
         "year": "2026",
-        "value": 61
+        "month": 3,
+        "value": 66,
+        "ordinary": 61,
+        "commemorative": 5,
+        "special": 0
       },
       "forecast": {
         "year": "2027",
-        "value": 61
+        "month": 3,
+        "value": 61,
+        "announced_on": "2026-10-30",
+        "source_url": "https://www.showa-sys-eng.co.jp/pdf/2026/kessantansin_202703_2Q.pdf"
       },
       "confirmed_real_cuts": 1,
       "note": "IR BANKの年度別実績と公式決算資料を確認。2021年の年間29円には創立55周年記念配当5円が含まれるため普通配当24円、2026年の年間66円には記念配当5円が含まれるため普通配当61円として再構成。2016年17円→2017年15円の実質減配を1回確認。株式分割による調整は確認されない。2027年3月期予想は普通配当61円。",
@@ -1128,18 +1290,22 @@
     },
     "4828": {
       "status": "reviewed",
-      "checked_at": "2026-08-19",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "medium",
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 41.6
       },
       "forecast": {
         "year": "2027",
-        "value": 42
+        "month": 3,
+        "value": 42,
+        "announced_on": "2026-11-11",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/4828/20261110572321.pdf"
       },
-      "note": "IR BANKの分割調整欄を再確認。2014年・2019年は記念配当を除いた通常配当を採用。2010〜2026年の確認範囲では通常配当の減少なし。ただし2008〜2009年はIR BANKで確認できないため、長期（青）ではなく水色相当とする。",
+      "note": "2026年の1株→5株の分割後に換算。2026年3月期の中間78円÷5＋期末26円で年41.6円。",
       "sources": [
         {
           "kind": "dividend",
@@ -1147,11 +1313,31 @@
           "url": "https://irbank.net/4828/dividend",
           "period": "2010〜2026年"
         }
-      ]
+      ],
+      "history": {
+        "2010": 1.17,
+        "2011": 1.17,
+        "2012": 1.17,
+        "2013": 1.33,
+        "2014": 1.4,
+        "2015": 1.4,
+        "2016": 1.6,
+        "2017": 2.2,
+        "2018": 2.5,
+        "2019": 3.8,
+        "2020": 4.5,
+        "2021": 7,
+        "2022": 8.4,
+        "2023": 12.8,
+        "2024": 15.6,
+        "2025": 20,
+        "2026": 41.6
+      },
+      "confirmed_real_cuts": 0
     },
     "5011": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1175,11 +1361,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 80
       },
       "forecast": {
         "year": "2027",
-        "value": 85
+        "month": 3,
+        "value": 85,
+        "announced_on": "2026-11-12",
+        "source_url": "https://www2.jpx.co.jp/disc/50110/140120261111573190.pdf"
       },
       "confirmed_real_cuts": 1,
       "note": "IR BANKの注記を確認し、2014年・2015年の記念/特別配当各5円、2018年の記念配当3円を通常配当から除外。通常配当ベースでも2010年15円から2011年10円への減配が1回あるため、青枠にはしない。",
@@ -1194,10 +1384,12 @@
     },
     "5186": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 37,
+        "2009": 25,
         "2010": 16,
         "2011": 26,
         "2012": 30,
@@ -1218,14 +1410,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 160
       },
       "forecast": {
         "year": "2027",
-        "value": 170
+        "month": 3,
+        "value": 170,
+        "announced_on": "2026-11-06",
+        "source_url": "https://japanir.jp/wp-content/uploads/2026/11/5186-20261106-01.pdf"
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績とニッタ公式決算資料を照合。2025年の年間140円には創業140周年記念配当5円が含まれるため、通常配当は135円として再構成。2026年160円は前期普通配当135円との比較で確認。通常配当ベースで2010〜2026年に減配なし。株式分割による調整は確認されない。2027年予想は170円。",
+      "confirmed_real_cuts": 2,
+      "note": "2008〜2010年3月期は37円、25円、16円。2009・2010年に減配。2025年の記念配当5円を除外。 IR BANKの年度別実績とニッタ公式決算資料を照合。2025年の年間140円には創業140周年記念配当5円が含まれるため、通常配当は135円として再構成。2026年160円は前期普通配当135円との比較で確認。株式分割による調整は確認されない。2027年予想は170円。",
       "sources": [
         {
           "kind": "dividend",
@@ -1238,12 +1434,18 @@
           "label": "ニッタ 2026年3月期決算短信",
           "url": "https://pdf.irpocket.com/C5186/Kdx3/cZp7/JZXA.pdf",
           "period": "2025年記念配当・2026年実績・2027年予想"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://pdf.irpocket.com/C5186/TM54/Sdjb/UgRL.pdf#page=25",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "5464": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1267,14 +1469,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 36
       },
       "forecast": {
         "year": "2027",
-        "value": 34
+        "month": 3,
+        "value": 34,
+        "announced_on": "2026-10-30",
+        "source_url": "https://tdnet-pdf.kabutan.jp/20261030/140120261029559382.pdf#page=1"
       },
-      "confirmed_real_cuts": 1,
-      "note": "IR BANKの年度別実績の分割調整列と注記を確認。2016年10月の1:5株式併合、2025年4月の1:5株式分割を調整した通常配当ベース。確定比較対象では2024年46円→2025年42円の減配1回を確認。2026年実績36円は最新年度値として別表示されるが、アプリの現行ルールでは最新年度を過年度の減配回数に含めない。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
+      "confirmed_real_cuts": 2,
+      "note": "分割・併合を調整。2024年3月期46円→2025年42円→2026年36円で2期連続減配。",
       "sources": [
         {
           "kind": "dividend",
@@ -1282,14 +1488,17 @@
           "url": "https://irbank.net/5464/dividend",
           "period": "2010〜2027年"
         }
-      ]
+      ],
+      "confirmed_through": 2026
     },
     "6322": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 12.5,
+        "2009": 12.5,
         "2010": 10,
         "2011": 12.5,
         "2012": 16.67,
@@ -1310,26 +1519,36 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 54
       },
       "forecast": {
         "year": "2027",
-        "value": 54
+        "month": 3,
+        "value": 54,
+        "announced_on": "2026-11-05",
+        "source_url": "https://www.tacmina.co.jp/system/files/system/information/2027%E5%B9%B43%E6%9C%88%E6%9C%9F%E7%AC%AC2%E5%9B%9B%E5%8D%8A%E6%9C%9F%EF%BC%88%E4%B8%AD%E9%96%93%E6%9C%9F%EF%BC%89%E6%B1%BA%E7%AE%97%E7%9F%AD%E4%BF%A1%E3%80%94%E6%97%A5%E6%9C%AC%E5%9F%BA%E6%BA%96%E3%80%95%EF%BC%88%E9%80%A3%E7%B5%90%EF%BC%89.pdf#page=1"
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの分割調整欄を採用。2017年4月1日の1:1.2株式分割を反映した現在の一株基準で、2010〜2026年の通常配当に減配なし。2008〜2009年の表示用一株配当が不足するため、長期確認済みの青枠にはしない。",
+      "confirmed_real_cuts": 1,
+      "note": "2008〜2010年3月期は15円、15円、12円。2017年の1株→1.2株の分割調整後は12.5円、12.5円、10円。 IR BANKの分割調整欄を採用。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/6322/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E01711/ir/S0008HHP.pdf#page=2",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "6381": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1353,11 +1572,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 87
       },
       "forecast": {
         "year": "2027",
-        "value": 93
+        "month": 3,
+        "value": 93,
+        "announced_on": "2026-11-10",
+        "source_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261110570992.pdf#page=1",
+        "ordinary": 88,
+        "commemorative": 5,
+        "special": 0
       },
       "confirmed_real_cuts": 2,
       "note": "IR BANKの年度別実績を確認。通常配当ベースで2016年22円から2017年20円、2024年49円から2025年45円への減配を2回確認。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
@@ -1372,10 +1598,12 @@
     },
     "6454": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 9,
+        "2009": 9,
         "2010": 9,
         "2011": 9,
         "2012": 9,
@@ -1396,26 +1624,36 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 37
       },
       "forecast": {
         "year": "2027",
-        "value": 40
+        "month": 3,
+        "value": 43,
+        "announced_on": "2026-10-29",
+        "source_url": "https://www.max-ltd.co.jp/about/ir/upload_file/m004-m004_01/6454_20261026556287_P01_.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの分割調整欄を確認。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期確認済みの青枠にはしない。",
+      "note": "2008〜2010年3月期は各36円。分割調整後は各9円。 IR BANKの分割調整欄を確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/6454/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E02381/ir/S00067PY.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "6458": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1439,14 +1677,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 50
       },
       "forecast": {
         "year": "2027",
         "month": 3,
         "value": 50,
-        "announced_on": "2026-11-12",
-        "source_url": "https://www.sinko.co.jp/news_ir/assets/20261112_ir_2Q.pdf#page=1"
+        "announced_on": "2026-05-14",
+        "source_url": "https://www.daiwair.co.jp/td_download.cgi?c=6458&i=3212609"
       },
       "confirmed_real_cuts": 1,
       "note": "IR BANKの分割調整後履歴と新晃工業公式の配当表を照合。2024年12月1日の1株→3株分割を反映。2020年19.33円→2021年16.67円の実質減配を1回確認。2008〜2009年の表示用一株配当が不足するため長期青枠にはしない。",
@@ -1467,7 +1706,7 @@
     },
     "6539": {
       "status": "partial_ok",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1484,11 +1723,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 56
       },
       "forecast": {
         "year": "2027",
-        "value": 56
+        "month": 3,
+        "value": 56,
+        "announced_on": "2026-11-10",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/6539/20261110570286.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKと公式決算資料を照合。上場後の2017〜2026年は通常配当ベースで減配なし。上場前の数値は現会社の連続履歴として扱わず、確認期間不足のため長期青枠にはしない。",
@@ -1509,18 +1752,26 @@
     },
     "6648": {
       "status": "reviewed",
-      "checked_at": "2026-08-19",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "medium",
       "actual_latest": {
         "year": "2026",
-        "value": 61
+        "month": 3,
+        "value": 65,
+        "ordinary": 61,
+        "commemorative": 4,
+        "special": 0
       },
       "forecast": {
         "year": "2027",
-        "value": 66
+        "month": 3,
+        "value": 66,
+        "announced_on": "2026-11-10",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/6648/20261023555063.pdf#page=1",
+        "note": "2026年実績は分割後65円、普通61円・記念4円"
       },
-      "note": "IR BANKの分割調整欄と注記を再確認。2024年は普通配当40円＋特別配当10円のため通常配当14円（調整後）、2026年は普通配当135円＋170円、創業100周年記念配当を除き調整後61円。通常配当ベースでは2024年に16円から14円への減少があるため、減配なしとは判定しない。",
+      "note": "2026年1月の1株→5株分割を反映。2026年3月期実績は65円、記念配当4円を除いた普通配当は61円。2024年に16円から14円へ減配。",
       "sources": [
         {
           "kind": "dividend",
@@ -1534,14 +1785,36 @@
           "url": "https://www.kawaden.co.jp/ir/",
           "period": "特別配当・分割注記"
         }
-      ]
+      ],
+      "history": {
+        "2010": 10,
+        "2011": 10,
+        "2012": 10,
+        "2013": 10,
+        "2014": 10,
+        "2015": 10,
+        "2016": 14,
+        "2017": 14,
+        "2018": 14,
+        "2019": 16,
+        "2020": 16,
+        "2021": 16,
+        "2022": 16,
+        "2023": 16,
+        "2024": 14,
+        "2025": 16,
+        "2026": 61
+      },
+      "confirmed_real_cuts": 1
     },
     "6652": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 60,
+        "2009": 35,
         "2010": 20,
         "2011": 25,
         "2012": 30,
@@ -1562,14 +1835,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 130
       },
       "forecast": {
         "year": "2027",
-        "value": 130
+        "month": 3,
+        "value": 130,
+        "announced_on": "2026-11-06",
+        "source_url": "https://www.idec.com/api/asset/ja/3gk0GIXOeE6eOWrDUWbEcx/tanshin202609.pdf#page=1"
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別配当表とIDEC公式資料を照合。2017年は年間40円のうち設立70周年記念配当4円を除外して通常配当36円、2022年は年間100円のうち設立75周年記念配当20円を除外して通常配当80円として再構成。通常配当ベースで2010〜2026年に減配なし。2008〜2009年の表示用一株配当が不足するため長期青枠にはしない。",
+      "confirmed_real_cuts": 2,
+      "note": "2008〜2010年3月期は60円、35円、20円。2009・2010年に減配。2017・2022年の記念配当を除外。 IR BANKの年度別配当表とIDEC公式資料を照合。2017年は年間40円のうち設立70周年記念配当4円を除外して通常配当36円、2022年は年間100円のうち設立75周年記念配当20円を除外して通常配当80円として再構成。",
       "sources": [
         {
           "kind": "dividend",
@@ -1588,12 +1865,18 @@
           "label": "IDEC公式 75周年記念配当資料",
           "url": "https://jp.idec.com/media/gyouseki%20haito202203v4.pdf",
           "period": "2022年記念配当20円"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E01951/ir/S0005U6P.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "6678": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1617,14 +1900,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 129
       },
       "forecast": {
         "year": "2027",
-        "value": 93
+        "month": 3,
+        "value": 97,
+        "announced_on": "2026-11-06",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/6678/20261105566514.pdf"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの分割調整後履歴とテクノメディカ公式2026年3月期決算短信を照合。2013年10月1日の1株→300株分割を反映。2010〜2026年の実績は通常配当ベースで減配なし。2026年129円は実績、2027年予想93円は予想値として別扱い。2008〜2009年の表示用一株配当が不足するため長期青枠にはしない。",
+      "note": "2013年の株式分割を反映。2026年3月期実績129円、2027年3月期予想は97円。過去の減配判定と今期の予想は別に表示。",
       "sources": [
         {
           "kind": "dividend",
@@ -1642,7 +1929,7 @@
     },
     "6745": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1666,11 +1953,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 40
       },
       "forecast": {
         "year": "2027",
-        "value": 40
+        "month": 3,
+        "value": 40,
+        "announced_on": "2026-11-05",
+        "source_url": "https://tdnet-pdf.kabutan.jp/20261105/140120261029560207.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの分割調整欄を確認。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期確認済みの青枠にはしない。",
@@ -1685,10 +1976,12 @@
     },
     "7292": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 10,
+        "2009": 10,
         "2010": 12,
         "2011": 16,
         "2012": 16,
@@ -1709,6 +2002,7 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 240
       },
       "forecast": {
@@ -1716,10 +2010,10 @@
         "month": 3,
         "value": 240,
         "announced_on": "2026-11-11",
-        "source_url": "https://www2.jpx.co.jp/disc/72920/140120261111572584.pdf#page=1"
+        "source_url": "https://japanir.jp/wp-content/uploads/2026/11/7292-20261111-01.pdf"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別実績と村上開明堂公式の業績サマリーを照合。2010〜2026年の通常配当ベースで減配なし。特別配当・株式分割による調整が必要な記載は確認できない。2008〜2009年の表示用一株配当が不足するため長期青枠にはしない。",
+      "note": "2008・2009年3月期は各10円。2010年に12円へ増配。 IR BANKの年度別実績と村上開明堂公式の業績サマリーを照合。特別配当・株式分割による調整が必要な記載は確認できない。",
       "sources": [
         {
           "kind": "dividend",
@@ -1732,12 +2026,18 @@
           "label": "村上開明堂公式 業績サマリー",
           "url": "https://www.murakami-kaimeido.co.jp/ir/summary/",
           "period": "配当の状況"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://www.murakami-kaimeido.co.jp/ir/library/securities/file/398/20110629_68_4_yukashokenhokokusho.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "7374": {
       "status": "reviewed",
-      "checked_at": "2026-08-19",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "medium",
       "history": {
@@ -1748,11 +2048,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 75
       },
       "forecast": {
         "year": "2027",
-        "value": 85
+        "month": 3,
+        "value": 85,
+        "announced_on": "2026-11-11",
+        "source_url": "https://japanir.jp/wp-content/uploads/2026/11/7374-20261111-01.pdf#page=1"
       },
       "note": "IR BANKで合併前の前身企業（2019年・2021年無配）と、2022年以降の現会社の履歴が分かれていることを確認。合併前後を同一会社の長期連続履歴とは扱わず、現会社として確認できる2022年以降のみを表示する。確認期間不足のため青枠にはしない。",
       "sources": [
@@ -1771,11 +2075,13 @@
       ]
     },
     "7438": {
-      "status": "partial_ok",
-      "checked_at": "2026-08-29",
+      "status": "reviewed",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "medium",
       "history": {
+        "2008": 13,
+        "2009": 13,
         "2010": 13,
         "2011": 13,
         "2012": 13.5,
@@ -1796,14 +2102,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 52
       },
       "forecast": {
         "year": "2027",
-        "value": 58
+        "month": 3,
+        "value": 58,
+        "announced_on": "2026-11-12",
+        "source_url": "https://www2.jpx.co.jp/disc/74380/140120261029559219.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKとコンドーテック公式の配当推移・決算資料を照合。2012年1月1日の1株→2株分割を反映して過去値を調整。2016年は上場20周年記念配当2円を除外し、通常配当20円として扱う。通常配当ベースで2010〜2026年に実質減配なし。2008〜2009年の表示用一株配当が不足するため長期青枠にはしない。",
+      "note": "2008〜2010年3月期は各26円。2012年の1株→2株を反映。 IR BANKとコンドーテック公式の配当推移・決算資料を照合。2012年1月1日の1株→2株分割を反映して過去値を調整。2016年は上場20周年記念配当2円を除外し、通常配当20円として扱う。",
       "sources": [
         {
           "kind": "dividend",
@@ -1822,12 +2132,18 @@
           "label": "コンドーテック公式 決算説明資料",
           "url": "https://www.kondotec.co.jp/ir/stocksinfo/files/pdf/meeting/setsumeisiryou20200624.pdf",
           "period": "配当推移・記念配当の確認"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E02804/ir/S0008P36.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "7483": {
       "status": "partial_ok",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -1851,11 +2167,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 110
       },
       "forecast": {
         "year": "2027",
-        "value": 110
+        "month": 3,
+        "value": 120,
+        "announced_on": "2026-10-30",
+        "source_url": "https://www2.jpx.co.jp/disc/74830/140120261030560969.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKとドウシシャ公式資料を照合。2013年4月1日の1株→2株株式分割を反映。2015年は創業40周年・新体制発足に伴う記念配当を除外し、通常配当30円として扱う。通常配当ベースで2010〜2026年に減配なし。2008〜2009年の表示用一株配当が不足するため、長期青枠にはしない。",
@@ -1875,11 +2195,13 @@
       ]
     },
     "7749": {
-      "status": "partial_ok",
-      "checked_at": "2026-08-29",
+      "status": "reviewed",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 25,
+        "2009": 25,
         "2010": 25,
         "2011": 25,
         "2012": 27.5,
@@ -1900,14 +2222,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 100
       },
       "forecast": {
         "year": "2027",
-        "value": 100
+        "month": 3,
+        "value": 100,
+        "announced_on": "2026-05-15",
+        "source_url": "https://www2.jpx.co.jp/disc/77490/140120260514535694.pdf"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの分割調整後履歴とメディキット公式資料を照合。2012年10月1日の1株→10株、2020年4月1日の1株→2株分割を反映。2023年3月期は年間100円のうち創立50周年記念配当30円を除外し、通常配当70円として扱う。通常配当ベースで2010〜2026年に減配なし。2008〜2009年の表示用一株配当が不足するため長期青枠にはしない。",
+      "note": "2008・2009年3月期は各500円。2012年と2020年の分割後は各25円。 IR BANKの分割調整後履歴とメディキット公式資料を照合。2012年10月1日の1株→10株、2020年4月1日の1株→2株分割を反映。2023年3月期は年間100円のうち創立50周年記念配当30円を除外し、通常配当70円として扱う。",
       "sources": [
         {
           "kind": "dividend",
@@ -1920,43 +2246,54 @@
           "label": "メディキット公式 四半期報告書",
           "url": "https://medikit.co.jp/ir/pdf/20240213%202024%E5%B9%B43%E6%9C%88%E6%9C%9F%E7%AC%AC3%E5%9B%9B%E5%8D%8A%E6%9C%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
           "period": "2023年3月期の普通配当70円・記念配当30円"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E02354/ir/S0003J9Q.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "7921": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "history": {
-        "2010": 25,
-        "2011": 24,
-        "2012": 24,
-        "2013": 20,
-        "2014": 20,
-        "2015": 35,
-        "2016": 50,
-        "2017": 50,
-        "2018": 50,
-        "2019": 50,
-        "2020": 54,
-        "2021": 54,
-        "2022": 54,
-        "2023": 70,
-        "2024": 80,
-        "2025": 90,
-        "2026": 120
+        "2010": 8.333333,
+        "2011": 8,
+        "2012": 8,
+        "2013": 6.666667,
+        "2014": 6.666667,
+        "2015": 11.666667,
+        "2016": 16.666667,
+        "2017": 16.666667,
+        "2018": 16.666667,
+        "2019": 16.666667,
+        "2020": 18,
+        "2021": 18,
+        "2022": 18,
+        "2023": 23.333333,
+        "2024": 26.666667,
+        "2025": 30,
+        "2026": 40
       },
       "actual_latest": {
         "year": "2026",
-        "value": 120
+        "month": 5,
+        "value": 40
       },
       "forecast": {
         "year": "2027",
-        "value": 180
+        "month": 5,
+        "value": 70,
+        "announced_on": "2026-12-25",
+        "source_url": "https://japanir.jp/wp-content/uploads/2026/12/7921-20261225-02.pdf#page=1",
+        "note": "2026年12月1日1→3分割後。中間分割前105円、期末35円"
       },
       "confirmed_real_cuts": 2,
       "confidence": "medium",
-      "note": "IR BANKの注記と会社開示を突合し、記念・特別配当を除外。通常配当ベースでは2011年・2013年に減配が残るため青枠にはしない。",
+      "note": "2026年12月の1株→3株の分割を反映。2026年3月期実績は40円、2027年3月期は中間105円÷3＋期末35円で70円の会社予想。",
       "sources": [
         {
           "kind": "dividend",
@@ -1979,11 +2316,13 @@
       ]
     },
     "9057": {
-      "status": "partial_ok",
-      "checked_at": "2026-08-29",
+      "status": "reviewed",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 16,
+        "2009": 16,
         "2010": 16,
         "2011": 16,
         "2012": 16,
@@ -2004,14 +2343,18 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 96
       },
       "forecast": {
         "year": "2027",
-        "value": 96
+        "month": 3,
+        "value": 96,
+        "announced_on": "2026-05-12",
+        "source_url": "https://www2.jpx.co.jp/disc/90570/081220260425510981_tse-acedjpsm-90570-20260425510981-ixbrl.htm"
       },
       "confirmed_real_cuts": 0,
-      "note": "IR BANKの年度別履歴と注記を確認。2015年は普通配当8円＋設立50周年記念配当2円の年間18円だったため、通常配当を16円へ補正。2010〜2026年の通常配当に減配なし。2008〜2009年の一株配当表示がないため長期青枠にはしない。",
+      "note": "2008〜2010年3月期は各16円。 IR BANKの年度別履歴と注記を確認。2015年は普通配当8円＋設立50周年記念配当2円の年間18円だったため、通常配当を16円へ補正。",
       "sources": [
         {
           "kind": "dividend",
@@ -2024,12 +2367,18 @@
           "label": "遠州トラック公式 決算短信",
           "url": "https://www.enshu-truck.co.jp/files/pdf/53/b7e451ca8f4e3719b0b38bbda0a8d02b.pdf",
           "period": "2015年普通配当・記念配当の照合"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://f.irbank.net/pdf/E04209/ir/S0003DZN.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "9069": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -2053,11 +2402,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 50
       },
       "forecast": {
         "year": "2027",
-        "value": 56
+        "month": 3,
+        "value": 60,
+        "announced_on": "2026-11-12",
+        "source_url": "https://www2.jpx.co.jp/disc/90690/140120261112575356.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの年度別実績を確認。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期確認済みの青枠にはしない。",
@@ -2072,7 +2425,7 @@
     },
     "9233": {
       "status": "partial_ok",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "medium",
       "history": {
@@ -2091,18 +2444,23 @@
         "2022": 28,
         "2023": 31,
         "2024": 37,
-        "2025": 44
+        "2025": 44,
+        "2026": 44
       },
       "actual_latest": {
-        "year": "2025",
+        "year": "2026",
+        "month": 9,
         "value": 44
       },
       "forecast": {
-        "year": "2026",
-        "value": 44
+        "year": "2027",
+        "month": 9,
+        "value": 44,
+        "announced_on": "2026-11-13",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/9233/20261113578783.pdf#page=1"
       },
       "confirmed_real_cuts": 1,
-      "note": "IR BANKの配当内訳を確認。2024年の年間44円は通常配当37円に記念配当7円を含むため、通常配当履歴では37円に補正。2025年実績44円、2026年予想44円。株式分割・過年度の一次資料照合が残るため長期青枠ではなく確認済み扱いとする。",
+      "note": "2011年に5円から3円に減配。2024年の普通配当は37円。2025年実績・2026年予想は各44円。",
       "sources": [
         {
           "kind": "dividend",
@@ -2120,7 +2478,7 @@
     },
     "9303": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "history": {
         "2010": 20,
@@ -2143,11 +2501,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 103
       },
       "forecast": {
         "year": "2027",
-        "value": 103
+        "month": 3,
+        "value": 103,
+        "announced_on": "2026-11-05",
+        "source_url": "https://fs2.magicalir.net/tdnet/2026/9303/20261105564950.pdf#page=1"
       },
       "confirmed_real_cuts": 1,
       "confidence": "high",
@@ -2175,7 +2537,7 @@
     },
     "9304": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "history": {
         "2010": 7.5,
@@ -2193,19 +2555,25 @@
         "2022": 17.5,
         "2023": 21.25,
         "2024": 25,
-        "2025": 35
+        "2025": 35,
+        "2026": 56
       },
       "actual_latest": {
-        "year": "2025",
-        "value": 35
+        "year": "2026",
+        "month": 3,
+        "value": 56
       },
       "forecast": {
-        "year": "2026",
-        "value": 45
+        "year": "2027",
+        "month": 3,
+        "value": 90,
+        "announced_on": "2026-11-09",
+        "source_url": "https://www.shibusawa.co.jp/wp-content/uploads/2026/11/20261109-01IR.pdf#page=1",
+        "note": "2025年10月1日1→4分割換算、2026年は24円＋32円"
       },
       "confirmed_real_cuts": 1,
       "confidence": "high",
-      "note": "IRBANKの分割調整値と公式配当情報を突合。2017年10月1日の1株→5株併合、2025年10月1日の1株→4株分割を調整。確認できた注記上、特別配当の明示はなく、通常配当ベースで2018年に12.5円→11.25円の減配が1回残るため青枠にはしない。2026年は実績35円相当、2027年予想45円相当として扱う。",
+      "note": "2025年10月の1株→4株の分割を反映。2018年に減配。2026年3月期実績は56円、2027年3月期予想は90円。",
       "sources": [
         {
           "kind": "dividend",
@@ -2222,10 +2590,12 @@
       ]
     },
     "9310": {
-      "status": "partial_ok",
-      "checked_at": "2026-08-29",
+      "status": "reviewed",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "history": {
+        "2008": 8.5,
+        "2009": 8.5,
         "2010": 8.5,
         "2011": 8.5,
         "2012": 9,
@@ -2246,15 +2616,19 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 43
       },
       "forecast": {
         "year": "2027",
-        "value": 43.5
+        "month": 3,
+        "value": 43.5,
+        "announced_on": "2026-11-12",
+        "source_url": "https://www.trancy.co.jp/content/wp-content/uploads/2026/11/7555b529eb834972e1fc3fae3a9a92a5.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
       "confidence": "high",
-      "note": "IRBANKの年度別配当表を確認。分割調整を含む2010〜2026年の表示値で減配なし。2008〜2009年の長期表示値が確認範囲外のため、青枠にはせず水色相当として扱う。",
+      "note": "2008〜2010年3月期は各8.5円。 IRBANKの年度別配当表を確認。",
       "sources": [
         {
           "kind": "dividend",
@@ -2267,12 +2641,18 @@
           "label": "日本トランスシティ IR",
           "url": "https://www.trancy.co.jp/ir/",
           "period": "会社開示"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://buffett-code-archives.s3.amazonaws.com/edinet_archives/9310-20090626-62DA406AD8.pdf#page=3",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "9368": {
       "status": "reviewed",
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -2296,11 +2676,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 34
       },
       "forecast": {
         "year": "2027",
-        "value": 38
+        "month": 3,
+        "value": 38,
+        "announced_on": "2026-10-29",
+        "source_url": "https://japanir.jp/wp-content/uploads/2026/10/9368-20261029-01.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
       "note": "2022年7月1日と2025年4月1日の各1株→2株の分割を反映。2019年の特別5円、2020年の特別6円、2021年の創業140周年記念2円（いずれも当時の額）を除外。現在の株数基準の普通配当は2022年13円→2023年21円、2025年31.50円→2026年34円。2010〜2026年3月期の比較範囲で減配0回。2008〜2009年3月期は確認対象外。",
@@ -2351,7 +2735,7 @@
     },
     "9687": {
       "status": "reviewed",
-      "checked_at": "2026-11-10",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -2375,11 +2759,16 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 60.333333333333336
       },
       "forecast": {
         "year": "2027",
-        "value": 64
+        "month": 3,
+        "value": 64,
+        "announced_on": "2026-10-30",
+        "source_url": "https://tdnet-pdf.kabutan.jp/20261030/140120261030560588.pdf#page=1",
+        "note": "2026年10月1日1→3分割後"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKとKSK公式資料を照合。2019年の創立45周年記念配当47円を除外し、通常配当47円として記録。2024年の創立50周年記念配当138円も除外し、普通配当88円として記録。通常配当ベースでは2010〜2026年に減配なし。ただし2008〜2009年は比較可能な一株配当が不足するため、長期（青）ではなく確認期間限定とする。 2026年10月1日の1株→3株分割後の株数基準に換算。期末64円（分割前192円相当）。前期実績181円÷3＝60.333333333333336円。既存普通配当履歴も同じ基準へ換算（過去全期の再監査ではない）。",
@@ -2414,10 +2803,12 @@
     },
     "9882": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
+        "2008": 4.75,
+        "2009": 3,
         "2010": 2.5,
         "2011": 4.5,
         "2012": 6,
@@ -2438,26 +2829,36 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 62
       },
       "forecast": {
         "year": "2027",
-        "value": 68
+        "month": 3,
+        "value": 68,
+        "announced_on": "2026-10-30",
+        "source_url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261027556509/010120261027556509.pdf"
       },
-      "confirmed_real_cuts": 0,
-      "note": "IR BANKの分割調整欄を確認。2010〜2026年の通常配当ベースで減配なし。2008〜2009年の表示用一株配当が不足するため、長期確認済みの青枠にはしない。",
+      "confirmed_real_cuts": 2,
+      "note": "2008〜2010年3月期は19円、12円、10円。2019年と2025年の1株→2株の分割を反映。 IR BANKの分割調整欄を確認。",
       "sources": [
         {
           "kind": "dividend",
           "label": "IR BANK 配当推移",
           "url": "https://irbank.net/9882/dividend",
           "period": "2010〜2027年"
+        },
+        {
+          "kind": "ir",
+          "label": "過年度の配当資料",
+          "url": "https://ircms.irstreet.com/contents/data_file.php?brand=145&data=114040&filename=pdf_file.pdf&template=1875#page=6",
+          "period": "2008・2009・2010年"
         }
       ]
     },
     "9960": {
       "status": "reviewed",
-      "checked_at": "2026-08-29",
+      "checked_at": "2026-12-27",
       "exclude_special_dividends": true,
       "confidence": "high",
       "history": {
@@ -2481,11 +2882,15 @@
       },
       "actual_latest": {
         "year": "2026",
+        "month": 3,
         "value": 128
       },
       "forecast": {
         "year": "2027",
-        "value": 128
+        "month": 3,
+        "value": 128,
+        "announced_on": "2026-11-10",
+        "source_url": "https://www2.jpx.co.jp/disc/99600/140120261106568069.pdf#page=1"
       },
       "confirmed_real_cuts": 0,
       "note": "IR BANKの年度別実績と東テク公式決算補足資料を照合。2024年4月1日の1株→3株分割を反映。2018年の東証一部指定記念配当5円、2025年の創立70周年記念配当7円を通常配当から除外。通常配当ベースでは2010〜2026年に減配なし。ただし2008〜2009年は比較可能な一株配当が不足するため、長期（青）ではなく確認期間限定とする。",
@@ -2532,14 +2937,6 @@
         "2024": 15,
         "2025": 22
       },
-      "actual_latest": {
-        "year": "2025",
-        "value": 22
-      },
-      "forecast": {
-        "year": "2026",
-        "value": 27
-      },
       "history_notes": {
         "2015": "2012年・2014年・2015年の株式分割をIR BANKの分割調整欄で反映。2014年から2015年の減少を通常配当の減配1回として扱う"
       },
@@ -2568,21 +2965,20 @@
         "2024": 14,
         "2025": 16
       },
-      "actual_latest": {
-        "year": "2026",
-        "value": 61
-      },
-      "forecast": {
-        "year": "2027",
-        "value": 66
-      },
       "history_notes": {
         "2024": "普通配当40円＋特別配当10円のうち普通配当のみ",
         "2026": "普通配当ベース。創業100周年記念配当を除外し、2026年1月1日の1:5分割後に調整"
       },
       "method": "IR BANK分割調整・通常配当再構成",
-      "status": "partial_ok",
-      "remaining_drops": [],
+      "status": "not_blue",
+      "remaining_drops": [
+        {
+          "from_year": "2023",
+          "to_year": "2024",
+          "from": 16,
+          "to": 14
+        }
+      ],
       "confirmed_real_cuts": 1,
       "confidence": "medium"
     },
@@ -2592,14 +2988,6 @@
         "2023": 48,
         "2024": 55,
         "2025": 65
-      },
-      "actual_latest": {
-        "year": "2026",
-        "value": 75
-      },
-      "forecast": {
-        "year": "2027",
-        "value": 85
       },
       "history_notes": {
         "2022": "合併後の現会社として確認できる最初の年度。合併前の前身企業とは連続判定しない"
@@ -2629,14 +3017,6 @@
         "2024": 27.5,
         "2025": 31.5,
         "2026": 34
-      },
-      "actual_latest": {
-        "year": "2026",
-        "value": 34
-      },
-      "forecast": {
-        "year": "2027",
-        "value": 38
       },
       "history_notes": {
         "2019": "特別配当を除いた普通配当",
@@ -2671,7 +3051,7 @@
         "2024": 15,
         "2025": 22
       },
-      "dividend": 22
+      "dividend": 27
     },
     "6648": {
       "div_by_year": {
@@ -2690,9 +3070,10 @@
         "2022": 16,
         "2023": 16,
         "2024": 14,
-        "2025": 16
+        "2025": 16,
+        "2026": 61
       },
-      "dividend": 61
+      "dividend": 66
     },
     "7374": {
       "div_by_year": {
@@ -2701,7 +3082,7 @@
         "2024": 55,
         "2025": 65
       },
-      "dividend": 75
+      "dividend": 85
     }
   }
 }
