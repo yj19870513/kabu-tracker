@@ -764,13 +764,16 @@ function dividendStability(s){
   const cuts=dividendCutCount(s,history);
   if(cuts>=2) return {key:longCoverage?"red":"red-partial", label:`減配${cuts}回${longCoverage?"":"（期間不足）"}・要注意`, history:history, cuts:cuts, coverage:longCoverage?"long":"partial"};
   if(cuts===1) return {key:longCoverage?"green":"amber", label:longCoverage?"減配1回":"減配1回（期間不足）", history:history, cuts:cuts, coverage:longCoverage?"long":"partial"};
+  // 初配当までの無配年はグラフに残し、配当の継続期間は初配当から数える。
+  const firstPaid=history.findIndex(x=>x.value>0);
+  const paidYears=firstPaid<0?0:history.length-firstPaid;
+  if(paidYears<DIV_MIN_YEARS) return {key:"short", label:"確認不足（10年未満）", history, cuts, coverage:"short", paidYears};
   const reviewStatus=(source&&source.status)|| (review&&review.status);
   const sourceReviewed=source&&source.status==="reviewed";
   if(longCoverage && (reviewStatus==="blue_ok"||sourceReviewed) && cuts===0) return {key:"blue", label:(source||review).method?"減配なし（調整後）":"減配なし", history:history, cuts:cuts, coverage:"long"};
   // partial_ok は「2010年以降の確認済み・2008〜2009年は未確認」を意味する。
   // これを確認中へ落とすと、確認済みの銘柄まで枠なし表示になるため、水色へ分類する。
   if(midCoverage && (reviewStatus==="blue_ok"||reviewStatus==="partial_ok"||sourceReviewed) && cuts===0) return {key:"aqua", label:"減配なし（2010年以降）", history:history, cuts:cuts, coverage:"partial"};
-  if(history.length<DIV_MIN_YEARS) return {key:"short", label:"確認不足（10年未満）", history:history, cuts:cuts, coverage:"short"};
   return {key:"pending", label:"調整確認中（減配判定保留）", history:history, cuts:cuts, coverage:"partial"};
 }
 function dividendStabilityReason(s, st){
@@ -778,9 +781,10 @@ function dividendStabilityReason(s, st){
   const first=h.length?Number(h[0].year.slice(0,4)):null;
   if(String(s.code)==="1343" || (source&&source.status==="not_applicable")) return "ETFの分配金のため、一般企業の減配判定対象外";
   if(!source&&!review) return "出典付きの調整データが未登録";
-  if(st&&st.key==="pause"&&st.pause) return `${st.pause.from}〜${st.pause.to}年の${st.pause.years}年間が無配。減配回数とは別に配当中断として要注意`;
+  if(st&&st.key==="pause"&&st.pause) return `${st.pause.from}〜${st.pause.to}年の${st.pause.years}年間が無配。確認期間の減配は${st.cuts}回`;
   if(st&&st.key==="pending"&&st.coverage==="conflict") return `グラフの減少回数（${st.audit.computed}回）と調査メモ（${st.audit.declared}回）が不一致。確認が終わるまで判定保留`;
   if(h.length<2) return "比較できる配当履歴が不足";
+  if(st&&st.key==="short"&&st.paidYears<h.length) return `初配当から${st.paidYears}年分で、10年未満`;
   if(st&&st.key==="short") return `確認できる履歴が${h.length}年分で、10年未満`;
   if(first!==null&&first>2009) return `確認開始が${first}年で、2008〜2009年が未確認`;
   if(source&&source.confidence&&source.confidence!=="high") return `調整根拠の信頼度が「${source.confidence}」`;
@@ -794,6 +798,7 @@ function dividendVerificationLabel(s, st){
   if(st&&st.key==="pending") return "調整確認保留";
   if(st&&st.key==="short"){
     const h=st.history||[];
+    if(st.paidYears>0 && st.paidYears<h.length) return `初配当は${h[h.length-st.paidYears].year}年`;
     return h.length ? `確認期間限定（${h[0].year.slice(0,4)}年以降）` : "確認期間不足";
   }
   if(st&&st.key==="aqua") return "通常配当・分割確認済み（2010年以降）";
@@ -801,11 +806,12 @@ function dividendVerificationLabel(s, st){
   if(st&&(st.key==="green"||st.key==="amber"||st.key==="red"||st.key==="red-partial"||st.key==="pause")) return "減配・配当中断履歴確認済み";
   return source ? "個別確認済み" : "確認用リンク";
 }
-function dividendGaps(history){
+function dividendGaps(history, shortPeriods={}){
   if(!history||history.length<2) return [];
   const gaps=[];
   for(let i=1;i<history.length;i++){
     const a=Number(history[i-1].year), b=Number(history[i].year);
+    if(b-a===2 && shortPeriods[a+1]) continue;
     if(Number.isFinite(a)&&Number.isFinite(b)&&b-a>1) gaps.push(`${a+1}〜${b-1}年`);
   }
   return gaps;
@@ -861,9 +867,11 @@ function dividendHistoryCard(s){
   if(!h.length) return `<div class=\"divtrend\"><div class=\"divtrend-head\"><span class=\"divtrend-label\">配当推移</span><span>確認不足</span></div></div>`;
   const mark={blue:"◆",aqua:"◇",green:"●",amber:"▲",red:"■","red-partial":"■",pause:"■",pending:"□",short:"□"}[st.key]||"□";
   const reason=(st.key==="pending"||st.key==="short"||st.key==="pause")?`<div class=\"divtrend-reason\">理由：${dividendStabilityReason(s,st)}</div>`:"";
-  const gaps=dividendGaps(h);
+  const gaps=dividendGaps(h,source?.short_periods);
+  const shortPeriods=Object.entries(source?.short_periods||{}).map(([y,m])=>`${y}年（${m}か月決算）`).join("、");
+  const excluded=shortPeriods?`<div class="divtrend-reason">年額比較から除外 ${shortPeriods}</div>`:"";
   const gapHtml=gaps.length?`<div class=\"divtrend-gap\">⚠ 欠落年：${gaps.join("、")}</div>`:"";
-  return `<div class=\"divtrend\"><div class=\"divtrend-head\"><span class=\"divtrend-label b-${st.key}\">${mark} ${st.label}</span><span>${basisLabel}${h.length}年分</span></div><div class=\"divtrend-verify\">${dividendVerificationLabel(s,st)}</div>${dividendSparkline(h,color)}<div class=\"divtrend-foot\"><span>${h[0].year.slice(0,4)}年 ${divFmt(h[0].value)}円</span><span>${h[h.length-1].year.slice(0,4)}年 ${divFmt(h[h.length-1].value)}円</span></div>${gapHtml}${reason}</div>`;
+  return `<div class=\"divtrend\"><div class=\"divtrend-head\"><span class=\"divtrend-label b-${st.key}\">${mark} ${st.label}</span><span>${basisLabel}${h.length}年分</span></div><div class=\"divtrend-verify\">${dividendVerificationLabel(s,st)}</div>${dividendSparkline(h,color)}<div class=\"divtrend-foot\"><span>${h[0].year.slice(0,4)}年 ${divFmt(h[0].value)}円</span><span>${h[h.length-1].year.slice(0,4)}年 ${divFmt(h[h.length-1].value)}円</span></div>${gapHtml}${excluded}${reason}</div>`;
 }
 function isGrowingDividend(s){
   // 過去10年で概ね増配基調か（成長企業は過去平均が低いので「割安」に見えてしまうため区別する）
@@ -2217,7 +2225,7 @@ function reviewDividend(s){
     return {stop:"普通配当の減配歴あり",label:`減配${st.cuts}回${first?`（${first}〜${end}年）`:""}`};
   }
   if(st.key==="blue"||st.key==="aqua"){
-    if(!dividendGaps(st.history).length) return {label:`減配なし（${first}〜${end}年）`};
+    if(!dividendGaps(st.history,window.DIV_SOURCES?.[s.code]?.short_periods).length) return {label:`減配なし（${first}〜${end}年）`};
     return {stop:"普通配当の履歴に欠落年あり",label:"配当要確認"};
   }
   return {stop:st.coverage==="not_applicable"?"ETF分配金・別途確認":"普通配当の履歴を確認",label:st.label};
@@ -2747,9 +2755,12 @@ function enhanceModal(code){
     const color={blue:"#0b3d91",aqua:"#007f9e",green:"#2f8f3e",amber:"#b86b00",red:"#c6283d","red-partial":"#c6283d",pause:"#c6283d",pending:"#687384",short:"#9aa3b2"}[st.key]||"#9aa3b2";
     const basisNote=src&&src.exclude_special_dividends?"記念配当・特別配当を除いた通常配当ベースです。":"株式分割の影響を含むデータです。";
     const notesHtml=Object.entries(notes).map(([y,n])=>`<li>${y}年：${n}</li>`).join("");
-    const gaps=dividendGaps(h);
+    const gaps=dividendGaps(h,src?.short_periods);
     const gapHtml=gaps.length?`<div class="divtrend-gap">⚠ 欠落年：${gaps.join("、")}</div>`:"";
     if(gapHtml) html+=gapHtml;
+    for(const [year,months] of Object.entries(src?.short_periods||{})){
+      html+=`<p>${year}年は${months}か月決算のため、年額比較から除外しています。</p>`;
+    }
     html+=`<h3>配当推移（${h[0].year.slice(0,4)}〜${h[h.length-1].year.slice(0,4)}年）</h3><div class=\"divtrend\"><div class=\"divtrend-head\"><span class=\"divtrend-label b-${st.key}\">${st.label}</span><span>${src&&src.exclude_special_dividends?"通常配当ベース・":""}${h.length}年分</span></div>${dividendSparkline(h,color)}</div><div class=\"tblwrap\"><table class=\"divtable\"><thead><tr><th>年度</th><th style=\"text-align:right\">${src&&src.exclude_special_dividends?"通常配当（1株）":"確定配当（1株）"}</th></tr></thead><tbody>${rows}</tbody></table></div><p class=\"kome\">${basisNote} 配当の増減は、必要に応じて下の調査メモも確認してください。</p>${notesHtml?`<ul class=\"kome\">${notesHtml}</ul>`:""}`;
   }
   if (html) $("modal").insertAdjacentHTML("beforeend", html);
@@ -2806,4 +2817,5 @@ function enhanceModal(code){
 </script>
 </body>
 </html>
+
 
