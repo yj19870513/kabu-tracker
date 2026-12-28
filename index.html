@@ -221,6 +221,7 @@
   .modal { max-width:640px; margin:0 auto; background:var(--card); border:none; border-radius:22px; padding:28px; box-shadow:0 30px 70px rgba(0,0,0,.18); }
   .modal.sim-modal { max-width:980px; }
   .modal h2 { font-size:19px; font-weight:700; letter-spacing:-.01em; }
+  .modal h2 .badge { display:inline-block; font-size:12px; vertical-align:middle; white-space:nowrap; }
   .modal h3 { font-size:14px; margin:18px 0 7px; color:#3a3a3c; border-bottom:1px solid var(--line); padding-bottom:5px; }
   .modal .close { float:right; cursor:pointer; font-size:20px; color:var(--muted); }
   .tagbtns { display:flex; gap:8px; margin:10px 0; }
@@ -1477,6 +1478,12 @@ function bcReviewPanel(code){
   </div><div class="bc-review-meta"><label>確認日<input id="bc_date_${code}" type="date" value="${r.date||""}"></label><label>メモ<textarea id="bc_note_${code}" placeholder="例：利回りは過去3年の高め、PERは中間、PBRは低め">${r.note||""}</textarea></label></div><button class="btn sub" style="margin-top:8px" onclick="saveBcReview('${code}')">確認記録を保存</button></div>`;
 }
 /* ---------- モーダル ---------- */
+function gakuchoDetailBadge(s){
+  if(!GAKUCHO_LOADED) return '<span class="badge">学長紹介・確認不可</span>';
+  return isGakuchoIntro(s)
+    ? '<span class="badge badge-gakucho">学長紹介あり</span>'
+    : '<span class="badge">学長紹介なし</span>';
+}
 function openModal(code){
   const s = DATA.stocks.find(x=>x.code===code); if(!s) return;
   const e = eff(s), y=yieldOf(s), sc=qualityScore(s), p=pos52(s);
@@ -1491,7 +1498,7 @@ function openModal(code){
   const holdNote=LS.get("review_wait_note_"+code,"");
   $("modal").innerHTML = `
     <span class="close" onclick="closeModal()">✕</span>
-    <h2>${s.name} <span style="color:var(--muted);font-size:13px">${code}｜${authoritativeSector(s)}</span> <a class="badge buffett-badge" href="https://www.buffett-code.com/company/${code}/stockprice" target="_blank" rel="noopener" title="バフェット・コードの株価・指標ページを開く">BC株価 ↗</a></h2>
+    <h2>${s.name} <span style="color:var(--muted);font-size:13px">${code}｜${authoritativeSector(s)}</span> ${gakuchoDetailBadge(s)} <a class="badge buffett-badge" href="https://www.buffett-code.com/company/${code}/stockprice" target="_blank" rel="noopener" title="バフェット・コードの株価・指標ページを開く">BC株価 ↗</a></h2>
     <div style="margin-top:4px"><span class="price" style="font-size:22px">${yen(e.price)}</span>
 </div>${dividendYieldPanel(s,true)}${dividendBreakdownHtml(s)}${dataDateHtml(s)}
     <div class="tagbtns">
