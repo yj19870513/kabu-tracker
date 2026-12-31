@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 23:56",
- "vix": 18.17,
- "vix_updated": "2026-12-31 23:56",
+ "updated": "2027-01-01 02:03",
+ "vix": 18.57,
+ "vix_updated": "2027-01-01 02:03",
  "stocks": [
   {
    "code": "1343",
@@ -117,7 +117,7 @@
    "ma25": 1813.72,
    "ma75": 1808.45,
    "div_warning": null,
-   "avg_yield_10y": 4.55,
+   "avg_yield_10y": 4.61,
    "avg_per_10y": null,
    "avg_pbr_10y": null,
    "hist_years_used": 10,
@@ -218,7 +218,8 @@
     "2022": 29.5,
     "2023": 31.75,
     "2024": 34.75,
-    "2025": 43.88
+    "2025": 43.88,
+    "2026": 45.75
    },
    "dividend_raw_yahoo": 46.25,
    "dividend": 46.5,
@@ -333,9 +334,9 @@
    "ma25": 1194.1,
    "ma75": 1213.32,
    "div_warning": null,
-   "avg_yield_10y": 2.44,
-   "avg_per_10y": 18.76,
-   "avg_pbr_10y": 2.46,
+   "avg_yield_10y": 2.58,
+   "avg_per_10y": 18.27,
+   "avg_pbr_10y": 2.44,
    "hist_years_used": 10,
    "name": "ショーボンドホールディングス"
   },
@@ -434,7 +435,8 @@
     "2022": 90.0,
     "2023": 110.0,
     "2024": 123.0,
-    "2025": 135.0
+    "2025": 135.0,
+    "2026": 144.0
    },
    "dividend_raw_yahoo": 146.0,
    "dividend": 145.0,
@@ -567,8 +569,8 @@
    "ma75": 3394.73,
    "div_warning": null,
    "avg_yield_10y": 4.72,
-   "avg_per_10y": 9.62,
-   "avg_pbr_10y": 1.08,
+   "avg_per_10y": 9.6,
+   "avg_pbr_10y": 1.06,
    "hist_years_used": 10,
    "name": "積水ハウス"
   },
@@ -798,9 +800,9 @@
    "ma25": 1984.76,
    "ma75": 1950.98,
    "div_warning": null,
-   "avg_yield_10y": 3.1,
-   "avg_per_10y": 12.84,
-   "avg_pbr_10y": 1.03,
+   "avg_yield_10y": 3.15,
+   "avg_per_10y": 14.57,
+   "avg_pbr_10y": 1.1,
    "hist_years_used": 10,
    "name": "日東富士製粉"
   },
@@ -1030,7 +1032,7 @@
    "ma25": 1676.96,
    "ma75": 1689.51,
    "div_warning": null,
-   "avg_yield_10y": 4.71,
+   "avg_yield_10y": 4.58,
    "avg_per_10y": 13.82,
    "avg_pbr_10y": 1.26,
    "hist_years_used": 10,
@@ -1131,7 +1133,8 @@
     "2022": 30.0,
     "2023": 37.0,
     "2024": 55.0,
-    "2025": 80.0
+    "2025": 80.0,
+    "2026": 100.0
    },
    "dividend_raw_yahoo": 110.0,
    "dividend": 110.0,
@@ -1246,9 +1249,9 @@
    "ma25": 3335.6,
    "ma75": 3284.93,
    "div_warning": null,
-   "avg_yield_10y": 1.59,
-   "avg_per_10y": 15.13,
-   "avg_pbr_10y": 0.97,
+   "avg_yield_10y": 1.82,
+   "avg_per_10y": 15.96,
+   "avg_pbr_10y": 1.02,
    "hist_years_used": 10,
    "name": "サンエー"
   },
@@ -1478,7 +1481,7 @@
    "ma25": 1920.47,
    "ma75": 1816.45,
    "div_warning": null,
-   "avg_yield_10y": 3.8,
+   "avg_yield_10y": 3.98,
    "avg_per_10y": 9.11,
    "avg_pbr_10y": 1.11,
    "hist_years_used": 10,
@@ -1579,7 +1582,8 @@
     "2022": 60.0,
     "2023": 80.0,
     "2024": 90.0,
-    "2025": 90.0
+    "2025": 90.0,
+    "2026": 125.0
    },
    "dividend_raw_yahoo": 140.0,
    "dividend": 140.0,
@@ -1711,9 +1715,9 @@
    "ma25": 3243.27,
    "ma75": 3070.78,
    "div_warning": null,
-   "avg_yield_10y": 3.08,
-   "avg_per_10y": 9.16,
-   "avg_pbr_10y": 1.35,
+   "avg_yield_10y": 3.35,
+   "avg_per_10y": 10.0,
+   "avg_pbr_10y": 1.33,
    "hist_years_used": 10,
    "name": "あいホールディングス"
   },
@@ -1812,7 +1816,8 @@
     "2022": 19.5,
     "2023": 24.0,
     "2024": 28.0,
-    "2025": 34.0
+    "2025": 34.0,
+    "2026": 40.0
    },
    "dividend_raw_yahoo": 44.0,
    "dividend": 44.0,
@@ -1944,9 +1949,9 @@
    "ma25": 899.12,
    "ma75": 888.61,
    "div_warning": null,
-   "avg_yield_10y": 4.11,
-   "avg_per_10y": 8.91,
-   "avg_pbr_10y": 0.87,
+   "avg_yield_10y": 4.12,
+   "avg_per_10y": 9.11,
+   "avg_pbr_10y": 0.9,
    "hist_years_used": 10,
    "name": "野村不動産ホールディングス"
   },
@@ -2045,7 +2050,8 @@
     "2022": 28.0,
     "2023": 28.0,
     "2024": 45.0,
-    "2025": 50.0
+    "2025": 50.0,
+    "2026": 50.0
    },
    "dividend_raw_yahoo": 50.0,
    "dividend": 50.0,
@@ -2160,9 +2166,9 @@
    "ma25": 1222.32,
    "ma75": 1256.09,
    "div_warning": null,
-   "avg_yield_10y": 2.13,
-   "avg_per_10y": 9.93,
-   "avg_pbr_10y": 0.89,
+   "avg_yield_10y": 2.39,
+   "avg_per_10y": 11.1,
+   "avg_pbr_10y": 0.88,
    "hist_years_used": 10,
    "name": "あさひ"
   },
@@ -2263,7 +2269,8 @@
     "2022": 130.0,
     "2023": 140.0,
     "2024": 160.0,
-    "2025": 180.0
+    "2025": 180.0,
+    "2026": 200.0
    },
    "dividend_raw_yahoo": 240.0,
    "dividend": 220.0,
@@ -2395,9 +2402,9 @@
    "ma25": 5045.4,
    "ma75": 4829.25,
    "div_warning": null,
-   "avg_yield_10y": 5.01,
-   "avg_per_10y": 21.89,
-   "avg_pbr_10y": 1.55,
+   "avg_yield_10y": 5.02,
+   "avg_per_10y": 19.09,
+   "avg_pbr_10y": 1.59,
    "hist_years_used": 10,
    "name": "SRAホールディングス"
   },
@@ -2496,7 +2503,8 @@
     "2022": 37.0,
     "2023": 44.0,
     "2024": 46.0,
-    "2025": 48.0
+    "2025": 48.0,
+    "2026": 50.0
    },
    "dividend_raw_yahoo": 52.0,
    "dividend": 52.0,
@@ -2628,9 +2636,9 @@
    "ma25": 1267.45,
    "ma75": 1262.03,
    "div_warning": null,
-   "avg_yield_10y": 1.85,
-   "avg_per_10y": 19.04,
-   "avg_pbr_10y": 3.41,
+   "avg_yield_10y": 1.97,
+   "avg_per_10y": 17.55,
+   "avg_pbr_10y": 3.09,
    "hist_years_used": 10,
    "name": "コムチュア"
   },
@@ -2841,7 +2849,7 @@
    "ma25": 1380.22,
    "ma75": 1418.24,
    "div_warning": null,
-   "avg_yield_10y": 1.49,
+   "avg_yield_10y": 1.46,
    "avg_per_10y": 21.79,
    "avg_pbr_10y": 4.82,
    "hist_years_used": 10,
@@ -2944,7 +2952,8 @@
     "2022": 24.0,
     "2023": 40.0,
     "2024": 40.0,
-    "2025": 40.0
+    "2025": 40.0,
+    "2026": 44.0
    },
    "dividend_raw_yahoo": 59.0,
    "dividend": 70.0,
@@ -3076,9 +3085,9 @@
    "ma25": 1388.08,
    "ma75": 1419.7,
    "div_warning": null,
-   "avg_yield_10y": 3.63,
-   "avg_per_10y": 8.69,
-   "avg_pbr_10y": 0.59,
+   "avg_yield_10y": 3.74,
+   "avg_per_10y": 9.29,
+   "avg_pbr_10y": 0.64,
    "hist_years_used": 10,
    "name": "住友精化"
   },
@@ -3177,7 +3186,8 @@
     "2022": 80.0,
     "2023": 80.0,
     "2024": 85.0,
-    "2025": 100.0
+    "2025": 100.0,
+    "2026": 100.0
    },
    "dividend_raw_yahoo": 100.0,
    "dividend": 100.0,
@@ -3309,9 +3319,9 @@
    "ma25": 2513.56,
    "ma75": 2532.77,
    "div_warning": null,
-   "avg_yield_10y": 4.39,
-   "avg_per_10y": 10.3,
-   "avg_pbr_10y": 0.69,
+   "avg_yield_10y": 4.54,
+   "avg_per_10y": 12.54,
+   "avg_pbr_10y": 0.75,
    "hist_years_used": 10,
    "name": "東ソー"
   },
@@ -3410,7 +3420,8 @@
     "2022": 16.0,
     "2023": 18.0,
     "2024": 20.0,
-    "2025": 20.0
+    "2025": 20.0,
+    "2026": 40.0
    },
    "dividend_raw_yahoo": 40.0,
    "dividend": 40.0,
@@ -3542,9 +3553,9 @@
    "ma25": 1292.6,
    "ma75": 1236.52,
    "div_warning": null,
-   "avg_yield_10y": 2.39,
-   "avg_per_10y": 10.1,
-   "avg_pbr_10y": 0.6,
+   "avg_yield_10y": 2.51,
+   "avg_per_10y": 10.95,
+   "avg_pbr_10y": 0.64,
    "hist_years_used": 10,
    "name": "高圧ガス工業"
   },
@@ -3645,7 +3656,8 @@
     "2022": 108.0,
     "2023": 109.0,
     "2024": 112.0,
-    "2025": 126.0
+    "2025": 126.0,
+    "2026": 138.0
    },
    "dividend_raw_yahoo": 144.0,
    "dividend": 144.0,
@@ -3777,9 +3789,9 @@
    "ma25": 4065.8,
    "ma75": 4182.07,
    "div_warning": null,
-   "avg_yield_10y": 3.41,
-   "avg_per_10y": 15.3,
-   "avg_pbr_10y": 1.28,
+   "avg_yield_10y": 3.57,
+   "avg_per_10y": 14.91,
+   "avg_pbr_10y": 1.29,
    "hist_years_used": 10,
    "name": "アイカ工業"
   },
@@ -3880,7 +3892,8 @@
     "2022": 8.5,
     "2023": 11.0,
     "2024": 12.0,
-    "2025": 24.0
+    "2025": 24.0,
+    "2026": 26.0
    },
    "dividend_raw_yahoo": 28.0,
    "dividend": 28.0,
@@ -4012,9 +4025,9 @@
    "ma25": 628.72,
    "ma75": 660.15,
    "div_warning": null,
-   "avg_yield_10y": 1.51,
-   "avg_per_10y": 14.48,
-   "avg_pbr_10y": 1.71,
+   "avg_yield_10y": 1.8,
+   "avg_per_10y": 14.41,
+   "avg_pbr_10y": 1.7,
    "hist_years_used": 10,
    "name": "プレステージ・インターナショナル"
   },
@@ -4115,7 +4128,8 @@
     "2022": 64.0,
     "2023": 64.0,
     "2024": 85.0,
-    "2025": 136.0
+    "2025": 136.0,
+    "2026": 147.0
    },
    "dividend_raw_yahoo": 158.0,
    "dividend": 158.0,
@@ -4247,9 +4261,9 @@
    "ma25": 4017.08,
    "ma75": 3875.02,
    "div_warning": null,
-   "avg_yield_10y": 2.49,
-   "avg_per_10y": 12.11,
-   "avg_pbr_10y": 0.87,
+   "avg_yield_10y": 2.63,
+   "avg_per_10y": 11.62,
+   "avg_pbr_10y": 0.88,
    "hist_years_used": 10,
    "name": "ツムラ"
   },
@@ -4479,7 +4493,7 @@
    "ma25": 870.27,
    "ma75": 864.44,
    "div_warning": null,
-   "avg_yield_10y": 4.85,
+   "avg_yield_10y": 4.74,
    "avg_per_10y": 11.72,
    "avg_pbr_10y": 2.38,
    "hist_years_used": 10,
@@ -4580,7 +4594,8 @@
     "2022": 22.0,
     "2023": 25.0,
     "2024": 26.0,
-    "2025": 42.0
+    "2025": 42.0,
+    "2026": 64.0
    },
    "dividend_raw_yahoo": 70.0,
    "dividend": 80.0,
@@ -4712,9 +4727,9 @@
    "ma25": 1903.56,
    "ma75": 1923.33,
    "div_warning": null,
-   "avg_yield_10y": 2.65,
-   "avg_per_10y": 11.69,
-   "avg_pbr_10y": 1.53,
+   "avg_yield_10y": 2.76,
+   "avg_per_10y": 12.01,
+   "avg_pbr_10y": 1.64,
    "hist_years_used": 10,
    "name": "クレスコ"
   },
@@ -4815,7 +4830,8 @@
     "2022": 50.0,
     "2023": 70.0,
     "2024": 100.0,
-    "2025": 100.0
+    "2025": 100.0,
+    "2026": 135.0
    },
    "dividend_raw_yahoo": 140.0,
    "dividend": 140.0,
@@ -4930,8 +4946,8 @@
    "ma25": 3125.0,
    "ma75": 3149.81,
    "div_warning": null,
-   "avg_yield_10y": 2.34,
-   "avg_per_10y": 14.17,
+   "avg_yield_10y": 2.47,
+   "avg_per_10y": 13.72,
    "avg_pbr_10y": 1.04,
    "hist_years_used": 10,
    "name": "アルファシステムズ"
@@ -5031,7 +5047,8 @@
     "2022": 37.5,
     "2023": 48.5,
     "2024": 60.5,
-    "2025": 61.0
+    "2025": 61.0,
+    "2026": 68.0
    },
    "dividend_raw_yahoo": 64.0,
    "dividend": 70.0,
@@ -5163,9 +5180,9 @@
    "ma25": 1772.84,
    "ma75": 1837.99,
    "div_warning": null,
-   "avg_yield_10y": 3.62,
-   "avg_per_10y": 9.83,
-   "avg_pbr_10y": 1.65,
+   "avg_yield_10y": 3.65,
+   "avg_per_10y": 10.96,
+   "avg_pbr_10y": 1.67,
    "hist_years_used": 10,
    "name": "JFEシステムズ"
   },
@@ -5395,7 +5412,7 @@
    "ma25": 4296.55,
    "ma75": 4063.12,
    "div_warning": null,
-   "avg_yield_10y": 4.3,
+   "avg_yield_10y": 4.26,
    "avg_per_10y": 17.68,
    "avg_pbr_10y": 0.93,
    "hist_years_used": 10,
@@ -5498,7 +5515,8 @@
     "2022": 30.0,
     "2023": 30.0,
     "2024": 40.0,
-    "2025": 40.0
+    "2025": 40.0,
+    "2026": 40.0
    },
    "dividend_raw_yahoo": 50.0,
    "dividend": 40.0,
@@ -5630,9 +5648,9 @@
    "ma25": 1252.76,
    "ma75": 1297.35,
    "div_warning": null,
-   "avg_yield_10y": 3.7,
-   "avg_per_10y": 12.18,
-   "avg_pbr_10y": 0.55,
+   "avg_yield_10y": 3.55,
+   "avg_per_10y": 12.02,
+   "avg_pbr_10y": 0.58,
    "hist_years_used": 10,
    "name": "クニミネ工業"
   },
@@ -5733,7 +5751,8 @@
     "2022": 50.0,
     "2023": 70.0,
     "2024": 90.0,
-    "2025": 115.0
+    "2025": 115.0,
+    "2026": 125.0
    },
    "dividend_raw_yahoo": 130.0,
    "dividend": 125.0,
@@ -5865,9 +5884,9 @@
    "ma25": 3759.0,
    "ma75": 3893.53,
    "div_warning": null,
-   "avg_yield_10y": 2.45,
-   "avg_per_10y": 11.3,
-   "avg_pbr_10y": 0.91,
+   "avg_yield_10y": 2.53,
+   "avg_per_10y": 11.4,
+   "avg_pbr_10y": 0.98,
    "hist_years_used": 10,
    "name": "マルゼン"
   },
@@ -5964,7 +5983,8 @@
     "2022": 62.0,
     "2023": 62.0,
     "2024": 62.0,
-    "2025": 62.0
+    "2025": 62.0,
+    "2026": 62.0
    },
    "dividend_raw_yahoo": 62.0,
    "dividend": 62.0,
@@ -6096,9 +6116,9 @@
    "ma25": 1217.44,
    "ma75": 1264.89,
    "div_warning": null,
-   "avg_yield_10y": 3.94,
-   "avg_per_10y": 25.43,
-   "avg_pbr_10y": 1.34,
+   "avg_yield_10y": 4.06,
+   "avg_per_10y": 33.1,
+   "avg_pbr_10y": 1.36,
    "hist_years_used": 10,
    "name": "アサンテ"
   },
@@ -6197,7 +6217,8 @@
     "2022": 34.0,
     "2023": 36.0,
     "2024": 40.0,
-    "2025": 55.0
+    "2025": 55.0,
+    "2026": 60.0
    },
    "dividend_raw_yahoo": 63.0,
    "dividend": 65.0,
@@ -6329,9 +6350,9 @@
    "ma25": 1293.92,
    "ma75": 1347.36,
    "div_warning": null,
-   "avg_yield_10y": 4.12,
-   "avg_per_10y": 13.17,
-   "avg_pbr_10y": 0.81,
+   "avg_yield_10y": 4.3,
+   "avg_per_10y": 13.4,
+   "avg_pbr_10y": 0.9,
    "hist_years_used": 10,
    "name": "アイチコーポレーション"
   },
@@ -6430,7 +6451,8 @@
     "2022": 68.0,
     "2023": 98.0,
     "2024": 158.0,
-    "2025": 200.0
+    "2025": 200.0,
+    "2026": 210.0
    },
    "dividend_raw_yahoo": 320.0,
    "dividend": 245.0,
@@ -6545,9 +6567,9 @@
    "ma25": 7042.0,
    "ma75": 7299.87,
    "div_warning": null,
-   "avg_yield_10y": 2.6,
-   "avg_per_10y": 9.47,
-   "avg_pbr_10y": 1.35,
+   "avg_yield_10y": 2.79,
+   "avg_per_10y": 9.98,
+   "avg_pbr_10y": 1.43,
    "hist_years_used": 10,
    "name": "竹内製作所"
   },
@@ -6777,9 +6799,9 @@
    "ma25": 3059.56,
    "ma75": 3087.81,
    "div_warning": null,
-   "avg_yield_10y": 2.41,
-   "avg_per_10y": 8.08,
-   "avg_pbr_10y": 0.76,
+   "avg_yield_10y": 2.37,
+   "avg_per_10y": 8.87,
+   "avg_pbr_10y": 0.9,
    "hist_years_used": 10,
    "name": "鈴木"
   },
@@ -7009,9 +7031,9 @@
    "ma25": 2758.84,
    "ma75": 2769.18,
    "div_warning": null,
-   "avg_yield_10y": 3.35,
+   "avg_yield_10y": 3.31,
    "avg_per_10y": 8.59,
-   "avg_pbr_10y": 0.67,
+   "avg_pbr_10y": 0.71,
    "hist_years_used": 10,
    "name": "愛知時計電機"
   },
@@ -7110,7 +7132,8 @@
     "2022": 32.0,
     "2023": 36.0,
     "2024": 36.0,
-    "2025": 36.0
+    "2025": 36.0,
+    "2026": 36.0
    },
    "dividend_raw_yahoo": 36.0,
    "dividend": 36.0,
@@ -7242,9 +7265,9 @@
    "ma25": 599.76,
    "ma75": 639.19,
    "div_warning": null,
-   "avg_yield_10y": 3.5,
-   "avg_per_10y": 13.02,
-   "avg_pbr_10y": 0.58,
+   "avg_yield_10y": 3.68,
+   "avg_per_10y": 12.49,
+   "avg_pbr_10y": 0.56,
    "hist_years_used": 10,
    "name": "ニホンフラッシュ"
   },
@@ -7474,7 +7497,7 @@
    "ma25": 2471.14,
    "ma75": 2514.79,
    "div_warning": null,
-   "avg_yield_10y": 2.96,
+   "avg_yield_10y": 3.04,
    "avg_per_10y": 8.26,
    "avg_pbr_10y": 0.48,
    "hist_years_used": 10,
@@ -7575,7 +7598,8 @@
     "2022": 40.0,
     "2023": 55.0,
     "2024": 86.0,
-    "2025": 94.0
+    "2025": 94.0,
+    "2026": 104.0
    },
    "dividend_raw_yahoo": 105.0,
    "dividend": 105.0,
@@ -7707,9 +7731,9 @@
    "ma25": 2259.6,
    "ma75": 2232.22,
    "div_warning": null,
-   "avg_yield_10y": 3.59,
-   "avg_per_10y": 9.09,
-   "avg_pbr_10y": 0.98,
+   "avg_yield_10y": 3.72,
+   "avg_per_10y": 9.25,
+   "avg_pbr_10y": 0.99,
    "hist_years_used": 10,
    "name": "オカムラ"
   },
@@ -7808,7 +7832,8 @@
     "2022": 70.0,
     "2023": 105.0,
     "2024": 140.0,
-    "2025": 150.0
+    "2025": 150.0,
+    "2026": 155.0
    },
    "dividend_raw_yahoo": 155.0,
    "dividend": 155.0,
@@ -7940,9 +7965,9 @@
    "ma25": 3288.8,
    "ma75": 3205.28,
    "div_warning": null,
-   "avg_yield_10y": 4.51,
-   "avg_per_10y": 11.07,
-   "avg_pbr_10y": 1.42,
+   "avg_yield_10y": 4.67,
+   "avg_per_10y": 11.36,
+   "avg_pbr_10y": 1.44,
    "hist_years_used": 10,
    "name": "サンゲツ"
   },
@@ -8041,7 +8066,8 @@
     "2022": 20.0,
     "2023": 25.0,
     "2024": 27.5,
-    "2025": 36.25
+    "2025": 36.25,
+    "2026": 46.25
    },
    "dividend_raw_yahoo": 54.5,
    "dividend": 51.0,
@@ -8156,9 +8182,9 @@
    "ma25": 1649.12,
    "ma75": 1681.98,
    "div_warning": null,
-   "avg_yield_10y": 4.52,
-   "avg_per_10y": 15.98,
-   "avg_pbr_10y": 0.69,
+   "avg_yield_10y": 4.37,
+   "avg_per_10y": 15.31,
+   "avg_pbr_10y": 0.81,
    "hist_years_used": 10,
    "name": "三井住友トラストグループ"
   },
@@ -8259,7 +8285,8 @@
     "2022": 160.0,
     "2023": 190.0,
     "2024": 220.0,
-    "2025": 190.0
+    "2025": 190.0,
+    "2026": 200.0
    },
    "dividend_raw_yahoo": 200.0,
    "dividend": 200.0,
@@ -8391,9 +8418,9 @@
    "ma25": 3366.4,
    "ma75": 3436.4,
    "div_warning": null,
-   "avg_yield_10y": 5.2,
-   "avg_per_10y": 6.52,
-   "avg_pbr_10y": 0.79,
+   "avg_yield_10y": 5.32,
+   "avg_per_10y": 7.31,
+   "avg_pbr_10y": 0.73,
    "hist_years_used": 10,
    "name": "ジャックス"
   },
@@ -8492,7 +8519,8 @@
     "2022": 28.0,
     "2023": 33.0,
     "2024": 37.0,
-    "2025": 40.0
+    "2025": 40.0,
+    "2026": 46.0
    },
    "dividend_raw_yahoo": 52.0,
    "dividend": 51.0,
@@ -8624,9 +8652,9 @@
    "ma25": 1279.34,
    "ma75": 1308.31,
    "div_warning": null,
-   "avg_yield_10y": 4.45,
-   "avg_per_10y": 10.44,
-   "avg_pbr_10y": 0.78,
+   "avg_yield_10y": 4.5,
+   "avg_per_10y": 10.82,
+   "avg_pbr_10y": 0.83,
    "hist_years_used": 10,
    "name": "三菱HCキャピタル"
   },
@@ -8723,7 +8751,8 @@
     "2022": 60.0,
     "2023": 66.67,
     "2024": 90.0,
-    "2025": 100.0
+    "2025": 100.0,
+    "2026": 125.0
    },
    "dividend_raw_yahoo": 140.0,
    "dividend": 170.0,
@@ -8838,9 +8867,9 @@
    "ma25": 5260.96,
    "ma75": 5143.3,
    "div_warning": null,
-   "avg_yield_10y": 4.83,
-   "avg_per_10y": 17.29,
-   "avg_pbr_10y": 0.88,
+   "avg_yield_10y": 4.73,
+   "avg_per_10y": 15.11,
+   "avg_pbr_10y": 0.99,
    "hist_years_used": 10,
    "name": "MS&ADインシュアランスグループホールディングス"
   },
@@ -9070,9 +9099,9 @@
    "ma25": 4899.24,
    "ma75": 4822.63,
    "div_warning": null,
-   "avg_yield_10y": 2.44,
-   "avg_per_10y": 14.28,
-   "avg_pbr_10y": 0.8,
+   "avg_yield_10y": 2.63,
+   "avg_per_10y": 14.75,
+   "avg_pbr_10y": 0.91,
    "hist_years_used": 10,
    "name": "上組"
   },
@@ -9302,9 +9331,9 @@
    "ma25": 2260.24,
    "ma75": 2258.85,
    "div_warning": null,
-   "avg_yield_10y": 4.75,
-   "avg_per_10y": 11.67,
-   "avg_pbr_10y": 2.11,
+   "avg_yield_10y": 4.81,
+   "avg_per_10y": 12.86,
+   "avg_pbr_10y": 2.22,
    "hist_years_used": 10,
    "name": "エーアイテイー"
   },
@@ -9534,9 +9563,9 @@
    "ma25": 4133.72,
    "ma75": 4064.11,
    "div_warning": null,
-   "avg_yield_10y": 4.25,
-   "avg_per_10y": 4.55,
-   "avg_pbr_10y": 0.33,
+   "avg_yield_10y": 4.31,
+   "avg_per_10y": 6.42,
+   "avg_pbr_10y": 0.37,
    "hist_years_used": 10,
    "name": "電源開発"
   },
@@ -9867,7 +9896,8 @@
     "2022": 75.0,
     "2023": 87.0,
     "2024": 87.0,
-    "2025": 90.0
+    "2025": 90.0,
+    "2026": 103.0
    },
    "dividend_raw_yahoo": 130.0,
    "dividend": 127.0,
@@ -9999,9 +10029,9 @@
    "ma25": 2384.64,
    "ma75": 2440.24,
    "div_warning": null,
-   "avg_yield_10y": 5.68,
-   "avg_per_10y": 11.1,
-   "avg_pbr_10y": 3.14,
+   "avg_yield_10y": 5.44,
+   "avg_per_10y": 11.88,
+   "avg_pbr_10y": 3.16,
    "hist_years_used": 10,
    "name": "学究社"
   },
@@ -10100,7 +10130,8 @@
     "2022": 78.0,
     "2023": 109.0,
     "2024": 100.0,
-    "2025": 100.0
+    "2025": 100.0,
+    "2026": 100.0
    },
    "dividend_raw_yahoo": 100.0,
    "dividend": 100.0,
@@ -10232,9 +10263,9 @@
    "ma25": 2327.44,
    "ma75": 2415.52,
    "div_warning": null,
-   "avg_yield_10y": 5.17,
-   "avg_per_10y": 14.54,
-   "avg_pbr_10y": 0.92,
+   "avg_yield_10y": 4.99,
+   "avg_per_10y": 15.56,
+   "avg_pbr_10y": 0.95,
    "hist_years_used": 10,
    "name": "蔵王産業"
   },
@@ -10464,9 +10495,9 @@
    "ma25": 4071.76,
    "ma75": 3836.34,
    "div_warning": null,
-   "avg_yield_10y": 2.25,
-   "avg_per_10y": 15.96,
-   "avg_pbr_10y": 1.8,
+   "avg_yield_10y": 2.36,
+   "avg_per_10y": 15.52,
+   "avg_pbr_10y": 1.74,
    "hist_years_used": 10,
    "name": "サンドラッグ"
   },
@@ -10561,7 +10592,8 @@
     "2022": 15.0,
     "2023": 20.0,
     "2024": 40.0,
-    "2025": 70.0
+    "2025": 70.0,
+    "2026": 130.0
    },
    "dividend_raw_yahoo": 130.0,
    "dividend": 100.0,
@@ -10693,9 +10725,9 @@
    "ma25": 2471.2,
    "ma75": 2250.99,
    "div_warning": null,
-   "avg_yield_10y": 2.49,
-   "avg_per_10y": 7.02,
-   "avg_pbr_10y": 0.79,
+   "avg_yield_10y": 2.79,
+   "avg_per_10y": 6.59,
+   "avg_pbr_10y": 0.89,
    "hist_years_used": 10,
    "name": "ホクリヨウ"
   },
@@ -10794,7 +10826,8 @@
     "2022": 28.0,
     "2023": 31.5,
     "2024": 37.5,
-    "2025": 42.5
+    "2025": 42.5,
+    "2026": 44.0
    },
    "dividend_raw_yahoo": 44.0,
    "dividend": 44.0,
@@ -10909,9 +10942,9 @@
    "ma25": 914.84,
    "ma75": 918.21,
    "div_warning": null,
-   "avg_yield_10y": 4.24,
-   "avg_per_10y": 11.9,
-   "avg_pbr_10y": 1.85,
+   "avg_yield_10y": 4.3,
+   "avg_per_10y": 11.94,
+   "avg_pbr_10y": 1.86,
    "hist_years_used": 10,
    "name": "明豊ファシリティワークス"
   },
@@ -11143,7 +11176,7 @@
    "ma25": 1127.95,
    "ma75": 1088.21,
    "div_warning": null,
-   "avg_yield_10y": 4.51,
+   "avg_yield_10y": 4.66,
    "avg_per_10y": 15.8,
    "avg_pbr_10y": 5.24,
    "hist_years_used": 10,
@@ -11244,7 +11277,8 @@
     "2022": 15.0,
     "2023": 23.0,
     "2024": 23.0,
-    "2025": 23.0
+    "2025": 23.0,
+    "2026": 23.0
    },
    "dividend_raw_yahoo": 26.0,
    "dividend": 29.0,
@@ -11376,9 +11410,9 @@
    "ma25": 628.0,
    "ma75": 626.02,
    "div_warning": null,
-   "avg_yield_10y": 1.53,
-   "avg_per_10y": 22.73,
-   "avg_pbr_10y": 4.75,
+   "avg_yield_10y": 1.79,
+   "avg_per_10y": 21.14,
+   "avg_pbr_10y": 4.58,
    "hist_years_used": 10,
    "name": "日本M&Aセンターホールディングス"
   },
@@ -11477,7 +11511,8 @@
     "2022": 26.0,
     "2023": 29.0,
     "2024": 100.0,
-    "2025": 100.0
+    "2025": 100.0,
+    "2026": 100.0
    },
    "dividend_raw_yahoo": 50.0,
    "dividend": 50.0,
@@ -11609,9 +11644,9 @@
    "ma25": 1359.44,
    "ma75": 1205.32,
    "div_warning": null,
-   "avg_yield_10y": 2.88,
-   "avg_per_10y": 16.54,
-   "avg_pbr_10y": 2.75,
+   "avg_yield_10y": 3.41,
+   "avg_per_10y": 17.93,
+   "avg_pbr_10y": 2.83,
    "hist_years_used": 10,
    "name": "アイティメディア"
   },
@@ -11710,7 +11745,8 @@
     "2022": 43.0,
     "2023": 51.0,
     "2024": 65.0,
-    "2025": 67.0
+    "2025": 67.0,
+    "2026": 75.0
    },
    "dividend_raw_yahoo": 80.0,
    "dividend": null,
@@ -11825,7 +11861,7 @@
    "ma25": 1598.24,
    "ma75": 1634.09,
    "div_warning": null,
-   "avg_yield_10y": 3.53,
+   "avg_yield_10y": 3.67,
    "avg_per_10y": 10.95,
    "avg_pbr_10y": 1.36,
    "hist_years_used": 10,
@@ -12057,9 +12093,9 @@
    "ma25": 2588.32,
    "ma75": 2689.65,
    "div_warning": null,
-   "avg_yield_10y": 3.69,
-   "avg_per_10y": 13.13,
-   "avg_pbr_10y": 1.63,
+   "avg_yield_10y": 3.65,
+   "avg_per_10y": 13.97,
+   "avg_pbr_10y": 1.85,
    "hist_years_used": 10,
    "name": "トーカロ"
   },
@@ -12154,7 +12190,8 @@
     "2022": 54.0,
     "2023": 50.0,
     "2024": 54.0,
-    "2025": 60.0
+    "2025": 60.0,
+    "2026": 66.0
    },
    "dividend_raw_yahoo": 66.0,
    "dividend": 56.0,
@@ -12286,9 +12323,9 @@
    "ma25": 2037.16,
    "ma75": 1834.81,
    "div_warning": null,
-   "avg_yield_10y": 2.89,
-   "avg_per_10y": 18.14,
-   "avg_pbr_10y": 3.68,
+   "avg_yield_10y": 2.95,
+   "avg_per_10y": 16.8,
+   "avg_pbr_10y": 3.28,
    "hist_years_used": 10,
    "name": "コーエーテクモホールディングス"
   },
@@ -12506,7 +12543,7 @@
    "ma25": 757.54,
    "ma75": 813.57,
    "div_warning": null,
-   "avg_yield_10y": 1.39,
+   "avg_yield_10y": 1.44,
    "avg_per_10y": 17.98,
    "avg_pbr_10y": 3.54,
    "hist_years_used": 10,
@@ -12709,7 +12746,7 @@
    "ma25": 1062.07,
    "ma75": 1056.61,
    "div_warning": null,
-   "avg_yield_10y": 2.79,
+   "avg_yield_10y": 3.22,
    "avg_per_10y": 11.14,
    "avg_pbr_10y": 1.63,
    "hist_years_used": 10,
@@ -12790,7 +12827,8 @@
     "2022": 26.67,
     "2023": 26.67,
     "2024": 26.67,
-    "2025": 31.67
+    "2025": 31.67,
+    "2026": 38.33
    },
    "dividend_raw_yahoo": 40.0,
    "dividend": null,
@@ -12922,9 +12960,9 @@
    "ma25": 1545.52,
    "ma75": 1376.7,
    "div_warning": null,
-   "avg_yield_10y": 2.43,
-   "avg_per_10y": 21.67,
-   "avg_pbr_10y": 0.68,
+   "avg_yield_10y": 2.55,
+   "avg_per_10y": 18.35,
+   "avg_pbr_10y": 0.73,
    "hist_years_used": 10,
    "name": "アカツキ"
   },
@@ -13140,7 +13178,7 @@
    "div_warning": null,
    "avg_yield_10y": 0.97,
    "avg_per_10y": 25.39,
-   "avg_pbr_10y": 3.39,
+   "avg_pbr_10y": 3.05,
    "hist_years_used": 10,
    "name": "Ubicomホールディングス"
   },
@@ -13347,7 +13385,7 @@
    "avg_yield_10y": 2.1,
    "avg_per_10y": 8.55,
    "avg_pbr_10y": 1.08,
-   "hist_years_used": 7,
+   "hist_years_used": 8,
    "name": "恵和"
   },
   {
@@ -13576,9 +13614,9 @@
    "ma25": 809.0,
    "ma75": 808.22,
    "div_warning": null,
-   "avg_yield_10y": 2.2,
-   "avg_per_10y": 16.17,
-   "avg_pbr_10y": 2.53,
+   "avg_yield_10y": 2.25,
+   "avg_per_10y": 15.42,
+   "avg_pbr_10y": 2.45,
    "hist_years_used": 10,
    "name": "シーティーエス"
   },
@@ -13795,7 +13833,7 @@
    "avg_yield_10y": 2.57,
    "avg_per_10y": 16.9,
    "avg_pbr_10y": 4.59,
-   "hist_years_used": 7,
+   "hist_years_used": 8,
    "name": "ベース"
   },
   {
@@ -13893,7 +13931,8 @@
     "2022": 110.0,
     "2023": 114.0,
     "2024": 124.0,
-    "2025": 124.0
+    "2025": 124.0,
+    "2026": 124.0
    },
    "dividend_raw_yahoo": 124.0,
    "dividend": 124.0,
@@ -14025,9 +14064,9 @@
    "ma25": 3229.16,
    "ma75": 3334.06,
    "div_warning": null,
-   "avg_yield_10y": 1.64,
-   "avg_per_10y": 11.0,
-   "avg_pbr_10y": 1.32,
+   "avg_yield_10y": 1.88,
+   "avg_per_10y": 10.56,
+   "avg_pbr_10y": 1.23,
    "hist_years_used": 10,
    "name": "日本新薬"
   },
@@ -14226,7 +14265,7 @@
    "ma25": 1665.12,
    "ma75": 1665.28,
    "div_warning": null,
-   "avg_yield_10y": 4.95,
+   "avg_yield_10y": 5.13,
    "avg_per_10y": 5.62,
    "avg_pbr_10y": 1.39,
    "hist_years_used": 10,
@@ -14327,7 +14366,8 @@
     "2022": 8.4,
     "2023": 12.8,
     "2024": 15.6,
-    "2025": 20.0
+    "2025": 20.0,
+    "2026": 41.6
    },
    "dividend_raw_yahoo": 42.0,
    "dividend": 42.0,
@@ -14458,10 +14498,10 @@
    "low52": 950.0,
    "ma25": 1250.4,
    "ma75": 1290.11,
-   "div_warning": "Yahoo参考値42.0円は2025年の実績20.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 1.9,
-   "avg_per_10y": 16.58,
-   "avg_pbr_10y": 4.06,
+   "div_warning": null,
+   "avg_yield_10y": 2.1,
+   "avg_per_10y": 16.28,
+   "avg_pbr_10y": 4.21,
    "hist_years_used": 10,
    "name": "ビジネスエンジニアリング"
   },
@@ -14560,7 +14600,8 @@
     "2022": 57.0,
     "2023": 66.0,
     "2024": 70.0,
-    "2025": 76.0
+    "2025": 76.0,
+    "2026": 95.0
    },
    "dividend_raw_yahoo": 180.0,
    "dividend": 180.0,
@@ -14691,10 +14732,10 @@
    "low52": 4600.0,
    "ma25": 5222.2,
    "ma75": 5418.84,
-   "div_warning": "Yahoo参考値180.0円は2025年の実績76.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 1.99,
-   "avg_per_10y": 14.12,
-   "avg_pbr_10y": 2.0,
+   "div_warning": null,
+   "avg_yield_10y": 1.89,
+   "avg_per_10y": 14.67,
+   "avg_pbr_10y": 2.17,
    "hist_years_used": 10,
    "name": "JCU"
   },
@@ -14779,7 +14820,8 @@
     "2022": 15.5,
     "2023": 21.5,
     "2024": 25.0,
-    "2025": 30.0
+    "2025": 30.0,
+    "2026": 50.0
    },
    "dividend_raw_yahoo": 30.0,
    "dividend": 50.0,
@@ -14911,9 +14953,9 @@
    "ma25": 1825.48,
    "ma75": 1809.93,
    "div_warning": null,
-   "avg_yield_10y": 0.98,
-   "avg_per_10y": 27.08,
-   "avg_pbr_10y": 8.61,
+   "avg_yield_10y": 1.22,
+   "avg_per_10y": 22.52,
+   "avg_pbr_10y": 7.32,
    "hist_years_used": 10,
    "name": "KeePer技研"
   },
@@ -15129,9 +15171,9 @@
    "ma25": 660.6,
    "ma75": 626.4,
    "div_warning": null,
-   "avg_yield_10y": 2.64,
-   "avg_per_10y": 20.33,
-   "avg_pbr_10y": 4.82,
+   "avg_yield_10y": 2.45,
+   "avg_per_10y": 18.54,
+   "avg_pbr_10y": 4.5,
    "hist_years_used": 10,
    "name": "シグマクシス・ホールディングス"
   },
@@ -15324,8 +15366,8 @@
    "ma25": 1891.12,
    "ma75": 1633.34,
    "div_warning": null,
-   "avg_yield_10y": 1.3,
-   "avg_per_10y": 15.14,
+   "avg_yield_10y": 1.42,
+   "avg_per_10y": 14.16,
    "avg_pbr_10y": 4.4,
    "hist_years_used": 10,
    "name": "ストライク"
@@ -15405,7 +15447,8 @@
     "2022": 10.75,
     "2023": 13.0,
     "2024": 20.0,
-    "2025": 25.0
+    "2025": 25.0,
+    "2026": 29.5
    },
    "dividend_raw_yahoo": 29.5,
    "dividend": 36.0,
@@ -15520,8 +15563,8 @@
    "ma25": 635.32,
    "ma75": 664.26,
    "div_warning": null,
-   "avg_yield_10y": 1.22,
-   "avg_per_10y": 24.01,
+   "avg_yield_10y": 1.58,
+   "avg_per_10y": 21.17,
    "avg_pbr_10y": 9.53,
    "hist_years_used": 10,
    "name": "インソース"
@@ -15737,9 +15780,9 @@
    "ma25": 2195.2,
    "ma75": 2151.37,
    "div_warning": null,
-   "avg_yield_10y": 5.05,
-   "avg_per_10y": 8.09,
-   "avg_pbr_10y": 1.19,
+   "avg_yield_10y": 4.91,
+   "avg_per_10y": 8.26,
+   "avg_pbr_10y": 1.28,
    "hist_years_used": 10,
    "name": "SANKYO"
   },
@@ -15969,7 +16012,7 @@
    "ma25": 3179.65,
    "ma75": 3297.23,
    "div_warning": null,
-   "avg_yield_10y": 4.29,
+   "avg_yield_10y": 4.37,
    "avg_per_10y": 11.26,
    "avg_pbr_10y": 0.92,
    "hist_years_used": 10,
@@ -16070,7 +16113,8 @@
     "2022": 44.0,
     "2023": 48.0,
     "2024": 52.0,
-    "2025": 56.0
+    "2025": 56.0,
+    "2026": 60.0
    },
    "dividend_raw_yahoo": 72.0,
    "dividend": 72.0,
@@ -16202,9 +16246,9 @@
    "ma25": 3655.12,
    "ma75": 3535.64,
    "div_warning": null,
-   "avg_yield_10y": 2.61,
-   "avg_per_10y": 14.71,
-   "avg_pbr_10y": 1.59,
+   "avg_yield_10y": 2.59,
+   "avg_per_10y": 15.29,
+   "avg_pbr_10y": 1.67,
    "hist_years_used": 10,
    "name": "日東電工"
   },
@@ -16303,7 +16347,8 @@
     "2022": 60.0,
     "2023": 60.0,
     "2024": 60.0,
-    "2025": 60.0
+    "2025": 60.0,
+    "2026": 70.0
    },
    "dividend_raw_yahoo": 70.0,
    "dividend": 70.0,
@@ -16418,9 +16463,9 @@
    "ma25": 1650.24,
    "ma75": 1668.71,
    "div_warning": null,
-   "avg_yield_10y": 2.98,
-   "avg_per_10y": 22.83,
-   "avg_pbr_10y": 1.34,
+   "avg_yield_10y": 3.14,
+   "avg_per_10y": 21.92,
+   "avg_pbr_10y": 1.32,
    "hist_years_used": 10,
    "name": "ナガイレーベン"
   },
@@ -16650,9 +16695,9 @@
    "ma25": 1683.36,
    "ma75": 1611.79,
    "div_warning": null,
-   "avg_yield_10y": 2.88,
+   "avg_yield_10y": 3.12,
    "avg_per_10y": 10.93,
-   "avg_pbr_10y": 1.37,
+   "avg_pbr_10y": 1.41,
    "hist_years_used": 10,
    "name": "日本ライフライン"
   },
@@ -16751,7 +16796,8 @@
     "2022": 56.0,
     "2023": 66.0,
     "2024": 70.0,
-    "2025": 60.0
+    "2025": 60.0,
+    "2026": 70.0
    },
    "dividend_raw_yahoo": 66.0,
    "dividend": 66.0,
@@ -16883,8 +16929,8 @@
    "ma25": 2417.72,
    "ma75": 2286.85,
    "div_warning": null,
-   "avg_yield_10y": 3.11,
-   "avg_per_10y": 14.88,
+   "avg_yield_10y": 2.99,
+   "avg_per_10y": 14.63,
    "avg_pbr_10y": 3.77,
    "hist_years_used": 10,
    "name": "SHOEI"
@@ -17098,7 +17144,7 @@
    "ma25": 2842.39,
    "ma75": 2870.86,
    "div_warning": null,
-   "avg_yield_10y": 2.33,
+   "avg_yield_10y": 2.31,
    "avg_per_10y": 7.41,
    "avg_pbr_10y": 1.27,
    "hist_years_used": 10,
@@ -17199,7 +17245,8 @@
     "2022": 51.0,
     "2023": 150.0,
     "2024": 69.0,
-    "2025": 88.0
+    "2025": 88.0,
+    "2026": 133.0
    },
    "dividend_raw_yahoo": 133.0,
    "dividend": null,
@@ -17331,9 +17378,9 @@
    "ma25": 2088.64,
    "ma75": 2157.01,
    "div_warning": null,
-   "avg_yield_10y": 4.19,
-   "avg_per_10y": 9.1,
-   "avg_pbr_10y": 0.7,
+   "avg_yield_10y": 4.4,
+   "avg_per_10y": 11.98,
+   "avg_pbr_10y": 0.74,
    "hist_years_used": 10,
    "name": "ジャフコグループ"
   },
@@ -17358,7 +17405,8 @@
     "2026": 21.0
    },
    "div_confirmed": {
-    "2025": 9.0
+    "2025": 9.0,
+    "2026": 21.0
    },
    "dividend_raw_yahoo": 21.0,
    "dividend": 21.0,
@@ -17489,11 +17537,11 @@
    "low52": 331.0,
    "ma25": 358.4,
    "ma75": 376.96,
-   "div_warning": "Yahoo参考値21.0円は2025年の実績9.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 1.02,
-   "avg_per_10y": 16.87,
-   "avg_pbr_10y": 4.06,
-   "hist_years_used": 3,
+   "div_warning": null,
+   "avg_yield_10y": 2.95,
+   "avg_per_10y": 14.82,
+   "avg_pbr_10y": 3.41,
+   "hist_years_used": 4,
    "name": "ライズ・コンサルティング・グループ"
   },
   {
@@ -17591,7 +17639,8 @@
     "2022": 46.0,
     "2023": 72.0,
     "2024": 77.0,
-    "2025": 85.0
+    "2025": 85.0,
+    "2026": 91.0
    },
    "dividend_raw_yahoo": 94.0,
    "dividend": 94.0,
@@ -17723,8 +17772,8 @@
    "ma25": 2279.48,
    "ma75": 2247.83,
    "div_warning": null,
-   "avg_yield_10y": 3.38,
-   "avg_per_10y": 11.85,
+   "avg_yield_10y": 3.48,
+   "avg_per_10y": 12.04,
    "avg_pbr_10y": 1.05,
    "hist_years_used": 10,
    "name": "ステップ"
@@ -17824,7 +17873,8 @@
     "2022": 10.0,
     "2023": 74.0,
     "2024": 60.0,
-    "2025": 55.0
+    "2025": 55.0,
+    "2026": 65.0
    },
    "dividend_raw_yahoo": 45.0,
    "dividend": 45.0,
@@ -17956,9 +18006,9 @@
    "ma25": 1523.28,
    "ma75": 1644.06,
    "div_warning": null,
-   "avg_yield_10y": 3.43,
-   "avg_per_10y": 4.19,
-   "avg_pbr_10y": 0.53,
+   "avg_yield_10y": 3.51,
+   "avg_per_10y": 5.38,
+   "avg_pbr_10y": 0.59,
    "hist_years_used": 10,
    "name": "石油資源開発"
   },
@@ -18057,7 +18107,8 @@
     "2022": 13.5,
     "2023": 15.25,
     "2024": 17.5,
-    "2025": 25.0
+    "2025": 25.0,
+    "2026": 36.25
    },
    "dividend_raw_yahoo": 36.25,
    "dividend": 38.0,
@@ -18189,9 +18240,9 @@
    "ma25": 1053.76,
    "ma75": 988.97,
    "div_warning": null,
-   "avg_yield_10y": 3.29,
-   "avg_per_10y": 11.24,
-   "avg_pbr_10y": 1.0,
+   "avg_yield_10y": 3.44,
+   "avg_per_10y": 11.84,
+   "avg_pbr_10y": 1.19,
    "hist_years_used": 10,
    "name": "ライト工業"
   },
@@ -18290,7 +18341,8 @@
     "2022": 37.0,
     "2023": 40.0,
     "2024": 63.0,
-    "2025": 90.0
+    "2025": 90.0,
+    "2026": 130.0
    },
    "dividend_raw_yahoo": 140.0,
    "dividend": 240.0,
@@ -18422,9 +18474,9 @@
    "ma25": 6379.32,
    "ma75": 6348.36,
    "div_warning": null,
-   "avg_yield_10y": 2.16,
-   "avg_per_10y": 15.99,
-   "avg_pbr_10y": 0.85,
+   "avg_yield_10y": 2.14,
+   "avg_per_10y": 16.97,
+   "avg_pbr_10y": 1.07,
    "hist_years_used": 10,
    "name": "きんでん"
   },
@@ -18654,9 +18706,9 @@
    "ma25": 2337.72,
    "ma75": 2383.0,
    "div_warning": null,
-   "avg_yield_10y": 3.57,
-   "avg_per_10y": 9.43,
-   "avg_pbr_10y": 0.95,
+   "avg_yield_10y": 3.63,
+   "avg_per_10y": 10.45,
+   "avg_pbr_10y": 1.03,
    "hist_years_used": 10,
    "name": "太平電業"
   },
@@ -18886,9 +18938,9 @@
    "ma25": 3369.04,
    "ma75": 3221.82,
    "div_warning": "Yahoo参考値100.0円は2025年の実績47.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 4.18,
-   "avg_per_10y": 12.79,
-   "avg_pbr_10y": 0.88,
+   "avg_yield_10y": 4.26,
+   "avg_per_10y": 13.32,
+   "avg_pbr_10y": 1.04,
    "hist_years_used": 10,
    "name": "日比谷総合設備"
   },
@@ -18987,7 +19039,8 @@
     "2022": 61.0,
     "2023": 72.0,
     "2024": 88.0,
-    "2025": 95.0
+    "2025": 95.0,
+    "2026": 95.0
    },
    "dividend_raw_yahoo": 96.0,
    "dividend": 97.0,
@@ -19102,9 +19155,9 @@
    "ma25": 1492.84,
    "ma75": 1593.09,
    "div_warning": null,
-   "avg_yield_10y": 2.51,
-   "avg_per_10y": 16.28,
-   "avg_pbr_10y": 3.47,
+   "avg_yield_10y": 2.91,
+   "avg_per_10y": 16.11,
+   "avg_pbr_10y": 3.23,
    "hist_years_used": 10,
    "name": "ディップ"
   },
@@ -19203,7 +19256,8 @@
     "2022": 96.0,
     "2023": 102.0,
     "2024": 110.0,
-    "2025": 130.0
+    "2025": 130.0,
+    "2026": 180.0
    },
    "dividend_raw_yahoo": 240.0,
    "dividend": 300.0,
@@ -19335,9 +19389,9 @@
    "ma25": 5296.8,
    "ma75": 5233.27,
    "div_warning": null,
-   "avg_yield_10y": 1.55,
-   "avg_per_10y": 21.8,
-   "avg_pbr_10y": 1.31,
+   "avg_yield_10y": 1.78,
+   "avg_per_10y": 20.84,
+   "avg_pbr_10y": 1.29,
    "hist_years_used": 10,
    "name": "アリアケジャパン"
   },
@@ -19550,8 +19604,8 @@
    "ma25": 540.52,
    "ma75": 561.02,
    "div_warning": null,
-   "avg_yield_10y": 4.01,
-   "avg_per_10y": 11.45,
+   "avg_yield_10y": 3.88,
+   "avg_per_10y": 11.68,
    "avg_pbr_10y": 1.22,
    "hist_years_used": 10,
    "name": "朝日ネット"
@@ -19643,7 +19697,8 @@
     "2022": 20.0,
     "2023": 18.0,
     "2024": 23.0,
-    "2025": 36.0
+    "2025": 36.0,
+    "2026": 37.5
    },
    "dividend_raw_yahoo": 38.75,
    "dividend": 42.0,
@@ -19775,9 +19830,9 @@
    "ma25": 1137.86,
    "ma75": 1040.59,
    "div_warning": null,
-   "avg_yield_10y": 1.85,
-   "avg_per_10y": 15.53,
-   "avg_pbr_10y": 3.82,
+   "avg_yield_10y": 2.16,
+   "avg_per_10y": 15.1,
+   "avg_pbr_10y": 3.66,
    "hist_years_used": 10,
    "name": "デジタル・インフォメーション・テクノロジー"
   },
@@ -19876,7 +19931,8 @@
     "2022": 60.0,
     "2023": 60.0,
     "2024": 154.0,
-    "2025": 170.0
+    "2025": 170.0,
+    "2026": 170.0
    },
    "dividend_raw_yahoo": 180.0,
    "dividend": 180.0,
@@ -20008,9 +20064,9 @@
    "ma25": 4509.2,
    "ma75": 4755.35,
    "div_warning": null,
-   "avg_yield_10y": 2.41,
-   "avg_per_10y": 17.83,
-   "avg_pbr_10y": 0.9,
+   "avg_yield_10y": 2.57,
+   "avg_per_10y": 18.5,
+   "avg_pbr_10y": 1.0,
    "hist_years_used": 10,
    "name": "ステラケミファ"
   },
@@ -20109,7 +20165,8 @@
     "2022": 54.0,
     "2023": 57.0,
     "2024": 70.0,
-    "2025": 74.0
+    "2025": 74.0,
+    "2026": 98.0
    },
    "dividend_raw_yahoo": 103.0,
    "dividend": 104.0,
@@ -20237,8 +20294,8 @@
    "ma25": 2481.08,
    "ma75": 2570.42,
    "div_warning": null,
-   "avg_yield_10y": 2.91,
-   "avg_per_10y": 14.28,
+   "avg_yield_10y": 2.96,
+   "avg_per_10y": 13.91,
    "avg_pbr_10y": 1.08,
    "hist_years_used": 10,
    "name": "日本精化"
@@ -20338,7 +20395,8 @@
     "2022": 56.0,
     "2023": 70.0,
     "2024": 80.0,
-    "2025": 80.0
+    "2025": 80.0,
+    "2026": 80.0
    },
    "dividend_raw_yahoo": 80.0,
    "dividend": 80.0,
@@ -20470,9 +20528,9 @@
    "ma25": 2492.04,
    "ma75": 2421.66,
    "div_warning": null,
-   "avg_yield_10y": 2.65,
-   "avg_per_10y": 11.03,
-   "avg_pbr_10y": 1.22,
+   "avg_yield_10y": 2.8,
+   "avg_per_10y": 12.27,
+   "avg_pbr_10y": 1.24,
    "hist_years_used": 10,
    "name": "小野薬品工業"
   },
@@ -20702,9 +20760,9 @@
    "ma25": 1091.52,
    "ma75": 1117.21,
    "div_warning": null,
-   "avg_yield_10y": 2.59,
-   "avg_per_10y": 16.55,
-   "avg_pbr_10y": 2.62,
+   "avg_yield_10y": 2.63,
+   "avg_per_10y": 15.59,
+   "avg_pbr_10y": 2.49,
    "hist_years_used": 10,
    "name": "TDCソフト"
   },
@@ -20803,7 +20861,8 @@
     "2022": 30.0,
     "2023": 30.0,
     "2024": 40.0,
-    "2025": 50.0
+    "2025": 50.0,
+    "2026": 80.0
    },
    "dividend_raw_yahoo": 90.0,
    "dividend": 80.0,
@@ -20923,9 +20982,9 @@
    "ma25": 1579.44,
    "ma75": 1597.45,
    "div_warning": null,
-   "avg_yield_10y": 3.52,
-   "avg_per_10y": 11.82,
-   "avg_pbr_10y": 1.67,
+   "avg_yield_10y": 3.64,
+   "avg_per_10y": 12.73,
+   "avg_pbr_10y": 1.77,
    "hist_years_used": 10,
    "name": "アイティフォー"
   },
@@ -21155,7 +21214,7 @@
    "ma25": 518.71,
    "ma75": 537.0,
    "div_warning": null,
-   "avg_yield_10y": 2.56,
+   "avg_yield_10y": 2.63,
    "avg_per_10y": 22.08,
    "avg_pbr_10y": 2.3,
    "hist_years_used": 10,
@@ -21382,7 +21441,7 @@
    "ma75": 4543.36,
    "div_warning": null,
    "avg_yield_10y": 4.81,
-   "avg_per_10y": 19.13,
+   "avg_per_10y": 18.93,
    "avg_pbr_10y": 2.85,
    "hist_years_used": 10,
    "name": "ノエビアHLDG"
@@ -21613,7 +21672,7 @@
    "ma25": 280.96,
    "ma75": 290.29,
    "div_warning": null,
-   "avg_yield_10y": 3.18,
+   "avg_yield_10y": 2.89,
    "avg_per_10y": 5.38,
    "avg_pbr_10y": 0.66,
    "hist_years_used": 10,
@@ -21714,7 +21773,8 @@
     "2022": 26.0,
     "2023": 40.0,
     "2024": 50.0,
-    "2025": 64.0
+    "2025": 64.0,
+    "2026": 76.0
    },
    "dividend_raw_yahoo": 140.0,
    "dividend": 140.0,
@@ -21845,10 +21905,10 @@
    "low52": 2001.0,
    "ma25": 3243.8,
    "ma75": 3017.48,
-   "div_warning": "Yahoo参考値140.0円は2025年の実績64.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 3.59,
-   "avg_per_10y": 7.48,
-   "avg_pbr_10y": 0.65,
+   "div_warning": null,
+   "avg_yield_10y": 3.62,
+   "avg_per_10y": 8.76,
+   "avg_pbr_10y": 0.8,
    "hist_years_used": 10,
    "name": "藤倉コンポジット"
   },
@@ -21947,7 +22007,8 @@
     "2022": 40.0,
     "2023": 52.0,
     "2024": 72.0,
-    "2025": 76.0
+    "2025": 76.0,
+    "2026": 100.0
    },
    "dividend_raw_yahoo": 110.0,
    "dividend": 102.0,
@@ -22079,9 +22140,9 @@
    "ma25": 2353.04,
    "ma75": 2420.96,
    "div_warning": null,
-   "avg_yield_10y": 4.42,
-   "avg_per_10y": 22.69,
-   "avg_pbr_10y": 0.73,
+   "avg_yield_10y": 4.53,
+   "avg_per_10y": 19.22,
+   "avg_pbr_10y": 0.79,
    "hist_years_used": 10,
    "name": "バンドー化学"
   },
@@ -22311,7 +22372,7 @@
    "ma25": 4871.48,
    "ma75": 4864.37,
    "div_warning": null,
-   "avg_yield_10y": 4.69,
+   "avg_yield_10y": 4.8,
    "avg_per_10y": 13.75,
    "avg_pbr_10y": 0.42,
    "hist_years_used": 10,
@@ -22380,7 +22441,8 @@
     "2022": 2.0,
     "2023": 2.5,
     "2024": 4.0,
-    "2025": 20.0
+    "2025": 20.0,
+    "2026": 20.0
    },
    "dividend_raw_yahoo": 20.0,
    "dividend": 20.0,
@@ -22512,9 +22574,9 @@
    "ma25": 566.72,
    "ma75": 588.27,
    "div_warning": null,
-   "avg_yield_10y": 0.76,
-   "avg_per_10y": 41.52,
-   "avg_pbr_10y": 7.02,
+   "avg_yield_10y": 1.09,
+   "avg_per_10y": 37.73,
+   "avg_pbr_10y": 6.15,
    "hist_years_used": 10,
    "name": "鎌倉新書"
   },
@@ -22740,9 +22802,9 @@
    "ma25": 461.56,
    "ma75": 474.84,
    "div_warning": null,
-   "avg_yield_10y": 1.14,
-   "avg_per_10y": 32.92,
-   "avg_pbr_10y": 1.42,
+   "avg_yield_10y": 1.16,
+   "avg_per_10y": 29.95,
+   "avg_pbr_10y": 1.46,
    "hist_years_used": 10,
    "name": "ヤマシンフィルタ"
   },
@@ -22972,9 +23034,9 @@
    "ma25": 1471.16,
    "ma75": 1465.0,
    "div_warning": null,
-   "avg_yield_10y": 2.34,
-   "avg_per_10y": 10.07,
-   "avg_pbr_10y": 0.96,
+   "avg_yield_10y": 2.3,
+   "avg_per_10y": 10.1,
+   "avg_pbr_10y": 0.94,
    "hist_years_used": 10,
    "name": "レオン自動機"
   },
@@ -23073,7 +23135,8 @@
     "2022": 50.0,
     "2023": 116.0,
     "2024": 92.0,
-    "2025": 110.0
+    "2025": 110.0,
+    "2026": 133.0
    },
    "dividend_raw_yahoo": 132.0,
    "dividend": 132.0,
@@ -23205,9 +23268,9 @@
    "ma25": 3254.0,
    "ma75": 3355.64,
    "div_warning": null,
-   "avg_yield_10y": 3.14,
-   "avg_per_10y": 12.58,
-   "avg_pbr_10y": 1.2,
+   "avg_yield_10y": 3.38,
+   "avg_per_10y": 12.41,
+   "avg_pbr_10y": 1.28,
    "hist_years_used": 10,
    "name": "TEIKOKU（帝国電機製作所）"
   },
@@ -23306,7 +23369,8 @@
     "2022": 95.0,
     "2023": 110.0,
     "2024": 135.0,
-    "2025": 175.0
+    "2025": 175.0,
+    "2026": 180.0
    },
    "dividend_raw_yahoo": 250.0,
    "dividend": 180.0,
@@ -23438,9 +23502,9 @@
    "ma25": 3615.96,
    "ma75": 3705.75,
    "div_warning": null,
-   "avg_yield_10y": 3.74,
-   "avg_per_10y": 17.31,
-   "avg_pbr_10y": 1.79,
+   "avg_yield_10y": 3.89,
+   "avg_per_10y": 16.28,
+   "avg_pbr_10y": 1.81,
    "hist_years_used": 10,
    "name": "アマノ"
   },
@@ -23539,7 +23603,8 @@
     "2022": 16.0,
     "2023": 16.0,
     "2024": 14.0,
-    "2025": 16.0
+    "2025": 16.0,
+    "2026": 61.0
    },
    "dividend_raw_yahoo": 66.0,
    "dividend": 66.0,
@@ -23670,10 +23735,10 @@
    "low52": 1264.0,
    "ma25": 1483.2,
    "ma75": 1515.08,
-   "div_warning": "Yahoo参考値66.0円は2025年の実績16.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 3.95,
-   "avg_per_10y": 11.52,
-   "avg_pbr_10y": 0.59,
+   "div_warning": null,
+   "avg_yield_10y": 3.83,
+   "avg_per_10y": 11.12,
+   "avg_pbr_10y": 0.8,
    "hist_years_used": 10,
    "name": "かわでん"
   },
@@ -23772,7 +23837,8 @@
     "2022": 64.0,
     "2023": 162.0,
     "2024": 109.0,
-    "2025": 130.0
+    "2025": 130.0,
+    "2026": 152.0
    },
    "dividend_raw_yahoo": 152.0,
    "dividend": 121.0,
@@ -23904,8 +23970,8 @@
    "ma25": 2340.6,
    "ma75": 2690.64,
    "div_warning": null,
-   "avg_yield_10y": 3.73,
-   "avg_per_10y": 8.82,
+   "avg_yield_10y": 3.97,
+   "avg_per_10y": 9.18,
    "avg_pbr_10y": 0.62,
    "hist_years_used": 10,
    "name": "エスケーエレクトロニクス"
@@ -24138,9 +24204,9 @@
    "ma25": 1109.8,
    "ma75": 1062.32,
    "div_warning": null,
-   "avg_yield_10y": 4.35,
-   "avg_per_10y": 9.02,
-   "avg_pbr_10y": 0.62,
+   "avg_yield_10y": 4.21,
+   "avg_per_10y": 10.18,
+   "avg_pbr_10y": 0.74,
    "hist_years_used": 10,
    "name": "ニレコ"
   },
@@ -24335,9 +24401,9 @@
    "ma75": 1394.8,
    "div_warning": null,
    "avg_yield_10y": 3.5,
-   "avg_per_10y": 10.85,
-   "avg_pbr_10y": 2.57,
-   "hist_years_used": 5,
+   "avg_per_10y": 11.02,
+   "avg_pbr_10y": 2.29,
+   "hist_years_used": 6,
    "name": "コンフィデンス・インターワークス"
   },
   {
@@ -24566,7 +24632,7 @@
    "ma25": 1274.89,
    "ma75": 1329.46,
    "div_warning": null,
-   "avg_yield_10y": 4.08,
+   "avg_yield_10y": 4.09,
    "avg_per_10y": 8.67,
    "avg_pbr_10y": 1.27,
    "hist_years_used": 10,
@@ -24798,7 +24864,7 @@
    "ma25": 1794.43,
    "ma75": 1904.8,
    "div_warning": null,
-   "avg_yield_10y": 2.54,
+   "avg_yield_10y": 2.68,
    "avg_per_10y": 6.74,
    "avg_pbr_10y": 0.49,
    "hist_years_used": 10,
@@ -25032,10 +25098,10 @@
    "ma25": 3459.4,
    "ma75": 3501.77,
    "div_warning": null,
-   "avg_yield_10y": 3.03,
-   "avg_per_10y": 12.37,
+   "avg_yield_10y": 3.18,
+   "avg_per_10y": 12.12,
    "avg_pbr_10y": 0.97,
-   "hist_years_used": 8,
+   "hist_years_used": 9,
    "name": "未来工業"
   },
   {
@@ -25264,7 +25330,7 @@
    "ma25": 2263.05,
    "ma75": 2149.1,
    "div_warning": null,
-   "avg_yield_10y": 3.22,
+   "avg_yield_10y": 3.36,
    "avg_per_10y": 22.73,
    "avg_pbr_10y": 2.35,
    "hist_years_used": 10,
@@ -25365,7 +25431,8 @@
     "2022": 28.33,
     "2023": 36.67,
     "2024": 54.0,
-    "2025": 54.33
+    "2025": 54.33,
+    "2026": 54.67
    },
    "dividend_raw_yahoo": 64.0,
    "dividend": 70.0,
@@ -25497,9 +25564,9 @@
    "ma25": 2102.28,
    "ma75": 2136.22,
    "div_warning": null,
-   "avg_yield_10y": 1.2,
-   "avg_per_10y": 17.26,
-   "avg_pbr_10y": 4.29,
+   "avg_yield_10y": 1.33,
+   "avg_per_10y": 16.09,
+   "avg_pbr_10y": 3.8,
    "hist_years_used": 10,
    "name": "ゴールドウイン"
   },
@@ -25598,7 +25665,8 @@
     "2022": 45.0,
     "2023": 47.5,
     "2024": 53.0,
-    "2025": 87.0
+    "2025": 87.0,
+    "2026": 98.0
    },
    "dividend_raw_yahoo": 174.0,
    "dividend": 117.0,
@@ -25730,9 +25798,9 @@
    "ma25": 2984.88,
    "ma75": 2999.19,
    "div_warning": null,
-   "avg_yield_10y": 1.81,
-   "avg_per_10y": 11.32,
-   "avg_pbr_10y": 1.06,
+   "avg_yield_10y": 1.97,
+   "avg_per_10y": 11.88,
+   "avg_pbr_10y": 1.09,
    "hist_years_used": 10,
    "name": "サカイ引越センター"
   },
@@ -25909,9 +25977,9 @@
    "ma75": 780.47,
    "div_warning": null,
    "avg_yield_10y": 3.71,
-   "avg_per_10y": 11.13,
-   "avg_pbr_10y": 1.64,
-   "hist_years_used": 4,
+   "avg_per_10y": 11.78,
+   "avg_pbr_10y": 1.77,
+   "hist_years_used": 5,
    "name": "アソインターナショナル"
   },
   {
@@ -26009,7 +26077,8 @@
     "2022": 17.5,
     "2023": 17.5,
     "2024": 25.75,
-    "2025": 31.75
+    "2025": 31.75,
+    "2026": 37.0
    },
    "dividend_raw_yahoo": 37.0,
    "dividend": 38.0,
@@ -26124,9 +26193,9 @@
    "ma25": 1202.4,
    "ma75": 1167.62,
    "div_warning": null,
-   "avg_yield_10y": 2.77,
-   "avg_per_10y": 18.97,
-   "avg_pbr_10y": 2.39,
+   "avg_yield_10y": 2.79,
+   "avg_per_10y": 18.02,
+   "avg_pbr_10y": 2.46,
    "hist_years_used": 10,
    "name": "DTS"
   },
@@ -26356,9 +26425,9 @@
    "ma25": 3318.04,
    "ma75": 3137.09,
    "div_warning": null,
-   "avg_yield_10y": 2.65,
-   "avg_per_10y": 20.34,
-   "avg_pbr_10y": 3.47,
+   "avg_yield_10y": 2.66,
+   "avg_per_10y": 19.51,
+   "avg_pbr_10y": 3.34,
    "hist_years_used": 10,
    "name": "NSD"
   },
@@ -26457,7 +26526,8 @@
     "2022": 14.25,
     "2023": 19.0,
     "2024": 23.0,
-    "2025": 30.5
+    "2025": 30.5,
+    "2026": 40.0
    },
    "dividend_raw_yahoo": 72.0,
    "dividend": 56.0,
@@ -26588,10 +26658,10 @@
    "low52": 1440.0,
    "ma25": 1820.72,
    "ma75": 1986.74,
-   "div_warning": "Yahoo参考値72.0円は2025年の実績30.5円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 3.82,
-   "avg_per_10y": 9.84,
-   "avg_pbr_10y": 1.33,
+   "div_warning": null,
+   "avg_yield_10y": 3.53,
+   "avg_per_10y": 11.65,
+   "avg_pbr_10y": 1.77,
    "hist_years_used": 10,
    "name": "日本電技"
   },
@@ -26690,7 +26760,8 @@
     "2022": 47.0,
     "2023": 51.0,
     "2024": 60.0,
-    "2025": 63.0
+    "2025": 63.0,
+    "2026": 68.0
    },
    "dividend_raw_yahoo": 75.0,
    "dividend": 80.0,
@@ -26822,9 +26893,9 @@
    "ma25": 2609.2,
    "ma75": 2536.02,
    "div_warning": null,
-   "avg_yield_10y": 3.59,
-   "avg_per_10y": 14.14,
-   "avg_pbr_10y": 0.99,
+   "avg_yield_10y": 3.53,
+   "avg_per_10y": 14.97,
+   "avg_pbr_10y": 1.13,
    "hist_years_used": 10,
    "name": "エクシオグループ"
   },
@@ -26923,7 +26994,8 @@
     "2022": 30.0,
     "2023": 36.0,
     "2024": 48.0,
-    "2025": 60.0
+    "2025": 60.0,
+    "2026": 65.0
    },
    "dividend_raw_yahoo": 80.0,
    "dividend": 65.0,
@@ -27055,9 +27127,9 @@
    "ma25": 1663.96,
    "ma75": 1668.97,
    "div_warning": null,
-   "avg_yield_10y": 4.31,
-   "avg_per_10y": 8.63,
-   "avg_pbr_10y": 0.8,
+   "avg_yield_10y": 4.43,
+   "avg_per_10y": 10.25,
+   "avg_pbr_10y": 0.89,
    "hist_years_used": 10,
    "name": "明星工業"
   },
@@ -27156,7 +27228,8 @@
     "2022": 15.0,
     "2023": 16.67,
     "2024": 25.17,
-    "2025": 54.33
+    "2025": 54.33,
+    "2026": 83.33
    },
    "dividend_raw_yahoo": 102.0,
    "dividend": 93.0,
@@ -27288,9 +27361,9 @@
    "ma25": 3691.6,
    "ma75": 3176.9,
    "div_warning": null,
-   "avg_yield_10y": 3.46,
-   "avg_per_10y": 10.47,
-   "avg_pbr_10y": 1.24,
+   "avg_yield_10y": 3.5,
+   "avg_per_10y": 11.31,
+   "avg_pbr_10y": 1.64,
    "hist_years_used": 10,
    "name": "ダイダン"
   },
@@ -27389,7 +27462,8 @@
     "2022": 27.0,
     "2023": 38.0,
     "2024": 44.0,
-    "2025": 52.0
+    "2025": 52.0,
+    "2026": 55.0
    },
    "dividend_raw_yahoo": 55.0,
    "dividend": 60.0,
@@ -27521,8 +27595,8 @@
    "ma25": 1788.84,
    "ma75": 1834.49,
    "div_warning": null,
-   "avg_yield_10y": 2.82,
-   "avg_per_10y": 8.61,
+   "avg_yield_10y": 2.78,
+   "avg_per_10y": 9.09,
    "avg_pbr_10y": 0.75,
    "hist_years_used": 10,
    "name": "シイエム・シイ"
@@ -27618,7 +27692,8 @@
     "2022": 85.0,
     "2023": 90.0,
     "2024": 95.0,
-    "2025": 100.0
+    "2025": 100.0,
+    "2026": 105.0
    },
    "dividend_raw_yahoo": 107.5,
    "dividend": 110.0,
@@ -27750,9 +27825,9 @@
    "ma25": 4770.08,
    "ma75": 4469.68,
    "div_warning": null,
-   "avg_yield_10y": 2.37,
-   "avg_per_10y": 15.65,
-   "avg_pbr_10y": 1.15,
+   "avg_yield_10y": 2.51,
+   "avg_per_10y": 19.46,
+   "avg_pbr_10y": 1.21,
    "hist_years_used": 10,
    "name": "明治ホールディングス"
   },
@@ -27849,7 +27924,8 @@
     "2022": 6.0,
     "2023": 8.0,
     "2024": 10.0,
-    "2025": 12.0
+    "2025": 12.0,
+    "2026": 14.0
    },
    "dividend_raw_yahoo": 18.0,
    "dividend": 18.0,
@@ -27981,9 +28057,9 @@
    "ma25": 466.24,
    "ma75": 447.8,
    "div_warning": null,
-   "avg_yield_10y": 1.99,
-   "avg_per_10y": 16.16,
-   "avg_pbr_10y": 3.33,
+   "avg_yield_10y": 2.09,
+   "avg_per_10y": 15.53,
+   "avg_pbr_10y": 3.46,
    "hist_years_used": 10,
    "name": "システナ"
   },
@@ -28082,7 +28158,8 @@
     "2022": 42.0,
     "2023": 42.5,
     "2024": 43.0,
-    "2025": 43.5
+    "2025": 43.5,
+    "2026": 44.0
    },
    "dividend_raw_yahoo": 45.0,
    "dividend": 44.5,
@@ -28197,9 +28274,9 @@
    "ma25": 1146.28,
    "ma75": 1157.09,
    "div_warning": null,
-   "avg_yield_10y": 3.24,
-   "avg_per_10y": 17.72,
-   "avg_pbr_10y": 1.39,
+   "avg_yield_10y": 3.35,
+   "avg_per_10y": 18.07,
+   "avg_pbr_10y": 1.4,
    "hist_years_used": 10,
    "name": "プラネット"
   },
@@ -28298,7 +28375,8 @@
     "2022": 30.0,
     "2023": 35.0,
     "2024": 40.0,
-    "2025": 60.0
+    "2025": 60.0,
+    "2026": 70.0
    },
    "dividend_raw_yahoo": 160.0,
    "dividend": 80.0,
@@ -28429,9 +28507,9 @@
    "low52": 1613.0,
    "ma25": 1910.2,
    "ma75": 1899.81,
-   "div_warning": "Yahoo参考値160.0円は2025年の実績60.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 2.87,
-   "avg_per_10y": 12.55,
+   "div_warning": "Yahoo参考値160.0円は2026年の実績70.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
+   "avg_yield_10y": 3.07,
+   "avg_per_10y": 12.3,
    "avg_pbr_10y": 2.28,
    "hist_years_used": 10,
    "name": "システムリサーチ"
@@ -28531,7 +28609,8 @@
     "2022": 65.0,
     "2023": 90.0,
     "2024": 120.0,
-    "2025": 140.0
+    "2025": 140.0,
+    "2026": 160.0
    },
    "dividend_raw_yahoo": 170.0,
    "dividend": 170.0,
@@ -28663,9 +28742,9 @@
    "ma25": 3958.6,
    "ma75": 3773.89,
    "div_warning": null,
-   "avg_yield_10y": 3.68,
-   "avg_per_10y": 8.66,
-   "avg_pbr_10y": 0.73,
+   "avg_yield_10y": 3.8,
+   "avg_per_10y": 9.25,
+   "avg_pbr_10y": 0.79,
    "hist_years_used": 10,
    "name": "日本曹達"
   },
@@ -28764,7 +28843,8 @@
     "2022": 28.0,
     "2023": 36.0,
     "2024": 45.0,
-    "2025": 70.0
+    "2025": 70.0,
+    "2026": 76.0
    },
    "dividend_raw_yahoo": 79.0,
    "dividend": 79.0,
@@ -28896,9 +28976,9 @@
    "ma25": 2055.7,
    "ma75": 2177.51,
    "div_warning": null,
-   "avg_yield_10y": 2.46,
-   "avg_per_10y": 14.81,
-   "avg_pbr_10y": 0.71,
+   "avg_yield_10y": 2.66,
+   "avg_per_10y": 13.91,
+   "avg_pbr_10y": 0.8,
    "hist_years_used": 10,
    "name": "日本ゼオン"
   },
@@ -28997,7 +29077,8 @@
     "2022": 19.0,
     "2023": 25.0,
     "2024": 32.0,
-    "2025": 41.0
+    "2025": 41.0,
+    "2026": 54.0
    },
    "dividend_raw_yahoo": 76.0,
    "dividend": 89.0,
@@ -29129,9 +29210,9 @@
    "ma25": 2447.88,
    "ma75": 2430.64,
    "div_warning": null,
-   "avg_yield_10y": 3.65,
-   "avg_per_10y": 8.71,
-   "avg_pbr_10y": 0.59,
+   "avg_yield_10y": 3.66,
+   "avg_per_10y": 9.78,
+   "avg_pbr_10y": 0.76,
    "hist_years_used": 10,
    "name": "リケンテクノス"
   },
@@ -29230,7 +29311,8 @@
     "2022": 70.0,
     "2023": 70.0,
     "2024": 90.0,
-    "2025": 100.0
+    "2025": 100.0,
+    "2026": 112.0
    },
    "dividend_raw_yahoo": 148.0,
    "dividend": 140.0,
@@ -29362,9 +29444,9 @@
    "ma25": 4291.44,
    "ma75": 4416.43,
    "div_warning": null,
-   "avg_yield_10y": 3.07,
-   "avg_per_10y": 12.7,
-   "avg_pbr_10y": 0.91,
+   "avg_yield_10y": 3.08,
+   "avg_per_10y": 13.38,
+   "avg_pbr_10y": 1.01,
    "hist_years_used": 10,
    "name": "ADEKA"
   },
@@ -29594,7 +29676,7 @@
    "ma25": 2448.3,
    "ma75": 2524.0,
    "div_warning": null,
-   "avg_yield_10y": 3.52,
+   "avg_yield_10y": 3.62,
    "avg_per_10y": 8.36,
    "avg_pbr_10y": 0.59,
    "hist_years_used": 10,
@@ -29809,7 +29891,7 @@
    "ma25": 1821.93,
    "ma75": 1789.78,
    "div_warning": "Yahoo参考値145.63円は2025年の実績43.25円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 4.32,
+   "avg_yield_10y": 4.25,
    "avg_per_10y": 12.52,
    "avg_pbr_10y": 1.4,
    "hist_years_used": 10,
@@ -29910,7 +29992,8 @@
     "2022": 32.0,
     "2023": 40.0,
     "2024": 50.0,
-    "2025": 55.0
+    "2025": 55.0,
+    "2026": 61.0
    },
    "dividend_raw_yahoo": 61.0,
    "dividend": 61.0,
@@ -30042,9 +30125,9 @@
    "ma25": 1630.32,
    "ma75": 1603.67,
    "div_warning": null,
-   "avg_yield_10y": 4.19,
-   "avg_per_10y": 8.28,
-   "avg_pbr_10y": 1.05,
+   "avg_yield_10y": 4.08,
+   "avg_per_10y": 8.39,
+   "avg_pbr_10y": 1.07,
    "hist_years_used": 10,
    "name": "昭和システムエンジニアリング"
   },
@@ -30143,7 +30226,8 @@
     "2022": 42.0,
     "2023": 50.0,
     "2024": 70.0,
-    "2025": 75.0
+    "2025": 75.0,
+    "2026": 80.0
    },
    "dividend_raw_yahoo": 90.0,
    "dividend": 85.0,
@@ -30275,8 +30359,8 @@
    "ma25": 1980.16,
    "ma75": 2097.77,
    "div_warning": null,
-   "avg_yield_10y": 3.07,
-   "avg_per_10y": 12.45,
+   "avg_yield_10y": 3.15,
+   "avg_per_10y": 12.97,
    "avg_pbr_10y": 0.79,
    "hist_years_used": 10,
    "name": "ニチレキ"
@@ -30376,7 +30460,8 @@
     "2022": 100.0,
     "2023": 110.0,
     "2024": 122.0,
-    "2025": 135.0
+    "2025": 135.0,
+    "2026": 160.0
    },
    "dividend_raw_yahoo": 170.0,
    "dividend": 170.0,
@@ -30508,9 +30593,9 @@
    "ma25": 6324.4,
    "ma75": 6544.45,
    "div_warning": null,
-   "avg_yield_10y": 3.08,
-   "avg_per_10y": 8.57,
-   "avg_pbr_10y": 0.65,
+   "avg_yield_10y": 3.14,
+   "avg_per_10y": 9.32,
+   "avg_pbr_10y": 0.72,
    "hist_years_used": 10,
    "name": "ニッタ"
   },
@@ -30742,9 +30827,9 @@
    "ma25": 845.96,
    "ma75": 867.7,
    "div_warning": null,
-   "avg_yield_10y": 4.38,
-   "avg_per_10y": 7.1,
-   "avg_pbr_10y": 0.58,
+   "avg_yield_10y": 4.39,
+   "avg_per_10y": 7.93,
+   "avg_pbr_10y": 0.59,
    "hist_years_used": 10,
    "name": "モリ工業"
   },
@@ -30843,7 +30928,8 @@
     "2022": 50.0,
     "2023": 50.0,
     "2024": 50.0,
-    "2025": 54.0
+    "2025": 54.0,
+    "2026": 54.0
    },
    "dividend_raw_yahoo": 54.0,
    "dividend": 54.0,
@@ -30975,9 +31061,9 @@
    "ma25": 1646.68,
    "ma75": 1611.43,
    "div_warning": null,
-   "avg_yield_10y": 3.58,
-   "avg_per_10y": 9.61,
-   "avg_pbr_10y": 1.09,
+   "avg_yield_10y": 3.57,
+   "avg_per_10y": 9.41,
+   "avg_pbr_10y": 1.06,
    "hist_years_used": 10,
    "name": "タクミナ"
   },
@@ -31076,7 +31162,8 @@
     "2022": 30.0,
     "2023": 38.0,
     "2024": 49.0,
-    "2025": 45.0
+    "2025": 45.0,
+    "2026": 87.0
    },
    "dividend_raw_yahoo": 87.0,
    "dividend": 93.0,
@@ -31208,9 +31295,9 @@
    "ma25": 1806.56,
    "ma75": 1790.58,
    "div_warning": null,
-   "avg_yield_10y": 3.26,
-   "avg_per_10y": 10.3,
-   "avg_pbr_10y": 1.02,
+   "avg_yield_10y": 3.5,
+   "avg_per_10y": 10.85,
+   "avg_pbr_10y": 1.09,
    "hist_years_used": 10,
    "name": "アネスト岩田"
   },
@@ -31309,7 +31396,8 @@
     "2022": 16.0,
     "2023": 19.5,
     "2024": 25.25,
-    "2025": 28.5
+    "2025": 28.5,
+    "2026": 37.0
    },
    "dividend_raw_yahoo": 37.0,
    "dividend": 43.0,
@@ -31441,9 +31529,9 @@
    "ma25": 1813.04,
    "ma75": 1842.69,
    "div_warning": null,
-   "avg_yield_10y": 3.35,
-   "avg_per_10y": 16.4,
-   "avg_pbr_10y": 1.53,
+   "avg_yield_10y": 3.2,
+   "avg_per_10y": 18.07,
+   "avg_pbr_10y": 1.81,
    "hist_years_used": 10,
    "name": "マックス"
   },
@@ -31542,7 +31630,8 @@
     "2022": 16.67,
     "2023": 19.0,
     "2024": 35.0,
-    "2025": 50.0
+    "2025": 50.0,
+    "2026": 50.0
    },
    "dividend_raw_yahoo": 50.0,
    "dividend": 50.0,
@@ -31674,9 +31763,9 @@
    "ma25": 1171.88,
    "ma75": 1186.68,
    "div_warning": null,
-   "avg_yield_10y": 3.4,
-   "avg_per_10y": 11.49,
-   "avg_pbr_10y": 1.11,
+   "avg_yield_10y": 3.48,
+   "avg_per_10y": 11.79,
+   "avg_pbr_10y": 1.16,
    "hist_years_used": 10,
    "name": "新晃工業"
   },
@@ -31749,7 +31838,8 @@
     "2022": 15.0,
     "2023": 49.0,
     "2024": 56.0,
-    "2025": 56.0
+    "2025": 56.0,
+    "2026": 56.0
    },
    "dividend_raw_yahoo": 56.0,
    "dividend": 56.0,
@@ -31881,9 +31971,9 @@
    "ma25": 978.52,
    "ma75": 983.04,
    "div_warning": null,
-   "avg_yield_10y": 2.95,
-   "avg_per_10y": 20.8,
-   "avg_pbr_10y": 2.3,
+   "avg_yield_10y": 3.22,
+   "avg_per_10y": 21.48,
+   "avg_pbr_10y": 2.37,
    "hist_years_used": 10,
    "name": "MS-Japan"
   },
@@ -31982,7 +32072,8 @@
     "2022": 80.0,
     "2023": 130.0,
     "2024": 130.0,
-    "2025": 130.0
+    "2025": 130.0,
+    "2026": 130.0
    },
    "dividend_raw_yahoo": 130.0,
    "dividend": 130.0,
@@ -32114,9 +32205,9 @@
    "ma25": 3321.16,
    "ma75": 3455.49,
    "div_warning": null,
-   "avg_yield_10y": 3.99,
-   "avg_per_10y": 20.56,
-   "avg_pbr_10y": 1.16,
+   "avg_yield_10y": 3.92,
+   "avg_per_10y": 21.67,
+   "avg_pbr_10y": 1.22,
    "hist_years_used": 10,
    "name": "IDEC"
   },
@@ -32215,7 +32306,8 @@
     "2022": 60.0,
     "2023": 60.0,
     "2024": 68.0,
-    "2025": 68.0
+    "2025": 68.0,
+    "2026": 129.0
    },
    "dividend_raw_yahoo": 129.0,
    "dividend": 97.0,
@@ -32330,9 +32422,9 @@
    "ma25": 2264.68,
    "ma75": 2139.16,
    "div_warning": null,
-   "avg_yield_10y": 3.49,
-   "avg_per_10y": 11.68,
-   "avg_pbr_10y": 0.74,
+   "avg_yield_10y": 3.78,
+   "avg_per_10y": 12.24,
+   "avg_pbr_10y": 0.79,
    "hist_years_used": 10,
    "name": "テクノメディカ"
   },
@@ -32431,7 +32523,8 @@
     "2022": 16.33,
     "2023": 17.0,
     "2024": 19.33,
-    "2025": 26.67
+    "2025": 26.67,
+    "2026": 40.0
    },
    "dividend_raw_yahoo": 40.0,
    "dividend": 40.0,
@@ -32563,9 +32656,9 @@
    "ma25": 2265.44,
    "ma75": 2078.26,
    "div_warning": null,
-   "avg_yield_10y": 2.57,
-   "avg_per_10y": 9.13,
-   "avg_pbr_10y": 1.02,
+   "avg_yield_10y": 2.6,
+   "avg_per_10y": 10.78,
+   "avg_pbr_10y": 1.3,
    "hist_years_used": 10,
    "name": "ホーチキ"
   },
@@ -32664,7 +32757,8 @@
     "2022": 55.0,
     "2023": 84.0,
     "2024": 160.0,
-    "2025": 210.0
+    "2025": 210.0,
+    "2026": 240.0
    },
    "dividend_raw_yahoo": 240.0,
    "dividend": 240.0,
@@ -32796,9 +32890,9 @@
    "ma25": 6160.8,
    "ma75": 6540.22,
    "div_warning": null,
-   "avg_yield_10y": 2.46,
-   "avg_per_10y": 8.82,
-   "avg_pbr_10y": 0.59,
+   "avg_yield_10y": 2.67,
+   "avg_per_10y": 9.71,
+   "avg_pbr_10y": 0.64,
    "hist_years_used": 10,
    "name": "村上開明堂"
   },
@@ -32897,7 +32991,8 @@
     "2022": 32.0,
     "2023": 34.0,
     "2024": 40.0,
-    "2025": 46.0
+    "2025": 46.0,
+    "2026": 52.0
    },
    "dividend_raw_yahoo": 58.0,
    "dividend": 58.0,
@@ -33029,9 +33124,9 @@
    "ma25": 1734.24,
    "ma75": 1724.18,
    "div_warning": null,
-   "avg_yield_10y": 3.33,
-   "avg_per_10y": 10.31,
-   "avg_pbr_10y": 0.91,
+   "avg_yield_10y": 3.35,
+   "avg_per_10y": 10.76,
+   "avg_pbr_10y": 0.94,
    "hist_years_used": 10,
    "name": "コンドーテック"
   },
@@ -33130,7 +33225,8 @@
     "2022": 60.0,
     "2023": 65.0,
     "2024": 75.0,
-    "2025": 85.0
+    "2025": 85.0,
+    "2026": 110.0
    },
    "dividend_raw_yahoo": 120.0,
    "dividend": 120.0,
@@ -33262,9 +33358,9 @@
    "ma25": 3232.0,
    "ma75": 3102.7,
    "div_warning": null,
-   "avg_yield_10y": 3.56,
-   "avg_per_10y": 11.99,
-   "avg_pbr_10y": 0.89,
+   "avg_yield_10y": 3.62,
+   "avg_per_10y": 12.2,
+   "avg_pbr_10y": 0.97,
    "hist_years_used": 10,
    "name": "ドウシシャ"
   },
@@ -33363,7 +33459,8 @@
     "2022": 60.0,
     "2023": 70.0,
     "2024": 80.0,
-    "2025": 90.0
+    "2025": 90.0,
+    "2026": 100.0
    },
    "dividend_raw_yahoo": 100.0,
    "dividend": 100.0,
@@ -33487,9 +33584,9 @@
    "ma25": 2734.56,
    "ma75": 2731.56,
    "div_warning": null,
-   "avg_yield_10y": 2.36,
-   "avg_per_10y": 13.45,
-   "avg_pbr_10y": 0.79,
+   "avg_yield_10y": 2.52,
+   "avg_per_10y": 13.51,
+   "avg_pbr_10y": 0.81,
    "hist_years_used": 10,
    "name": "メディキット"
   },
@@ -33588,7 +33685,8 @@
     "2022": 18.0,
     "2023": 23.33,
     "2024": 26.67,
-    "2025": 30.0
+    "2025": 30.0,
+    "2026": 40.0
    },
    "dividend_raw_yahoo": 70.0,
    "dividend": 70.0,
@@ -33719,10 +33817,10 @@
    "low52": 927.67,
    "ma25": 1429.2,
    "ma75": 1335.54,
-   "div_warning": "Yahoo参考値70.0円は2025年の実績30.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 3.76,
-   "avg_per_10y": 10.14,
-   "avg_pbr_10y": 1.17,
+   "div_warning": null,
+   "avg_yield_10y": 3.62,
+   "avg_per_10y": 11.12,
+   "avg_pbr_10y": 1.24,
    "hist_years_used": 10,
    "name": "TAKARA&COMPANY"
   },
@@ -33821,7 +33919,8 @@
     "2022": 80.0,
     "2023": 94.0,
     "2024": 94.0,
-    "2025": 96.0
+    "2025": 96.0,
+    "2026": 96.0
    },
    "dividend_raw_yahoo": 96.0,
    "dividend": 96.0,
@@ -33953,9 +34052,9 @@
    "ma25": 3085.08,
    "ma75": 3102.63,
    "div_warning": null,
-   "avg_yield_10y": 2.91,
-   "avg_per_10y": 8.17,
-   "avg_pbr_10y": 0.84,
+   "avg_yield_10y": 2.95,
+   "avg_per_10y": 8.81,
+   "avg_pbr_10y": 0.88,
    "hist_years_used": 10,
    "name": "遠州トラック"
   },
@@ -34054,7 +34153,8 @@
     "2022": 34.0,
     "2023": 34.0,
     "2024": 38.0,
-    "2025": 46.0
+    "2025": 46.0,
+    "2026": 50.0
    },
    "dividend_raw_yahoo": 60.0,
    "dividend": 60.0,
@@ -34186,9 +34286,9 @@
    "ma25": 2191.94,
    "ma75": 2295.18,
    "div_warning": null,
-   "avg_yield_10y": 3.51,
-   "avg_per_10y": 12.66,
-   "avg_pbr_10y": 1.12,
+   "avg_yield_10y": 3.41,
+   "avg_per_10y": 14.06,
+   "avg_pbr_10y": 1.22,
    "hist_years_used": 10,
    "name": "センコーグループHD"
   },
@@ -34287,7 +34387,8 @@
     "2022": 28.0,
     "2023": 31.0,
     "2024": 37.0,
-    "2025": 44.0
+    "2025": 44.0,
+    "2026": 44.0
    },
    "dividend_raw_yahoo": 44.0,
    "dividend": 44.0,
@@ -34419,8 +34520,8 @@
    "ma25": 1051.4,
    "ma75": 1085.13,
    "div_warning": null,
-   "avg_yield_10y": 3.05,
-   "avg_per_10y": 9.33,
+   "avg_yield_10y": 3.25,
+   "avg_per_10y": 10.04,
    "avg_pbr_10y": 0.78,
    "hist_years_used": 10,
    "name": "アジア航測"
@@ -34520,7 +34621,8 @@
     "2022": 97.0,
     "2023": 100.0,
     "2024": 101.0,
-    "2025": 103.0
+    "2025": 103.0,
+    "2026": 103.0
    },
    "dividend_raw_yahoo": 103.0,
    "dividend": 103.0,
@@ -34652,9 +34754,9 @@
    "ma25": 3810.2,
    "ma75": 4004.31,
    "div_warning": null,
-   "avg_yield_10y": 3.68,
-   "avg_per_10y": 11.39,
-   "avg_pbr_10y": 0.75,
+   "avg_yield_10y": 3.67,
+   "avg_per_10y": 12.77,
+   "avg_pbr_10y": 0.8,
    "hist_years_used": 10,
    "name": "住友倉庫"
   },
@@ -34753,7 +34855,8 @@
     "2022": 17.5,
     "2023": 21.25,
     "2024": 25.0,
-    "2025": 35.0
+    "2025": 35.0,
+    "2026": 56.0
    },
    "dividend_raw_yahoo": 72.0,
    "dividend": 90.0,
@@ -34884,10 +34987,10 @@
    "low52": 1250.0,
    "ma25": 1889.6,
    "ma75": 1973.54,
-   "div_warning": "Yahoo参考値72.0円は2025年の実績35.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 3.44,
-   "avg_per_10y": 10.53,
-   "avg_pbr_10y": 0.65,
+   "div_warning": null,
+   "avg_yield_10y": 3.46,
+   "avg_per_10y": 11.63,
+   "avg_pbr_10y": 0.81,
    "hist_years_used": 10,
    "name": "澁澤倉庫"
   },
@@ -34986,7 +35089,8 @@
     "2022": 10.5,
     "2023": 11.5,
     "2024": 13.0,
-    "2025": 39.0
+    "2025": 39.0,
+    "2026": 43.0
    },
    "dividend_raw_yahoo": 46.0,
    "dividend": 43.5,
@@ -35118,9 +35222,9 @@
    "ma25": 1251.48,
    "ma75": 1327.07,
    "div_warning": null,
-   "avg_yield_10y": 2.5,
-   "avg_per_10y": 8.94,
-   "avg_pbr_10y": 0.54,
+   "avg_yield_10y": 2.54,
+   "avg_per_10y": 9.68,
+   "avg_pbr_10y": 0.6,
    "hist_years_used": 10,
    "name": "日本トランスシティ"
   },
@@ -35219,7 +35323,8 @@
     "2022": 13.0,
     "2023": 21.0,
     "2024": 27.5,
-    "2025": 31.5
+    "2025": 31.5,
+    "2026": 34.0
    },
    "dividend_raw_yahoo": 38.0,
    "dividend": 38.0,
@@ -35351,9 +35456,9 @@
    "ma25": 926.0,
    "ma75": 925.08,
    "div_warning": null,
-   "avg_yield_10y": 3.68,
-   "avg_per_10y": 10.0,
-   "avg_pbr_10y": 0.74,
+   "avg_yield_10y": 3.74,
+   "avg_per_10y": 10.37,
+   "avg_pbr_10y": 0.76,
    "hist_years_used": 10,
    "name": "キムラユニティー"
   },
@@ -35452,7 +35557,8 @@
     "2022": 25.67,
     "2023": 26.67,
     "2024": 29.33,
-    "2025": 41.33
+    "2025": 41.33,
+    "2026": 60.33
    },
    "dividend_raw_yahoo": 60.33,
    "dividend": 64.0,
@@ -35567,9 +35673,9 @@
    "ma25": 1549.24,
    "ma75": 1537.2,
    "div_warning": null,
-   "avg_yield_10y": 3.77,
-   "avg_per_10y": 10.61,
-   "avg_pbr_10y": 1.14,
+   "avg_yield_10y": 3.73,
+   "avg_per_10y": 11.13,
+   "avg_pbr_10y": 1.22,
    "hist_years_used": 10,
    "name": "KSK"
   },
@@ -35668,7 +35774,8 @@
     "2022": 29.0,
     "2023": 31.0,
     "2024": 33.0,
-    "2025": 50.0
+    "2025": 50.0,
+    "2026": 62.0
    },
    "dividend_raw_yahoo": 68.0,
    "dividend": 68.0,
@@ -35800,9 +35907,9 @@
    "ma25": 1753.8,
    "ma75": 1702.66,
    "div_warning": null,
-   "avg_yield_10y": 3.33,
-   "avg_per_10y": 9.27,
-   "avg_pbr_10y": 0.77,
+   "avg_yield_10y": 3.41,
+   "avg_per_10y": 9.97,
+   "avg_pbr_10y": 0.85,
    "hist_years_used": 10,
    "name": "イエローハット"
   },
@@ -35901,7 +36008,8 @@
     "2022": 46.33,
     "2023": 54.0,
     "2024": 68.33,
-    "2025": 109.0
+    "2025": 109.0,
+    "2026": 128.0
    },
    "dividend_raw_yahoo": 172.0,
    "dividend": 128.0,
@@ -36033,9 +36141,9 @@
    "ma25": 4499.4,
    "ma75": 4307.73,
    "div_warning": null,
-   "avg_yield_10y": 3.7,
-   "avg_per_10y": 20.5,
-   "avg_pbr_10y": 1.62,
+   "avg_yield_10y": 3.72,
+   "avg_per_10y": 18.53,
+   "avg_pbr_10y": 1.77,
    "hist_years_used": 10,
    "name": "東テク"
   },
@@ -36267,9 +36375,9 @@
    "ma25": 1245.16,
    "ma75": 1283.83,
    "div_warning": null,
-   "avg_yield_10y": 1.94,
-   "avg_per_10y": 8.46,
-   "avg_pbr_10y": 0.74,
+   "avg_yield_10y": 2.13,
+   "avg_per_10y": 8.75,
+   "avg_pbr_10y": 0.73,
    "hist_years_used": 10,
    "name": "第一カッター興業"
   },
@@ -36368,7 +36476,8 @@
     "2022": 45.0,
     "2023": 45.0,
     "2024": 50.0,
-    "2025": 65.0
+    "2025": 65.0,
+    "2026": 85.0
    },
    "dividend_raw_yahoo": 95.0,
    "dividend": 90.0,
@@ -36483,9 +36592,9 @@
    "ma25": 2983.8,
    "ma75": 3110.3,
    "div_warning": null,
-   "avg_yield_10y": 2.14,
-   "avg_per_10y": 11.45,
-   "avg_pbr_10y": 0.91,
+   "avg_yield_10y": 2.18,
+   "avg_per_10y": 11.99,
+   "avg_pbr_10y": 1.0,
    "hist_years_used": 10,
    "name": "リオン"
   },
@@ -36584,7 +36693,8 @@
     "2022": 25.0,
     "2023": 25.0,
     "2024": 27.0,
-    "2025": 40.0
+    "2025": 40.0,
+    "2026": 60.0
    },
    "dividend_raw_yahoo": 182.0,
    "dividend": 91.0,
@@ -36715,10 +36825,10 @@
    "low52": 1933.0,
    "ma25": 2275.8,
    "ma75": 2189.56,
-   "div_warning": "Yahoo参考値182.0円は2025年の実績40.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 2.62,
-   "avg_per_10y": 12.73,
-   "avg_pbr_10y": 0.67,
+   "div_warning": "Yahoo参考値182.0円は2026年の実績60.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
+   "avg_yield_10y": 2.68,
+   "avg_per_10y": 12.47,
+   "avg_pbr_10y": 0.79,
    "hist_years_used": 10,
    "name": "ヤマト"
   },
@@ -36817,7 +36927,8 @@
     "2022": 46.67,
     "2023": 53.33,
     "2024": 60.0,
-    "2025": 80.0
+    "2025": 80.0,
+    "2026": 100.0
    },
    "dividend_raw_yahoo": 103.0,
    "dividend": 106.0,
@@ -36941,8 +37052,8 @@
    "ma25": 3545.64,
    "ma75": 3487.1,
    "div_warning": null,
-   "avg_yield_10y": 1.46,
-   "avg_per_10y": 16.78,
+   "avg_yield_10y": 1.64,
+   "avg_per_10y": 16.07,
    "avg_pbr_10y": 1.13,
    "hist_years_used": 10,
    "name": "リンナイ"
@@ -37042,7 +37153,8 @@
     "2022": 73.0,
     "2023": 93.0,
     "2024": 100.0,
-    "2025": 120.0
+    "2025": 120.0,
+    "2026": 140.0
    },
    "dividend_raw_yahoo": 150.0,
    "dividend": 150.0,
@@ -37174,9 +37286,9 @@
    "ma25": 4450.8,
    "ma75": 4518.34,
    "div_warning": null,
-   "avg_yield_10y": 3.1,
-   "avg_per_10y": 7.23,
-   "avg_pbr_10y": 0.96,
+   "avg_yield_10y": 3.09,
+   "avg_per_10y": 7.63,
+   "avg_pbr_10y": 1.01,
    "hist_years_used": 10,
    "name": "スターツコーポレーション"
   },
@@ -37275,7 +37387,8 @@
     "2022": 40.0,
     "2023": 50.0,
     "2024": 65.0,
-    "2025": 85.0
+    "2025": 85.0,
+    "2026": 105.0
    },
    "dividend_raw_yahoo": 120.0,
    "dividend": 110.0,
@@ -37407,9 +37520,9 @@
    "ma25": 3661.0,
    "ma75": 3640.46,
    "div_warning": null,
-   "avg_yield_10y": 2.79,
-   "avg_per_10y": 10.13,
-   "avg_pbr_10y": 0.74,
+   "avg_yield_10y": 2.78,
+   "avg_per_10y": 10.56,
+   "avg_pbr_10y": 0.82,
    "hist_years_used": 10,
    "name": "丸全昭和運輸"
   },
@@ -37508,7 +37621,8 @@
     "2022": 28.33,
     "2023": 36.0,
     "2024": 40.0,
-    "2025": 44.0
+    "2025": 44.0,
+    "2026": 48.0
    },
    "dividend_raw_yahoo": 48.0,
    "dividend": 48.0,
@@ -37640,9 +37754,9 @@
    "ma25": 1616.76,
    "ma75": 1531.36,
    "div_warning": null,
-   "avg_yield_10y": 3.19,
-   "avg_per_10y": 12.62,
-   "avg_pbr_10y": 0.67,
+   "avg_yield_10y": 3.28,
+   "avg_per_10y": 12.26,
+   "avg_pbr_10y": 0.73,
    "hist_years_used": 10,
    "name": "北陸電気工事"
   },
@@ -37741,7 +37855,8 @@
     "2022": 40.0,
     "2023": 45.0,
     "2024": 50.0,
-    "2025": 55.0
+    "2025": 55.0,
+    "2026": 60.0
    },
    "dividend_raw_yahoo": 65.0,
    "dividend": 65.0,
@@ -37873,9 +37988,9 @@
    "ma25": 2061.08,
    "ma75": 2137.39,
    "div_warning": null,
-   "avg_yield_10y": 2.18,
-   "avg_per_10y": 12.76,
-   "avg_pbr_10y": 1.85,
+   "avg_yield_10y": 2.38,
+   "avg_per_10y": 12.28,
+   "avg_pbr_10y": 1.82,
    "hist_years_used": 10,
    "name": "ミロク情報サービス"
   },
@@ -37974,7 +38089,8 @@
     "2022": 10.0,
     "2023": 12.5,
     "2024": 24.0,
-    "2025": 27.5
+    "2025": 27.5,
+    "2026": 31.0
    },
    "dividend_raw_yahoo": 36.0,
    "dividend": 33.5,
@@ -38106,9 +38222,9 @@
    "ma25": 1101.04,
    "ma75": 1071.13,
    "div_warning": null,
-   "avg_yield_10y": 1.65,
-   "avg_per_10y": 14.33,
-   "avg_pbr_10y": 2.46,
+   "avg_yield_10y": 1.79,
+   "avg_per_10y": 13.78,
+   "avg_pbr_10y": 2.33,
    "hist_years_used": 10,
    "name": "ソフトクリエイトホールディングス"
   },
@@ -38340,7 +38456,7 @@
    "ma25": 1762.94,
    "ma75": 1679.68,
    "div_warning": null,
-   "avg_yield_10y": 2.6,
+   "avg_yield_10y": 2.68,
    "avg_per_10y": 15.52,
    "avg_pbr_10y": 0.9,
    "hist_years_used": 10,
@@ -38441,7 +38557,8 @@
     "2022": 35.0,
     "2023": 40.0,
     "2024": 45.0,
-    "2025": 55.0
+    "2025": 55.0,
+    "2026": 60.0
    },
    "dividend_raw_yahoo": 60.0,
    "dividend": 65.0,
@@ -38573,8 +38690,8 @@
    "ma25": 2079.04,
    "ma75": 2045.35,
    "div_warning": null,
-   "avg_yield_10y": 2.29,
-   "avg_per_10y": 11.32,
+   "avg_yield_10y": 2.36,
+   "avg_per_10y": 11.08,
    "avg_pbr_10y": 1.45,
    "hist_years_used": 10,
    "name": "コア"
@@ -38674,7 +38791,8 @@
     "2022": 14.0,
     "2023": 18.0,
     "2024": 22.0,
-    "2025": 25.0
+    "2025": 25.0,
+    "2026": 53.0
    },
    "dividend_raw_yahoo": 53.0,
    "dividend": 53.0,
@@ -38805,10 +38923,10 @@
    "low52": 1173.0,
    "ma25": 1486.04,
    "ma75": 1383.21,
-   "div_warning": "Yahoo参考値53.0円は2025年の実績25.0円と大きく異なります。株式分割やデータ不備の可能性があるため、証券会社の情報で必ず確認してください。",
-   "avg_yield_10y": 2.67,
-   "avg_per_10y": 6.73,
-   "avg_pbr_10y": 0.47,
+   "div_warning": null,
+   "avg_yield_10y": 2.87,
+   "avg_per_10y": 6.93,
+   "avg_pbr_10y": 0.53,
    "hist_years_used": 10,
    "name": "パーカーコーポレーション"
   }
